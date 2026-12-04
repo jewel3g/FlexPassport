@@ -28,6 +28,61 @@ The primary hardware development path targets a Rockchip RK3588-based single-boa
 | PCB | Compact multilayer layout; six-layer routing feasibility under investigation |
 | Software | Embedded Linux target; board bring-up pending |
 
+## Detailed electronics specification
+
+### Processing and memory
+
+| Parameter | Specification / target |
+|---|---|
+| CPU | 4 × Arm Cortex-A76 + 4 × Cortex-A55 |
+| CPU peak frequency | Up to 2.4 GHz, subject to operating conditions |
+| GPU | Arm Mali-G610 MP4 |
+| NPU | Up to 6 TOPS (SoC rating) |
+| Processor package | FCBGA1088L, 23 × 23 mm, 0.65 mm pitch |
+| Memory devices | 2 × Samsung K4UBE3D4AA-MGCL LPDDR4X |
+| Memory capacity | 8 GiB design target |
+| Memory organization | Four 16-bit channels, eight byte lanes |
+
+### Power architecture
+
+RK806-based PMIC architecture with a nominal 4 V PMIC input rail. USB-C power delivery, input protection, power sequencing, local decoupling and regulator stability are design and validation priorities.
+
+| Nominal DDR rail | Function |
+|---|---|
+| 0.60 V | LPDDR4X VDDQ and processor DDR I/O / clock supply |
+| 1.10 V | Memory VDD2 and processor DDR CKE supply |
+| 0.85 V | Processor DDR logic / MIF and digital PLL domains |
+| 1.80 V | Memory VDD1 and analog PLL domain |
+
+Voltage-domain grouping does not imply that all domains share a regulator.
+
+### Peripheral and expansion design targets
+
+| Interface | Intended function |
+|---|---|
+| USB-C | Power input and display connectivity under development |
+| USB-A | External USB peripherals |
+| HDMI | External display |
+| MIPI DSI / CSI | Embedded display and camera |
+| PCIe / NVMe | High-speed storage |
+| SATA | Storage interface under evaluation |
+| eMMC / microSD | Local storage and boot media |
+| Ethernet | Wired networking |
+| Wi-Fi / Bluetooth | Wireless networking; antenna integration pending |
+| GPIO | 40-pin expansion concept |
+| Debug | Serial console and hardware debug access under development |
+
+Final port counts, lane assignments, connector pinouts and simultaneous interface availability are subject to schematic and layout verification.
+
+### PCB engineering
+
+- Board outline: 98.20 × 67.85 mm; area approximately 66.63 cm².
+- Nominal thickness: 1.60 mm; final stackup subject to manufacturer approval.
+- Six-layer routing target, with ten-layer alternatives investigated.
+- Compact double-sided component placement and BGA escape optimization.
+- Controlled-impedance routing, DDR byte-lane matching, continuous reference planes, power distribution and thermal coupling to the enclosure are engineering priorities.
+- Final fabrication release requires connectivity, DRC, impedance, timing, power sequencing and mechanical clearance verification.
+
 ## Hardware development status — December 2026
 
 - Processor and memory placement, BGA escape routing and power distribution are being optimized.
