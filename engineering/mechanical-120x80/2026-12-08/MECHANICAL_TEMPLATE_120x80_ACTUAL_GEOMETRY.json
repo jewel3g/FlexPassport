@@ -1,0 +1,130 @@
+{
+  "outline_bbox_mm": [
+    -0.025,
+    -0.025,
+    120.025,
+    80.025
+  ],
+  "arcs": [
+    {
+      "start": [
+        0.0,
+        5.0
+      ],
+      "end": [
+        5.0,
+        0.0
+      ],
+      "center": [
+        5.0,
+        5.0
+      ],
+      "r_start": 5.0,
+      "r_end": 5.0,
+      "arc_angle_deg": 90.0
+    },
+    {
+      "start": [
+        5.0,
+        80.0
+      ],
+      "end": [
+        0.0,
+        75.0
+      ],
+      "center": [
+        5.0,
+        75.0
+      ],
+      "r_start": 5.0,
+      "r_end": 5.0,
+      "arc_angle_deg": 90.0
+    },
+    {
+      "start": [
+        115.0,
+        0.0
+      ],
+      "end": [
+        120.0,
+        5.0
+      ],
+      "center": [
+        115.0,
+        5.0
+      ],
+      "r_start": 5.0,
+      "r_end": 5.0,
+      "arc_angle_deg": 90.0
+    },
+    {
+      "start": [
+        120.0,
+        75.0
+      ],
+      "end": [
+        115.0,
+        80.0
+      ],
+      "center": [
+        115.0,
+        75.0
+      ],
+      "r_start": 5.0,
+      "r_end": 5.0,
+      "arc_angle_deg": 90.0
+    }
+  ],
+  "holes": [
+    {
+      "ref": "H2",
+      "center": [
+        114.0,
+        6.0
+      ],
+      "drill_mm": [
+        2.7,
+        2.7
+      ],
+      "attribute": 3
+    },
+    {
+      "ref": "H4",
+      "center": [
+        114.0,
+        74.0
+      ],
+      "drill_mm": [
+        2.7,
+        2.7
+      ],
+      "attribute": 3
+    },
+    {
+      "ref": "H1",
+      "center": [
+        6.0,
+        6.0
+      ],
+      "drill_mm": [
+        2.7,
+        2.7
+      ],
+      "attribute": 3
+    },
+    {
+      "ref": "H3",
+      "center": [
+        6.0,
+        74.0
+      ],
+      "drill_mm": [
+        2.7,
+        2.7
+      ],
+      "attribute": 3
+    }
+  ],
+  "thickness_mm": 1.6,
+  "copper_layers": 8
+}
