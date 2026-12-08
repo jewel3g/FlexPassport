@@ -1,0 +1,10722 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "f7e07b5b-321d-48fa-87af-7698a6fb8a3e")
+	(paper "A0")
+	(title_block
+		(title "RK_GPIO_Debug passives 1")
+		(rev "0.20 REVIEW ONLY")
+		(company "FlexSoC")
+	)
+	(lib_symbols
+		(symbol "Cluster_Rev05:C_1e49f0cc6d4c55"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "C"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_1e49f0cc6d4c55_1_1"
+				(polyline
+					(pts
+						(xy -1.27 -3.81) (xy -1.27 3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -3.81) (xy 1.27 3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -6.35 0 0)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 0.76 0.76)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.76 0.76)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 6.35 0 180)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 0.76 0.76)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.76 0.76)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Cluster_Rev05:R_191d48c597db60"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_191d48c597db60_1_1"
+				(rectangle
+					(start -2.54 -1.905)
+					(end 2.54 1.905)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -6.35 0 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 0.76 0.76)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.76 0.76)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 6.35 0 180)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 0.76 0.76)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.76 0.76)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "ENGINEERING DRAFT - select CLEAN_REVIEW_ONLY for no crosses. Default preserves DNP holds. NO MANUFACTURE."
+		(exclude_from_sim no)
+		(at 19.05 25.4 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "43c363d1-b1eb-44aa-a9b5-e9b135e7d19d")
+	)
+	(text "RK_GPIO_Debug passives 1"
+		(exclude_from_sim no)
+		(at 19.05 15.24 0)
+		(effects
+			(font
+				(size 2.4 2.4)
+			)
+			(justify left)
+		)
+		(uuid "a00249e8-1e1d-4ea7-bdc4-d39476639466")
+	)
+	(wire
+		(pts
+			(xy 887.73 157.48) (xy 892.81 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "027711af-aba1-4067-8f26-e5aed37475da")
+	)
+	(wire
+		(pts
+			(xy 92.71 447.04) (xy 87.63 447.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0428a3a9-ed17-438d-9ee9-7cb2b57c15bf")
+	)
+	(wire
+		(pts
+			(xy 1083.31 302.26) (xy 1088.39 302.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "045ec27f-52d2-4cbb-ba53-a7d88c444ee6")
+	)
+	(wire
+		(pts
+			(xy 679.45 302.26) (xy 674.37 302.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05533ea9-819b-4ee4-9ce1-d8a059ed1f81")
+	)
+	(wire
+		(pts
+			(xy 875.03 60.96) (xy 869.95 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08a62a7a-3de3-438b-abf2-dae8c860a1d1")
+	)
+	(wire
+		(pts
+			(xy 288.29 157.48) (xy 283.21 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08af640f-73b8-4e58-aed1-5b3b9461f8db")
+	)
+	(wire
+		(pts
+			(xy 679.45 157.48) (xy 674.37 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ed8a50e-6263-481c-907f-70acadc53f33")
+	)
+	(wire
+		(pts
+			(xy 105.41 60.96) (xy 110.49 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f1bbcf6-0113-4a64-95b4-9c356c9a5516")
+	)
+	(wire
+		(pts
+			(xy 300.99 157.48) (xy 306.07 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "121290cf-5ebc-429b-a5f9-77bb0e04142d")
+	)
+	(wire
+		(pts
+			(xy 1083.31 109.22) (xy 1088.39 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1379f145-7cf4-4158-ac93-fc881eb0d0ae")
+	)
+	(wire
+		(pts
+			(xy 496.57 109.22) (xy 501.65 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1763590e-3cd2-4300-b05e-625912ac6c08")
+	)
+	(wire
+		(pts
+			(xy 483.87 495.3) (xy 478.79 495.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "17b18629-b937-4e54-b88d-463a31231609")
+	)
+	(wire
+		(pts
+			(xy 496.57 205.74) (xy 501.65 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "182bce7d-b653-46b2-a242-54c1605d73ea")
+	)
+	(wire
+		(pts
+			(xy 105.41 302.26) (xy 110.49 302.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "182c4bc5-ac65-4414-a092-c1c7a32a14ad")
+	)
+	(wire
+		(pts
+			(xy 875.03 495.3) (xy 869.95 495.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1888befb-5e05-4a01-82c9-d2e4ae92862a")
+	)
+	(wire
+		(pts
+			(xy 1083.31 157.48) (xy 1088.39 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19febc60-ac16-46bf-bb86-6c8b00de26c0")
+	)
+	(wire
+		(pts
+			(xy 300.99 350.52) (xy 306.07 350.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1bc14d72-527c-4932-a48a-f0c8997e13d1")
+	)
+	(wire
+		(pts
+			(xy 887.73 109.22) (xy 892.81 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1da8e8f0-ed9d-461e-8cb6-68a147052154")
+	)
+	(wire
+		(pts
+			(xy 692.15 302.26) (xy 697.23 302.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1eaba425-7d21-4d41-92c2-e173b0cd4923")
+	)
+	(wire
+		(pts
+			(xy 875.03 302.26) (xy 869.95 302.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21569123-2e13-4ea1-a5ba-1fe69ef50ab2")
+	)
+	(wire
+		(pts
+			(xy 887.73 543.56) (xy 892.81 543.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23e6f4a6-b029-4101-8ba3-ba31bde79071")
+	)
+	(wire
+		(pts
+			(xy 692.15 495.3) (xy 697.23 495.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26af7920-b549-4266-a06d-b372ca32fdd2")
+	)
+	(wire
+		(pts
+			(xy 92.71 495.3) (xy 87.63 495.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "271251cf-7fa8-4a99-85bf-58f01ff3aca4")
+	)
+	(wire
+		(pts
+			(xy 875.03 157.48) (xy 869.95 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b8c77e9-3f3a-4848-b2c1-57522218676f")
+	)
+	(wire
+		(pts
+			(xy 92.71 109.22) (xy 87.63 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d0a67be-880a-4b22-9d74-3c9ddf0a1109")
+	)
+	(wire
+		(pts
+			(xy 875.03 350.52) (xy 869.95 350.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f457762-d02b-4c10-95fc-6c2bdd9e9779")
+	)
+	(wire
+		(pts
+			(xy 692.15 60.96) (xy 697.23 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3145063f-ddd5-46d3-9d61-e9cec2d79fe4")
+	)
+	(wire
+		(pts
+			(xy 1083.31 495.3) (xy 1088.39 495.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "344972ae-887a-4423-86fd-f6f4e66744a3")
+	)
+	(wire
+		(pts
+			(xy 483.87 60.96) (xy 478.79 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "35359124-020a-4c8d-b0b2-9beb78be73dc")
+	)
+	(wire
+		(pts
+			(xy 692.15 447.04) (xy 697.23 447.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3570dc12-af09-484d-bfc9-a61dcad276eb")
+	)
+	(wire
+		(pts
+			(xy 483.87 447.04) (xy 478.79 447.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36b01a62-2214-4121-97cc-2379956eeab2")
+	)
+	(wire
+		(pts
+			(xy 1083.31 60.96) (xy 1088.39 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39afd3be-e708-4266-a627-5cabd160ef12")
+	)
+	(wire
+		(pts
+			(xy 1070.61 495.3) (xy 1065.53 495.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3dbe603f-a356-4ada-91e2-54ef05c215d6")
+	)
+	(wire
+		(pts
+			(xy 483.87 350.52) (xy 478.79 350.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e4b1159-ca17-4479-bb97-e90025e75006")
+	)
+	(wire
+		(pts
+			(xy 496.57 254) (xy 501.65 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f195861-e1a4-4238-a9ac-f4ba36daf01b")
+	)
+	(wire
+		(pts
+			(xy 875.03 398.78) (xy 869.95 398.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4200e127-3b23-428f-8bf0-2731702bf298")
+	)
+	(wire
+		(pts
+			(xy 1070.61 302.26) (xy 1065.53 302.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4213a862-5432-4ace-8a08-8d3f80dbf47e")
+	)
+	(wire
+		(pts
+			(xy 288.29 205.74) (xy 283.21 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43aa9802-b2e2-4371-befc-365b504182a1")
+	)
+	(wire
+		(pts
+			(xy 105.41 254) (xy 110.49 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46c2b40b-c506-4a82-b2af-7bb56718c9c2")
+	)
+	(wire
+		(pts
+			(xy 875.03 109.22) (xy 869.95 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4742d8f3-30a0-4c5a-a975-952a556decc5")
+	)
+	(wire
+		(pts
+			(xy 692.15 109.22) (xy 697.23 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "485bc90b-1bb6-4419-9db5-2a42aa84aa91")
+	)
+	(wire
+		(pts
+			(xy 300.99 302.26) (xy 306.07 302.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48a5bf84-1436-48ad-b28f-a699d5a0e4e9")
+	)
+	(wire
+		(pts
+			(xy 92.71 157.48) (xy 87.63 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48f1f933-ebed-4dc7-b63d-fda75cb8aad4")
+	)
+	(wire
+		(pts
+			(xy 679.45 398.78) (xy 674.37 398.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "490f28b3-0904-4159-9749-711cc8b7523f")
+	)
+	(wire
+		(pts
+			(xy 692.15 398.78) (xy 697.23 398.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b79dc70-26ec-40ff-a321-0835228d8f28")
+	)
+	(wire
+		(pts
+			(xy 483.87 205.74) (xy 478.79 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4cc85721-09fc-49ca-9b6e-9c1351e195fb")
+	)
+	(wire
+		(pts
+			(xy 496.57 447.04) (xy 501.65 447.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d022a37-26ef-46d8-9dae-68066b145618")
+	)
+	(wire
+		(pts
+			(xy 1083.31 254) (xy 1088.39 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e4bd7fa-4cea-4c92-9b8b-8070e1e8cbcc")
+	)
+	(wire
+		(pts
+			(xy 1070.61 398.78) (xy 1065.53 398.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e5bab11-d450-45a6-b6c9-f997ce64b35c")
+	)
+	(wire
+		(pts
+			(xy 887.73 398.78) (xy 892.81 398.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ffbe394-1056-48d6-b4db-1c97877aca1a")
+	)
+	(wire
+		(pts
+			(xy 496.57 60.96) (xy 501.65 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50ce3da8-be27-448d-a157-134f0302917f")
+	)
+	(wire
+		(pts
+			(xy 1083.31 205.74) (xy 1088.39 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55f4685b-a110-48a0-9cb0-06da9f7ea5cd")
+	)
+	(wire
+		(pts
+			(xy 1070.61 109.22) (xy 1065.53 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "561ff94e-f3d3-41ae-9a05-580172a89a3f")
+	)
+	(wire
+		(pts
+			(xy 679.45 543.56) (xy 674.37 543.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "579931d2-1944-4f58-9de4-1f3ae3b856db")
+	)
+	(wire
+		(pts
+			(xy 496.57 350.52) (xy 501.65 350.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "581fc281-2ae4-4e37-a1a1-05691bf4bc65")
+	)
+	(wire
+		(pts
+			(xy 887.73 447.04) (xy 892.81 447.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "594d6544-23ab-499c-8d28-2b88c4eb1fb0")
+	)
+	(wire
+		(pts
+			(xy 887.73 205.74) (xy 892.81 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5dc5a196-2567-42f5-a60e-cd83ce279d3b")
+	)
+	(wire
+		(pts
+			(xy 300.99 447.04) (xy 306.07 447.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5e2b2f1f-6f1a-4a32-9791-4d37cccbe1ed")
+	)
+	(wire
+		(pts
+			(xy 1083.31 543.56) (xy 1088.39 543.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f05adc4-fb48-4c8e-814c-84e991fbc57d")
+	)
+	(wire
+		(pts
+			(xy 288.29 447.04) (xy 283.21 447.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61bc80dd-99c8-4fbe-88cf-c61cf2f3fbd0")
+	)
+	(wire
+		(pts
+			(xy 105.41 109.22) (xy 110.49 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6369ca51-a0c7-4f70-b0e4-1b676488fd9e")
+	)
+	(wire
+		(pts
+			(xy 483.87 254) (xy 478.79 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63d54b7a-7a8f-48ad-b9e9-f92b077bd270")
+	)
+	(wire
+		(pts
+			(xy 496.57 495.3) (xy 501.65 495.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66194dfa-e9d9-4eb3-85a0-30834ff93a5b")
+	)
+	(wire
+		(pts
+			(xy 1070.61 157.48) (xy 1065.53 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6775aa95-fa58-4755-a03a-ea0e3bf90268")
+	)
+	(wire
+		(pts
+			(xy 1070.61 205.74) (xy 1065.53 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ac0e1fe-a6dc-4e40-9d1c-8694f793bea1")
+	)
+	(wire
+		(pts
+			(xy 92.71 302.26) (xy 87.63 302.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ce30b9b-de18-4dff-9d78-d5f0e78d9ab9")
+	)
+	(wire
+		(pts
+			(xy 92.71 350.52) (xy 87.63 350.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ecbee2e-55d8-4ff4-ab02-c9baacb355b2")
+	)
+	(wire
+		(pts
+			(xy 300.99 205.74) (xy 306.07 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6feb6c58-84ef-4c51-9240-2c508fe8e06f")
+	)
+	(wire
+		(pts
+			(xy 300.99 109.22) (xy 306.07 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "707fc4d2-0936-44f3-a646-dd3e31be826d")
+	)
+	(wire
+		(pts
+			(xy 692.15 205.74) (xy 697.23 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a6e9587-b9ca-465e-ab06-4eeb3fd62c46")
+	)
+	(wire
+		(pts
+			(xy 288.29 109.22) (xy 283.21 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b13e3a3-a33a-4d43-99ab-1a09666ea5c7")
+	)
+	(wire
+		(pts
+			(xy 288.29 60.96) (xy 283.21 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7cad464a-2bb2-4665-b13b-7f835db48b51")
+	)
+	(wire
+		(pts
+			(xy 692.15 157.48) (xy 697.23 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8022bc1c-2af7-49aa-8e98-5966f4e8096f")
+	)
+	(wire
+		(pts
+			(xy 288.29 350.52) (xy 283.21 350.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80c569fb-b8ea-46eb-8c87-d33f2b99624a")
+	)
+	(wire
+		(pts
+			(xy 92.71 60.96) (xy 87.63 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80e8d5b8-3280-4a86-bb42-b9e0f9ba5dc9")
+	)
+	(wire
+		(pts
+			(xy 875.03 254) (xy 869.95 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8123c817-2bf2-4eae-ac55-8d520e6103f7")
+	)
+	(wire
+		(pts
+			(xy 496.57 157.48) (xy 501.65 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "826ec80f-f15e-4bc5-bb46-fa9ffc3f7a98")
+	)
+	(wire
+		(pts
+			(xy 679.45 495.3) (xy 674.37 495.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82ead35a-fb17-4277-b605-8eda8478ebe4")
+	)
+	(wire
+		(pts
+			(xy 692.15 350.52) (xy 697.23 350.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "859999a6-6ab6-44dc-a54e-9a2fa225d646")
+	)
+	(wire
+		(pts
+			(xy 92.71 254) (xy 87.63 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85bc0dfe-1065-4f47-aa9a-991eedf4ca5d")
+	)
+	(wire
+		(pts
+			(xy 300.99 254) (xy 306.07 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8aaf3af0-a6c2-4252-9b83-58c885fb8f71")
+	)
+	(wire
+		(pts
+			(xy 483.87 543.56) (xy 478.79 543.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d4ffb67-2231-4b9e-a1a9-a883042c5d92")
+	)
+	(wire
+		(pts
+			(xy 1070.61 350.52) (xy 1065.53 350.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "911ed5dc-ba5d-4238-ae3b-e10948bf0e92")
+	)
+	(wire
+		(pts
+			(xy 875.03 543.56) (xy 869.95 543.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96284d71-fe9b-4c19-955d-6a55671c2044")
+	)
+	(wire
+		(pts
+			(xy 887.73 495.3) (xy 892.81 495.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98791763-3c00-4bc8-a4c2-da148dee2548")
+	)
+	(wire
+		(pts
+			(xy 692.15 254) (xy 697.23 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9907d5f8-7857-4f78-9e89-c279ed55da07")
+	)
+	(wire
+		(pts
+			(xy 692.15 543.56) (xy 697.23 543.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ab85812-a8e9-49a1-b31d-76a7e5fecd73")
+	)
+	(wire
+		(pts
+			(xy 105.41 543.56) (xy 110.49 543.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9db1faec-94e2-429f-94ca-b32d0f30e2d1")
+	)
+	(wire
+		(pts
+			(xy 300.99 398.78) (xy 306.07 398.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ec78fca-174a-4a3d-adc8-f7a550967904")
+	)
+	(wire
+		(pts
+			(xy 1070.61 60.96) (xy 1065.53 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f11d047-844e-44c1-8de2-765b5b227054")
+	)
+	(wire
+		(pts
+			(xy 288.29 495.3) (xy 283.21 495.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f217cdb-073a-47d9-a6e9-22fbf3c8f98a")
+	)
+	(wire
+		(pts
+			(xy 288.29 254) (xy 283.21 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9fb4f7a1-a7d9-4fa5-bc46-ae0815241206")
+	)
+	(wire
+		(pts
+			(xy 288.29 398.78) (xy 283.21 398.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2bd4323-7a61-4b95-bd92-b503b2597a5a")
+	)
+	(wire
+		(pts
+			(xy 300.99 60.96) (xy 306.07 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a651ce2d-c418-4eb7-bd22-bd4b74e29c4e")
+	)
+	(wire
+		(pts
+			(xy 496.57 543.56) (xy 501.65 543.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab068dad-24e2-4a2e-a70a-905c2cf0b0e9")
+	)
+	(wire
+		(pts
+			(xy 105.41 495.3) (xy 110.49 495.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af224488-a426-443c-8e42-4f8b2cf16eed")
+	)
+	(wire
+		(pts
+			(xy 92.71 205.74) (xy 87.63 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf2db4fd-77b3-4553-be11-47c0fc13c62c")
+	)
+	(wire
+		(pts
+			(xy 679.45 447.04) (xy 674.37 447.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bfe47445-8cbe-4f8c-abfa-6a2140b5dc4b")
+	)
+	(wire
+		(pts
+			(xy 1083.31 350.52) (xy 1088.39 350.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0bd3909-95cf-404c-a702-758f636c7332")
+	)
+	(wire
+		(pts
+			(xy 887.73 60.96) (xy 892.81 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4494e0f-658b-4c4c-8ee2-14c3c588d0e2")
+	)
+	(wire
+		(pts
+			(xy 1070.61 254) (xy 1065.53 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c46e639a-a5d4-4c46-9100-7f7e2ca43d1c")
+	)
+	(wire
+		(pts
+			(xy 679.45 350.52) (xy 674.37 350.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4e5e55f-4aa1-4155-bd47-e70f9d2c80a5")
+	)
+	(wire
+		(pts
+			(xy 300.99 543.56) (xy 306.07 543.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c5f66164-a577-4bb1-ab7a-37494516ec2b")
+	)
+	(wire
+		(pts
+			(xy 483.87 157.48) (xy 478.79 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9a59d0c-bec0-4f47-8c1b-037cb02bc2c3")
+	)
+	(wire
+		(pts
+			(xy 483.87 302.26) (xy 478.79 302.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca7182a4-c7e8-4a39-a981-1ffde2643f0e")
+	)
+	(wire
+		(pts
+			(xy 887.73 350.52) (xy 892.81 350.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cbfc258b-d263-4eb9-b95a-46fe760946e7")
+	)
+	(wire
+		(pts
+			(xy 679.45 254) (xy 674.37 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc132e4b-985e-4bd5-91e0-d94d38e4cd23")
+	)
+	(wire
+		(pts
+			(xy 105.41 398.78) (xy 110.49 398.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce83a1e6-be91-4ed1-96c1-48796430afd3")
+	)
+	(wire
+		(pts
+			(xy 288.29 543.56) (xy 283.21 543.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0011f58-680f-4a2c-94d5-eafcdabe0ff9")
+	)
+	(wire
+		(pts
+			(xy 496.57 302.26) (xy 501.65 302.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2ff5704-98d6-4f1a-8766-2c81d427f764")
+	)
+	(wire
+		(pts
+			(xy 1070.61 447.04) (xy 1065.53 447.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5b76037-8218-4f8e-802d-1d2c61608dbb")
+	)
+	(wire
+		(pts
+			(xy 105.41 205.74) (xy 110.49 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc0ec922-61d2-4deb-9833-4c180531ad7a")
+	)
+	(wire
+		(pts
+			(xy 1083.31 447.04) (xy 1088.39 447.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc1d6748-bb41-418a-8c38-4fd0a61af1c9")
+	)
+	(wire
+		(pts
+			(xy 92.71 398.78) (xy 87.63 398.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ddaebeee-57fd-4b64-9f69-80b469a002c9")
+	)
+	(wire
+		(pts
+			(xy 875.03 205.74) (xy 869.95 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "defac0ff-3fe3-4238-8c6f-4bfe858644c2")
+	)
+	(wire
+		(pts
+			(xy 105.41 447.04) (xy 110.49 447.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df4b6f49-0fb7-4204-a682-e2ef1424e3aa")
+	)
+	(wire
+		(pts
+			(xy 483.87 109.22) (xy 478.79 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e13c148c-b356-44e8-8837-72ec8f31808e")
+	)
+	(wire
+		(pts
+			(xy 679.45 60.96) (xy 674.37 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8309bcd-b0c0-45ca-b48f-f2b8f1f90a0d")
+	)
+	(wire
+		(pts
+			(xy 887.73 302.26) (xy 892.81 302.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8c15781-971d-4541-89b1-4759dc182362")
+	)
+	(wire
+		(pts
+			(xy 679.45 109.22) (xy 674.37 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec08af62-024c-4c28-89ca-f42fadb25492")
+	)
+	(wire
+		(pts
+			(xy 92.71 543.56) (xy 87.63 543.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee8bc935-0e9f-4e6b-90e5-0cee6c573e7a")
+	)
+	(wire
+		(pts
+			(xy 105.41 157.48) (xy 110.49 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f01ac805-7815-4414-a6f5-e44cfbc09040")
+	)
+	(wire
+		(pts
+			(xy 288.29 302.26) (xy 283.21 302.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0c44103-7c8f-4d2e-b56f-043388c193b7")
+	)
+	(wire
+		(pts
+			(xy 679.45 205.74) (xy 674.37 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f101b528-e574-4878-b5d8-ecadff7d055e")
+	)
+	(wire
+		(pts
+			(xy 1083.31 398.78) (xy 1088.39 398.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f14ec329-26bc-4abb-9783-0f484a64f2cd")
+	)
+	(wire
+		(pts
+			(xy 105.41 350.52) (xy 110.49 350.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f25b9c8f-f399-4c96-8a11-95b1ed34f9fa")
+	)
+	(wire
+		(pts
+			(xy 1070.61 543.56) (xy 1065.53 543.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f2e9e9f9-a604-462d-b7f0-2afd99f53dc6")
+	)
+	(wire
+		(pts
+			(xy 887.73 254) (xy 892.81 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3ff37a2-ec5c-4e95-a1e4-87a02a36afd8")
+	)
+	(wire
+		(pts
+			(xy 496.57 398.78) (xy 501.65 398.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8a4eeb4-7701-4694-9ebe-844c6831f2d1")
+	)
+	(wire
+		(pts
+			(xy 483.87 398.78) (xy 478.79 398.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f989199d-2437-4646-82f6-7d28af4c1d5f")
+	)
+	(wire
+		(pts
+			(xy 300.99 495.3) (xy 306.07 495.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fdc96b49-3f05-4f43-8433-b032068dbfc5")
+	)
+	(wire
+		(pts
+			(xy 875.03 447.04) (xy 869.95 447.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ffd1b0d3-889d-4aba-8d3e-1eb0ad1f784e")
+	)
+	(global_label "RK_VCC_1V8_S0"
+		(shape passive)
+		(at 87.63 350.52 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "00cc63d1-1482-4436-8adb-2e215633552a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 87.63 350.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_UART_TX"
+		(shape passive)
+		(at 1088.39 60.96 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "03526f45-bb63-4981-9437-88104717509b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 1088.39 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_UART_RX"
+		(shape passive)
+		(at 110.49 109.22 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "04cb4dfd-6bcb-4bdb-8813-2e6728fac221")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 110.49 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_I2C2_BIAS"
+		(shape passive)
+		(at 501.65 350.52 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "055a7caa-e608-485e-b954-fa6aa9447042")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 501.65 350.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_GPIO4"
+		(shape passive)
+		(at 1088.39 109.22 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "09526255-5058-4622-96ec-f852de8dacff")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 1088.39 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_3V3"
+		(shape passive)
+		(at 1065.53 543.56 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "0aa6c3fa-fb61-47ec-b84f-32bbbd9759e6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 1065.53 543.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_3V3"
+		(shape passive)
+		(at 478.79 350.52 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "0ad37f1e-3950-4856-a6fd-1886f72ca4d0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 478.79 350.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "SHARED_SUP_3V3"
+		(shape passive)
+		(at 306.07 447.04 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "0d9b7832-45f5-4463-a060-631432121d5e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 306.07 447.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_RAW_SPI_CS1"
+		(shape passive)
+		(at 87.63 205.74 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "13f9fc27-040d-469b-ac1c-10c08a04dcba")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 87.63 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_I2C_SDA"
+		(shape passive)
+		(at 501.65 60.96 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "1c0f7132-119d-4102-bd36-ba212f2c0b4f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 501.65 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_RAW_UART_TX"
+		(shape passive)
+		(at 1065.53 60.96 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "1c3ef000-8370-4e70-97e8-3a973bfb7778")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 1065.53 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_RAW_CAN_RX"
+		(shape passive)
+		(at 869.95 254 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "1d1019b0-5ec9-4340-8cc0-e1860bc0191b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 869.95 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_RAW_UART_RX"
+		(shape passive)
+		(at 87.63 109.22 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "21f26f6a-0a30-4e95-9cb3-95a0655a6436")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 87.63 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_PWM2"
+		(shape passive)
+		(at 110.49 254 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "225a810a-4e19-4b2d-a7a0-70fb1d7d2093")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 110.49 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_3V3_SW_ILIM"
+		(shape passive)
+		(at 87.63 447.04 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "226546ac-6a0c-4141-939c-db6087f7a50c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 87.63 447.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_SPI_CS0"
+		(shape passive)
+		(at 1088.39 157.48 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "2397d0de-1f54-4087-9be6-2f7b72a56e61")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 1088.39 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_3V3"
+		(shape passive)
+		(at 1088.39 302.26 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "261c3897-10dd-43ba-8631-74e32a45144e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 1088.39 302.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_VCC_1V8_S0"
+		(shape passive)
+		(at 1088.39 495.3 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "294236d3-7082-4f95-a668-f41bf3c5c571")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 1088.39 495.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 306.07 350.52 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "29a7b204-ff03-4abf-aa57-958a7423aad1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 306.07 350.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_3V3"
+		(shape passive)
+		(at 478.79 398.78 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "29f1861d-48cb-4b56-b484-ea602d3ab4cc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 478.79 398.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_VCC_1V8_S0"
+		(shape passive)
+		(at 892.81 495.3 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "2a6052b7-6344-42bf-9492-88af6ceff30e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 892.81 495.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_JTAG_VTREF"
+		(shape passive)
+		(at 697.23 398.78 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "2c0bbf48-a3f4-4281-acd5-ab0bcd01c9e7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 697.23 398.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_RAW_GPIO6"
+		(shape passive)
+		(at 674.37 157.48 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "2eb4e62d-001b-4181-b084-f137b206391f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 674.37 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_5V"
+		(shape passive)
+		(at 674.37 495.3 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "3359711d-e149-48c1-addb-13389c097224")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 674.37 495.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_RAW_GPIO7"
+		(shape passive)
+		(at 674.37 205.74 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "33f4cc9e-b5bc-4b2e-9277-a0a8265bc91e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 674.37 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 306.07 543.56 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "362cec34-bf55-41e9-9b76-6cb366cdc3a7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 306.07 543.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_3V3"
+		(shape passive)
+		(at 283.21 350.52 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "3e9bf414-4fac-48fc-9eea-db3f9bdcb170")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 283.21 350.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_5V_SW_ILIM"
+		(shape passive)
+		(at 87.63 495.3 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "3f3bb28b-c466-4709-b946-677f576f4fc5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 87.63 495.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_VCC_1V8_S0"
+		(shape passive)
+		(at 501.65 302.26 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "40e267d9-a3c5-492d-8b65-3044e338f77a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 501.65 302.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_GPIO10"
+		(shape passive)
+		(at 501.65 254 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "418b0db1-af5c-4917-85e9-e22791d5e286")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 501.65 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_3V3"
+		(shape passive)
+		(at 892.81 302.26 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "422c1d9a-3086-4020-a5fb-ba945920c533")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 892.81 302.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_RAW_I2C2_SDA"
+		(shape passive)
+		(at 283.21 205.74 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "439c7dec-49bf-494a-85c4-dacd257aab4f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 283.21 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_3V3_SW_EN"
+		(shape passive)
+		(at 869.95 398.78 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "45e8a127-6ff1-4ba9-86f3-6e0cdf511b32")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 869.95 398.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_GPIO9"
+		(shape passive)
+		(at 306.07 254 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "49d26dbd-318f-4c59-8b89-fde6b34d86b7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 306.07 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_SPI_SCLK"
+		(shape passive)
+		(at 892.81 157.48 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "49fa97b8-4650-4a93-a384-8731b47860a2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 892.81 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_RAW_I2C2_SCL"
+		(shape passive)
+		(at 674.37 350.52 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "4c84d4a3-538a-4021-84eb-78e5d368cef2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 674.37 350.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_RAW_SPI_SCLK"
+		(shape passive)
+		(at 869.95 157.48 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "4e29abb9-c868-49f7-8e20-5c9127860f2a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 869.95 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_5V_SW_EN"
+		(shape passive)
+		(at 1088.39 447.04 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "4f0504e2-e1c8-4965-906e-4f226c429f29")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 1088.39 447.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_I2C2_SDA"
+		(shape passive)
+		(at 306.07 205.74 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "5192b769-64ee-40ec-85b3-56bd1d5c7e75")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 306.07 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_XLT_SPI1_OE2_N"
+		(shape passive)
+		(at 674.37 543.56 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "55b948fc-9035-4060-9dc2-a7dc1cb8d13c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 674.37 543.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_I2C2_SDA"
+		(shape passive)
+		(at 87.63 398.78 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "57af25be-43f2-414c-b37c-d7fb7d445bb5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 87.63 398.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_GPIO8"
+		(shape passive)
+		(at 892.81 205.74 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "57f9e3dd-7d2a-4f68-8a29-e03b4bf1b0fe")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 892.81 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_I2C2_SCL"
+		(shape passive)
+		(at 1065.53 350.52 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "5825a910-d04c-41f0-8dbf-7a0e799e16aa")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 1065.53 350.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 501.65 398.78 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "5b389073-822e-41de-9921-465707162791")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 501.65 398.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_I2C_BIAS"
+		(shape passive)
+		(at 306.07 302.26 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "5bf35136-744a-494f-aaf5-82c8e8cd25c6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 306.07 302.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_RAW_CAN_TX"
+		(shape passive)
+		(at 674.37 254 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "5c5e3508-5e00-417d-8c14-f22485c0cdf6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 674.37 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 892.81 543.56 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "5d5b7aaa-c834-4f91-a6f1-49f963701bbb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 892.81 543.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_3V3_SW_FAULT_N"
+		(shape passive)
+		(at 283.21 447.04 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "5ef8ae33-da99-4727-a3ce-13d736217a96")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 283.21 447.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 697.23 495.3 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "5f505383-61cf-4968-b983-3f5526685793")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 697.23 495.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_VCC_1V8_S0"
+		(shape passive)
+		(at 697.23 302.26 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "5f5ca5d6-22d0-407d-a1b6-8a94985f3cbd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 697.23 302.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_GPIO6"
+		(shape passive)
+		(at 697.23 157.48 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "634baa56-8ece-4398-b4bc-a15d57bc38a1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 697.23 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_RAW_I2C_SCL"
+		(shape passive)
+		(at 674.37 60.96 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "697402f1-dd6c-458e-81a4-895afa3e5206")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 674.37 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_RAW_GPIO0"
+		(shape passive)
+		(at 869.95 60.96 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "6bfb8a00-3d63-45f9-8f03-5a48613c7ae0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 869.95 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_GPIO3"
+		(shape passive)
+		(at 892.81 109.22 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "6c7543e4-61fe-4944-ada6-780b80d067bd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 892.81 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_RAW_SPI_CS0"
+		(shape passive)
+		(at 1065.53 157.48 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "6cd6b567-15b8-4551-8a1c-24edcc2e60e4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 1065.53 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_VCC_1V8_S0"
+		(shape passive)
+		(at 283.21 398.78 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "6d03d9a2-bba8-4560-86ca-72efe498ed75")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 283.21 398.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "SHARED_5V_PERIPH"
+		(shape passive)
+		(at 478.79 495.3 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "71be93f1-226c-4320-9486-0df8fd2fdb03")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 478.79 495.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_RAW_GPIO11"
+		(shape passive)
+		(at 1065.53 254 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "720bf8ec-3ef5-4ec8-87f5-99ddaf1692d4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 1065.53 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_RAW_I2C2_SCL"
+		(shape passive)
+		(at 478.79 205.74 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "73eac2b3-f722-4eb3-b0dd-2208bb748022")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 478.79 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_VCC_1V8_S0"
+		(shape passive)
+		(at 501.65 543.56 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "73fd0f85-cfda-44d3-be5f-e05aaa00a76a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 501.65 543.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_GPIO1"
+		(shape passive)
+		(at 306.07 109.22 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "769a9bfa-7544-4967-9777-0443500f0033")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 306.07 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_RAW_SPI_MOSI"
+		(shape passive)
+		(at 283.21 157.48 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "77bc6039-fbe3-4167-a612-7aac3de03678")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 283.21 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_VCC_1V8_S0"
+		(shape passive)
+		(at 697.23 543.56 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "77da9863-9f41-4b29-a758-4e8fedfcffad")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 697.23 543.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_RAW_PWM0"
+		(shape passive)
+		(at 478.79 109.22 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "7855bab0-eed2-4fea-9c1e-859aaf3c3727")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 478.79 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 1088.39 543.56 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "78850b73-1570-432e-8416-83425eb05811")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 1088.39 543.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 110.49 350.52 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "7a5ca673-a1eb-4951-a072-9abe567c522a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 110.49 350.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_RAW_GPIO5"
+		(shape passive)
+		(at 87.63 157.48 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "7b0ae9ea-762f-46c2-b4fd-dc19bf0c7c37")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 87.63 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "SHARED_3V3"
+		(shape passive)
+		(at 87.63 60.96 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "7b0e2de1-50e5-405e-ac09-20c5eb463198")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 87.63 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_I2C_SCL"
+		(shape passive)
+		(at 697.23 60.96 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "7b31604f-9d6b-4ded-ac5a-b87f6bf25755")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 697.23 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 501.65 495.3 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "7b926dec-7df3-4768-9095-c530a840f4f2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 501.65 495.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_CAN_TX"
+		(shape passive)
+		(at 697.23 254 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "7ba7fdd2-1ef2-46ce-86c1-2e535bd5ff52")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 697.23 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 501.65 447.04 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "7cfb6983-5153-4107-8602-20f577412f80")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 501.65 447.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_GPIO2"
+		(shape passive)
+		(at 697.23 109.22 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "7d44d5bd-a4d1-46f1-b70f-537294f69c84")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 697.23 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 306.07 398.78 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "7fda47a3-5736-474b-8e03-e3b6ad9a1a8e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 306.07 398.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_3V3"
+		(shape passive)
+		(at 110.49 60.96 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "846939ae-6156-4e94-bdd8-08faa42498b3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 110.49 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_CAN_RX"
+		(shape passive)
+		(at 892.81 254 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "8687385d-71ce-484a-b05e-23fc4cb8f1a7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 892.81 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_RAW_I2C2_SDA"
+		(shape passive)
+		(at 869.95 350.52 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "87578ea1-3c66-4dce-879b-9603b228fc3a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 869.95 350.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_5V"
+		(shape passive)
+		(at 306.07 60.96 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "88abecbe-b118-4715-825b-3fd92fdffb32")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 306.07 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_RAW_PWM1"
+		(shape passive)
+		(at 1065.53 205.74 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "8a6a809d-569b-4796-9dd1-d2cd59aaf613")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 1065.53 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_3V3"
+		(shape passive)
+		(at 283.21 543.56 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "8c013264-7a45-4368-b776-a89f998200f2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 283.21 543.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_POWER_ENABLE"
+		(shape passive)
+		(at 1065.53 447.04 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "8f3c91ee-795b-420b-aa1f-9b401b2f090c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 1065.53 447.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_RAW_SPI_MISO"
+		(shape passive)
+		(at 478.79 157.48 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "8f3cd366-9a39-41ea-b2cd-38f515fcf3bf")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 478.79 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_GPIO11"
+		(shape passive)
+		(at 1088.39 254 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "8f732019-c41d-423b-94f1-a541eea392a7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 1088.39 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_I2C_SDA"
+		(shape passive)
+		(at 1065.53 302.26 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "8fd93b0f-37cb-44a7-93c0-40ba19eaa578")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 1065.53 302.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 110.49 447.04 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "8fe7c8fe-6f43-42d5-b818-ce1468a871f8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 110.49 447.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_GPIO0"
+		(shape passive)
+		(at 892.81 60.96 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "903f1b75-b5fa-4d4c-92cd-dad9852f700d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 892.81 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_RAW_GPIO8"
+		(shape passive)
+		(at 869.95 205.74 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "906ba048-12fe-43b0-b3a9-3c032a3c45b7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 869.95 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_VCC_1V8_S0"
+		(shape passive)
+		(at 892.81 350.52 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "93b36a40-bc51-4e52-a130-663a3e5379ae")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 892.81 350.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_RAW_GPIO9"
+		(shape passive)
+		(at 283.21 254 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "93c34640-c9af-426a-ae1a-3ff006251345")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 283.21 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 110.49 495.3 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "952abef6-626f-4f9b-b8c2-2c00a6a9986d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 110.49 495.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_SPI_CS1"
+		(shape passive)
+		(at 110.49 205.74 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "97290a34-4ac9-423f-ad71-ddf01e2ec35c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 110.49 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_XLT_SPI0_OE1_N"
+		(shape passive)
+		(at 869.95 495.3 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "975f2906-cc7b-415e-b6fb-0c1836a73e79")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 869.95 495.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_RAW_GPIO2"
+		(shape passive)
+		(at 674.37 109.22 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "99e9a376-aefa-4c8e-a1a1-1fdca208a5d7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 674.37 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_VCC_1V8_S0"
+		(shape passive)
+		(at 674.37 398.78 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "9b3c0bb8-a154-403f-853e-752f2e135291")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 674.37 398.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_3V3"
+		(shape passive)
+		(at 674.37 447.04 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "9c71773d-834c-45ef-b0bd-ffa457786f5f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 674.37 447.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_PWM1"
+		(shape passive)
+		(at 1088.39 205.74 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "9dcd5e86-6286-4c57-88ae-65ad03367578")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 1088.39 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_3V3"
+		(shape passive)
+		(at 1088.39 350.52 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "9faa31dc-61fc-4f85-9241-eecfe85ebb89")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 1088.39 350.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_VCC_1V8_S0"
+		(shape passive)
+		(at 869.95 543.56 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "9fb44d36-5234-48fe-ab56-416efce92e95")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 869.95 543.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "SHARED_5V_PERIPH"
+		(shape passive)
+		(at 283.21 60.96 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "a3b6ffb7-088c-4fc7-8f6c-2525fb59aa8e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 283.21 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_RAW_I2C_SCL"
+		(shape passive)
+		(at 478.79 302.26 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "a636f25a-df03-4e22-8095-23a57677e92f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 478.79 302.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_POWER_ENABLE"
+		(shape passive)
+		(at 1065.53 398.78 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "a7d32569-5a67-4f83-b1e5-7853d81477b2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 1065.53 398.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_3V3"
+		(shape passive)
+		(at 110.49 398.78 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "a857a58d-a507-47a4-98e6-1bdf677cdfc0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 110.49 398.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_VCC_1V8_S0"
+		(shape passive)
+		(at 87.63 543.56 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "b14fc882-ff0a-4dac-929d-9522f7f8be55")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 87.63 543.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_RAW_GPIO4"
+		(shape passive)
+		(at 1065.53 109.22 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "b88fd007-61c6-4040-a90d-51b392b0e72d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 1065.53 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_5V_SW_EN"
+		(shape passive)
+		(at 869.95 447.04 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "ba424976-eda2-44dc-bda7-a4e28079a809")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 869.95 447.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_RAW_I2C_SDA"
+		(shape passive)
+		(at 674.37 302.26 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "c0ecc527-edb1-4995-960a-16f57aaa26d3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 674.37 302.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "SHARED_SUP_3V3"
+		(shape passive)
+		(at 306.07 495.3 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "c87b2630-2b6c-4c9d-9d08-cdf3db834068")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 306.07 495.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_RAW_GPIO1"
+		(shape passive)
+		(at 283.21 109.22 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "cc246791-0ca5-41c1-9b83-f4fcfae4c5db")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 283.21 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	
+	(global_label "RK_GPIO_XLT_SPI1_OE1_N"
+		(shape passive)
+		(at 478.79 543.56 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "cfc8f2d8-b68b-4281-a366-53754b16f007")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 478.79 543.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_RAW_PWM2"
+		(shape passive)
+		(at 87.63 254 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "d15f6cae-3595-406e-8441-d42ffdf34b0b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 87.63 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_RAW_GPIO10"
+		(shape passive)
+		(at 478.79 254 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "d3513af0-3cea-4ac4-ba15-836d3aef48eb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 478.79 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_GPIO7"
+		(shape passive)
+		(at 697.23 205.74 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "d406f2fd-c925-48de-a570-24d0e6f6ca08")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 697.23 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 892.81 447.04 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "d78b121d-c2d4-4dd7-9837-31b64d206943")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 892.81 447.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 697.23 447.04 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "d8dddce3-572c-4c67-b37b-04b521545471")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 697.23 447.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_5V_SW_FAULT_N"
+		(shape passive)
+		(at 283.21 495.3 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "d8ed0e53-f84f-4d57-9378-a5436faa4b3a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 283.21 495.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "SHARED_3V3"
+		(shape passive)
+		(at 478.79 447.04 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "e2a4c3d2-702e-497b-b433-01bfdb46e87c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 478.79 447.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_VCC_1V8_S0"
+		(shape passive)
+		(at 697.23 350.52 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "e51b8f62-0c95-4750-b8b3-bf874c97c359")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 697.23 350.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_GPIO5"
+		(shape passive)
+		(at 110.49 157.48 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "e6fe3f45-6000-49dc-b406-71d5eba3cb60")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 110.49 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_RAW_I2C_SDA"
+		(shape passive)
+		(at 478.79 60.96 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "e77b29ad-9f5a-4747-9373-76333024af6e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 478.79 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 110.49 543.56 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "ea4984a0-2c38-47da-9a67-3972072c305f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 110.49 543.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_3V3"
+		(shape passive)
+		(at 283.21 302.26 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "eee91ad1-a629-4b22-9e20-c12611fd1215")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 283.21 302.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_3V3_SW_EN"
+		(shape passive)
+		(at 1088.39 398.78 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "f319c741-c0eb-4247-93c4-68cd3aac659c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 1088.39 398.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_SPI_MOSI"
+		(shape passive)
+		(at 306.07 157.48 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "f47193c0-4e86-446e-946c-a402ae510df8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 306.07 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_I2C_SCL"
+		(shape passive)
+		(at 869.95 302.26 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "f5d8cf5d-3a1a-4293-9b61-ae20f248b359")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 869.95 302.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_I2C2_SCL"
+		(shape passive)
+		(at 501.65 205.74 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "f6ef2afa-6ef7-44f9-a6d3-06d8f78ef999")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 501.65 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_JTAG_VTREF"
+		(shape passive)
+		(at 87.63 302.26 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "fa557912-a109-4fa4-83d9-0db7a662ff5e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 87.63 302.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_RAW_GPIO3"
+		(shape passive)
+		(at 869.95 109.22 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "fb4202f9-ef0c-4a4e-86c1-7a1a08cf9b2d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 869.95 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_PWM0"
+		(shape passive)
+		(at 501.65 109.22 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "fc492352-34e3-4ceb-b4d1-1c4b17e81727")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 501.65 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 892.81 398.78 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "fca562de-7293-4b39-8d44-8c1a6f8dd42e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 892.81 398.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_XLT_SPI0_OE2_N"
+		(shape passive)
+		(at 1065.53 495.3 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "fef534d9-1303-4256-9ae8-8fa5a604b072")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 1065.53 495.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_GPIO_SPI_MISO"
+		(shape passive)
+		(at 501.65 157.48 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "ff909775-fb29-424f-9211-04cf9ec11d47")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 501.65 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 490.22 157.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "00bd9f34-9d03-4d70-abd8-0ebeb2b9d4d4")
+		(property "Reference" "R484"
+			(at 490.22 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "0R / translator HOLD"
+			(at 490.22 153.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 490.22 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 490.22 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 490.22 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 490.22 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6c6e28ba-f752-4aba-9f77-fd799d427bdb")
+		)
+		(pin "2"
+			(uuid "8355ffaa-f8c5-4d0f-8637-126ff4fbdd22")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R484")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(dnp no)
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 881.38 157.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "03039630-aeb0-4206-b9e9-8b8be86750c8")
+		(property "Reference" "R486"
+			(at 881.38 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "0R / translator HOLD"
+			(at 881.38 153.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 881.38 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 881.38 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 881.38 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 881.38 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6f543642-7c13-4e6a-b013-ba63c61ca5d6")
+		)
+		(pin "2"
+			(uuid "766f8527-bd22-4d0f-ac2a-b8ae2fdeefe6")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R486")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(dnp no)
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 99.06 398.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "0341dac0-1682-4d7e-968b-39dfb055b1f8")
+		(property "Reference" "R659"
+			(at 99.06 392.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 99.06 394.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 99.06 398.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 99.06 398.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 99.06 398.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 99.06 398.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bedff317-a5a9-4e98-96a4-d209341d2757")
+		)
+		(pin "2"
+			(uuid "91ef6ebe-e2a0-488b-b5ba-222e6a0b6a7f")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R659")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(dnp no)
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 1076.96 254 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "04155879-2e7f-4334-9eaf-a9586924b37f")
+		(property "Reference" "R499"
+			(at 1076.96 247.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "0R / translator HOLD"
+			(at 1076.96 250.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 1076.96 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 1076.96 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 1076.96 254 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 1076.96 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c64382f9-546e-48c8-a75b-a9186c29a4a8")
+		)
+		(pin "2"
+			(uuid "f5a78120-7f19-40b4-bc46-ece5fb5625ba")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R499")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(dnp no)
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 490.22 350.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0ac487b9-44e8-4026-8b1d-20cfccf3d952")
+		(property "Reference" "R655"
+			(at 490.22 344.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "200k"
+			(at 490.22 346.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 490.22 350.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 490.22 350.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 490.22 350.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 490.22 350.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2b927e9c-5753-4150-bbf1-7404227f5413")
+		)
+		(pin "2"
+			(uuid "5dc40578-e884-48e8-bc5b-55399c824576")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R655")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 685.8 543.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "12b333bd-0ad5-46d7-81fd-0fb3b9c71eb8")
+		(property "Reference" "R786"
+			(at 685.8 537.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "10k default disabled"
+			(at 685.8 539.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 685.8 543.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 685.8 543.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 685.8 543.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 685.8 543.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "eb577ade-ee91-4978-a0a2-e9b1c1786dc1")
+		)
+		(pin "2"
+			(uuid "5eb2a5e1-9730-486b-a859-65ed38358424")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R786")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 294.64 302.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "19469cc0-54a1-4d2f-b14e-7b0527bbdd35")
+		(property "Reference" "R650"
+			(at 294.64 295.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "200k"
+			(at 294.64 298.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 294.64 302.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 294.64 302.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 294.64 302.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 294.64 302.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0d7bfb4a-dbd6-4146-90e5-91d6e166815d")
+		)
+		(pin "2"
+			(uuid "1f89b3ef-3b61-421d-9259-49f9953a8a29")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R650")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:C_1e49f0cc6d4c55")
+		(at 490.22 398.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1c9f0dbd-0643-447f-84fd-0732f09049a9")
+		(property "Reference" "C988"
+			(at 490.22 392.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 490.22 394.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 490.22 398.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 490.22 398.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 490.22 398.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 490.22 398.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "050d5cb7-370a-4466-a4c3-3ebfccd0f224")
+		)
+		(pin "2"
+			(uuid "4aa5e943-211c-4182-9464-c9badf75d2cf")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "C988")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 490.22 205.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "1f5a2116-98bb-4801-a398-fdb3083c806a")
+		(property "Reference" "R490"
+			(at 490.22 199.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "0R / translator HOLD"
+			(at 490.22 201.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 490.22 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 490.22 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 490.22 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 490.22 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "840f4f13-5383-41ac-b2c4-f93678770029")
+		)
+		(pin "2"
+			(uuid "5f5ca69b-ae71-4151-bbe0-8e785d98afa0")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R490")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(dnp no)
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 881.38 109.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "29111f52-12a1-4161-87e1-1a0e5f3b029a")
+		(property "Reference" "R480"
+			(at 881.38 102.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "0R / translator HOLD"
+			(at 881.38 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 881.38 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 881.38 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 881.38 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 881.38 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8ea25b79-64c5-484c-bd4b-73bac708eaa4")
+		)
+		(pin "2"
+			(uuid "6548a132-6919-4fd9-bed0-f01101b3c7d4")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R480")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(dnp no)
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:C_1e49f0cc6d4c55")
+		(at 490.22 495.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2a133ddd-dc5d-423d-989b-c90b7cccc35e")
+		(property "Reference" "C1048"
+			(at 490.22 488.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 490.22 491.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 490.22 495.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 490.22 495.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 490.22 495.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 490.22 495.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fd2de16a-4170-4bcd-bc9d-be7d134520dd")
+		)
+		(pin "2"
+			(uuid "015e861c-e2d0-4e2d-a2d4-56bb4aa51709")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "C1048")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 294.64 205.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "2bcb683f-afa9-4edf-b780-91e6db5e1498")
+		(property "Reference" "R489"
+			(at 294.64 199.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "0R / translator HOLD"
+			(at 294.64 201.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 294.64 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 294.64 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 294.64 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 294.64 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "818347ce-2a5d-46c9-a8c9-742199fa858c")
+		)
+		(pin "2"
+			(uuid "ae56e52d-2a7c-4532-8100-e89fc4b5b818")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R489")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(dnp no)
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 99.06 447.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2d082d50-d0cd-402f-911f-a86597fc1767")
+		(property "Reference" "R777"
+			(at 99.06 440.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "28.7k 1% ILIM review"
+			(at 99.06 443.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 99.06 447.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 99.06 447.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 99.06 447.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 99.06 447.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "af967bd8-aa34-4309-88c1-0cd90d098862")
+		)
+		(pin "2"
+			(uuid "2a7ebab3-e6c2-4378-ab8b-cd59f195fde9")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R777")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 881.38 495.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "31a9400b-a16c-4908-a5d2-ca471e902811")
+		(property "Reference" "R783"
+			(at 881.38 488.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "10k default disabled"
+			(at 881.38 491.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 881.38 495.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 881.38 495.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 881.38 495.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 881.38 495.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3a12a538-1738-40dc-8715-fe958919d0fa")
+		)
+		(pin "2"
+			(uuid "5754050c-cd13-4528-8706-2671b8a895fd")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R783")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 99.06 205.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "3995d601-57dc-427e-95a4-23ad5ddd02f7")
+		(property "Reference" "R488"
+			(at 99.06 199.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "0R / translator HOLD"
+			(at 99.06 201.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 99.06 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 99.06 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 99.06 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 99.06 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e73831ed-4549-4db2-b2ec-afd2b491b747")
+		)
+		(pin "2"
+			(uuid "52275243-a54f-4324-a3c1-c80e201f3a14")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R488")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(dnp no)
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:C_1e49f0cc6d4c55")
+		(at 99.06 543.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3c9f1fed-84a5-432c-b371-38a158fe60b9")
+		(property "Reference" "C1050"
+			(at 99.06 537.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 99.06 539.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 99.06 543.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 99.06 543.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 99.06 543.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 99.06 543.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3b822c01-3e19-45cf-ad51-c09bdfc3cba8")
+		)
+		(pin "2"
+			(uuid "b140b080-a047-48f2-be4b-d0fe3127a9ed")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "C1050")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:C_1e49f0cc6d4c55")
+		(at 490.22 447.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3dc03273-7d13-4b2f-9e87-70bab16a2c3e")
+		(property "Reference" "C1046"
+			(at 490.22 440.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 490.22 443.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 490.22 447.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 490.22 447.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 490.22 447.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 490.22 447.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3af8dcf0-33ca-448d-8bf6-ed99bc45cd7a")
+		)
+		(pin "2"
+			(uuid "70a8c5ec-35c1-429a-8fc8-79772b671d76")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "C1046")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 1076.96 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "40271072-d5bf-4574-9ae0-5655a85359be")
+		(property "Reference" "R475"
+			(at 1076.96 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "0R / translator HOLD"
+			(at 1076.96 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 1076.96 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 1076.96 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 1076.96 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 1076.96 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b3c9c2fa-bc96-4420-a5a7-bd602c575937")
+		)
+		(pin "2"
+			(uuid "a90f1034-ff83-49e0-8478-11a0dcf50ce7")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R475")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(dnp no)
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 294.64 109.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "474e3fb6-4763-4234-bcc4-823fb4ef8ab2")
+		(property "Reference" "R477"
+			(at 294.64 102.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "0R / translator HOLD"
+			(at 294.64 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 294.64 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 294.64 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 294.64 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 294.64 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a1275df8-4fa8-46ae-8eb8-f576fac38972")
+		)
+		(pin "2"
+			(uuid "288ed153-b128-4714-8bb8-c5fa49aef25c")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R477")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(dnp no)
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 490.22 109.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "48837e1a-9fd8-4afe-af41-8515778d9630")
+		(property "Reference" "R478"
+			(at 490.22 102.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "0R / translator HOLD"
+			(at 490.22 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 490.22 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 490.22 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 490.22 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 490.22 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "074c7ba4-8c0d-41a8-a9e3-1459bf31b259")
+		)
+		(pin "2"
+			(uuid "23f4bfeb-326e-4629-a5be-a59255e348df")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R478")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(dnp no)
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:C_1e49f0cc6d4c55")
+		(at 294.64 350.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4a8542a6-5473-4ae4-a7ca-cc885543ad0d")
+		(property "Reference" "C986"
+			(at 294.64 344.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 294.64 346.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 294.64 350.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 294.64 350.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 294.64 350.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 294.64 350.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3daca46c-104c-4039-9bce-a44458707bec")
+		)
+		(pin "2"
+			(uuid "14333658-80ec-402f-9f8d-a8332ccbae61")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "C986")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 99.06 254 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "5c6ce899-8faa-4bb3-a9e2-5f7945dc7158")
+		(property "Reference" "R494"
+			(at 99.06 247.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "0R / translator HOLD"
+			(at 99.06 250.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 99.06 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 99.06 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 99.06 254 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 99.06 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e836bfe5-d12e-4134-a94a-c473799e94c8")
+		)
+		(pin "2"
+			(uuid "f98fe18c-6e97-465a-ab01-3c190c223b3f")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R494")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(dnp no)
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 881.38 254 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "668d4aa7-d776-4a93-a9b6-e74fb080cbcb")
+		(property "Reference" "R498"
+			(at 881.38 247.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "0R / translator HOLD"
+			(at 881.38 250.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 881.38 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 881.38 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 881.38 254 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 881.38 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6d404791-82c2-4d72-8d3f-3fc157ee5c98")
+		)
+		(pin "2"
+			(uuid "f5623954-a9f1-4c4c-92bf-e21a59fd5d6f")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R498")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(dnp no)
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 490.22 254 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "66b51885-ef95-4527-bdae-2528333bb799")
+		(property "Reference" "R496"
+			(at 490.22 247.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "0R / translator HOLD"
+			(at 490.22 250.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 490.22 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 490.22 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 490.22 254 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 490.22 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d732f7d4-d27e-4f3e-b5b9-0c6198e65d39")
+		)
+		(pin "2"
+			(uuid "f4bb159f-75bc-46af-9af8-5b3f641e9186")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R496")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(dnp no)
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 685.8 157.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "67bdecad-99a8-4122-a0ab-859c8726a002")
+		(property "Reference" "R485"
+			(at 685.8 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "0R / translator HOLD"
+			(at 685.8 153.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 685.8 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 685.8 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 685.8 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 685.8 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fd6db059-930b-4e3b-8d78-7f4cd3525bf4")
+		)
+		(pin "2"
+			(uuid "aad0e783-8c0d-4160-b551-01cfbdd83289")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R485")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(dnp no)
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 1076.96 302.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "6e0c7311-fa26-437c-8497-f85816c8310f")
+		(property "Reference" "R654"
+			(at 1076.96 295.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 1076.96 298.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 1076.96 302.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 1076.96 302.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 1076.96 302.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 1076.96 302.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f5ad02e7-2498-489a-bfbf-c95f1784bc92")
+		)
+		(pin "2"
+			(uuid "2830e688-475a-463b-8923-d999ab168236")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R654")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(dnp no)
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:C_1e49f0cc6d4c55")
+		(at 294.64 543.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6ef280d6-8316-41e9-810d-c53cf8d7c097")
+		(property "Reference" "C1051"
+			(at 294.64 537.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 294.64 539.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 294.64 543.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 294.64 543.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 294.64 543.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 294.64 543.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b5a9b27a-5e2a-4ff9-854b-bbbbece9d950")
+		)
+		(pin "2"
+			(uuid "18e27dea-13bf-47a9-a5fc-f936193bf7c0")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "C1051")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 294.64 157.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "6fa3344a-6155-4f80-99ba-87d86e8b9c00")
+		(property "Reference" "R483"
+			(at 294.64 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "0R / translator HOLD"
+			(at 294.64 153.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 294.64 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 294.64 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 294.64 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 294.64 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d605e15d-078d-41ee-a89c-1dcf4462c506")
+		)
+		(pin "2"
+			(uuid "8ba63398-e8dc-4272-8818-3cf7c37d735f")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R483")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(dnp no)
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 1076.96 398.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "70ef02f3-3415-4e37-89d6-8ec04cf03acd")
+		(property "Reference" "R776"
+			(at 1076.96 392.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "0R commissioning HOLD"
+			(at 1076.96 394.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 1076.96 398.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 1076.96 398.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 1076.96 398.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 1076.96 398.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "43500cd3-b277-44cf-83b3-310d9212821f")
+		)
+		(pin "2"
+			(uuid "f983a44f-9d1b-4a86-ba68-a4e60e3523ea")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R776")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(dnp no)
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 490.22 302.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "747982d2-c608-450a-b517-854ad22b8b61")
+		(property "Reference" "R651"
+			(at 490.22 295.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 490.22 298.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 490.22 302.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 490.22 302.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 490.22 302.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 490.22 302.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a6467303-61fe-42f0-b146-5c8563120fde")
+		)
+		(pin "2"
+			(uuid "1a7a2170-ae92-45ea-a730-e1c4b824a56e")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R651")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(dnp no)
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 881.38 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "74b9df70-eb05-494b-907e-4189c704888a")
+		(property "Reference" "R474"
+			(at 881.38 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "0R / translator HOLD"
+			(at 881.38 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 881.38 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 881.38 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 881.38 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 881.38 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4ea20d60-b8de-4e2d-a951-c6a000ceabf8")
+		)
+		(pin "2"
+			(uuid "8bac338c-f2a8-4779-9278-1328f3168cc1")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R474")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(dnp no)
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 881.38 447.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "784f5cfb-5e6b-4f5e-b27e-3750f3f13247")
+		(property "Reference" "R779"
+			(at 881.38 440.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "100k"
+			(at 881.38 443.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 881.38 447.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 881.38 447.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 881.38 447.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 881.38 447.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "336bd15c-a41f-4813-8b29-c41a4ed384e5")
+		)
+		(pin "2"
+			(uuid "985c5f92-d7cc-4608-b012-9be7013c0275")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R779")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:C_1e49f0cc6d4c55")
+		(at 685.8 447.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "793e40ae-0cd5-4911-a165-6ec23fe295af")
+		(property "Reference" "C1047"
+			(at 685.8 440.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "4.7uF"
+			(at 685.8 443.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 685.8 447.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 685.8 447.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 685.8 447.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 685.8 447.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ef98fccd-02b8-449b-9c6a-8b97b9e78325")
+		)
+		(pin "2"
+			(uuid "367e3ba9-4933-4137-ad7b-c20f09343ccb")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "C1047")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 685.8 205.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "7b3465cb-9301-4365-ba5b-1ba74adb8b1f")
+		(property "Reference" "R491"
+			(at 685.8 199.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "0R / translator HOLD"
+			(at 685.8 201.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 685.8 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 685.8 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 685.8 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 685.8 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "80361f41-f971-44c9-b9be-dad3dfdc9b68")
+		)
+		(pin "2"
+			(uuid "07b8b5fc-a569-4eaf-8bcc-860cd723905f")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R491")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(dnp no)
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:C_1e49f0cc6d4c55")
+		(at 99.06 350.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8001cc97-ac8c-4f6e-9656-05f7c332bb6b")
+		(property "Reference" "C985"
+			(at 99.06 344.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 99.06 346.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 99.06 350.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 99.06 350.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 99.06 350.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 99.06 350.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9fa8b922-ec7f-44b1-ae7c-82eb2416b653")
+		)
+		(pin "2"
+			(uuid "5bc74de2-59a9-4aa2-b989-8d9ac2328f5f")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "C985")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:C_1e49f0cc6d4c55")
+		(at 685.8 495.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "803b57e2-5fdd-4ef8-bfdd-5fe785aede37")
+		(property "Reference" "C1049"
+			(at 685.8 488.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "4.7uF"
+			(at 685.8 491.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 685.8 495.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 685.8 495.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 685.8 495.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 685.8 495.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4cf81057-1558-4055-966d-184664822128")
+		)
+		(pin "2"
+			(uuid "82fbcf21-4895-4c96-a15c-7e3364bcf8f2")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "C1049")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 99.06 109.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "80aff080-7e64-42c0-ad55-d73ee75df7e2")
+		(property "Reference" "R476"
+			(at 99.06 102.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "0R / translator HOLD"
+			(at 99.06 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 99.06 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 99.06 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 99.06 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 99.06 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "24fcfd6b-1967-4d85-a9d5-c99b558d9095")
+		)
+		(pin "2"
+			(uuid "4abf7d7e-a263-4415-8f1a-8b95fda0d092")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R476")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(dnp no)
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 685.8 302.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "814eafce-df6a-447c-ac51-a64fad7d84f3")
+		(property "Reference" "R652"
+			(at 685.8 295.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 685.8 298.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 685.8 302.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 685.8 302.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 685.8 302.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 685.8 302.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7c557f37-16c2-43bb-8d46-9f1a4c981a8a")
+		)
+		(pin "2"
+			(uuid "46147932-3013-4d07-b6f6-438ced1e7e0e")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R652")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(dnp no)
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 99.06 495.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8c8000bf-130a-4331-8bab-dcbc094ba588")
+		(property "Reference" "R781"
+			(at 99.06 488.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "28.7k 1% ILIM review"
+			(at 99.06 491.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 99.06 495.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 99.06 495.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 99.06 495.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 99.06 495.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e61e7b64-f54d-47fe-baed-a74afb17402b")
+		)
+		(pin "2"
+			(uuid "4cebe800-e0f3-4657-b051-e21f775f5b26")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R781")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 685.8 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "8cb049a0-b124-4993-b3dd-f5e977d4c489")
+		(property "Reference" "R473"
+			(at 685.8 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "0R / translator HOLD"
+			(at 685.8 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 685.8 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 685.8 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 685.8 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 685.8 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b69f5326-55f6-4e30-9e6f-042dcae0a8df")
+		)
+		(pin "2"
+			(uuid "e859b270-5009-4a53-811a-b2b53133cd5d")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R473")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(dnp no)
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 294.64 254 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "8f7c5485-d791-49b5-a7ee-b4a8e983590e")
+		(property "Reference" "R495"
+			(at 294.64 247.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "0R / translator HOLD"
+			(at 294.64 250.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 294.64 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 294.64 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 294.64 254 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 294.64 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0842b181-f97b-42e7-b87f-74c85c2b3686")
+		)
+		(pin "2"
+			(uuid "9b302093-8e58-48fa-bc36-d0ec3bcd3088")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R495")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(dnp no)
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 685.8 109.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "9126fabe-d8ef-4e26-946d-e8740c63d3b0")
+		(property "Reference" "R479"
+			(at 685.8 102.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "0R / translator HOLD"
+			(at 685.8 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 685.8 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 685.8 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 685.8 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 685.8 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "11729b6b-eebd-4f4b-9b71-7b4522759246")
+		)
+		(pin "2"
+			(uuid "5ef2f88e-0c87-4aa9-b839-084f20a98ef2")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R479")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(dnp no)
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:C_1e49f0cc6d4c55")
+		(at 1076.96 543.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "91840024-875b-4c11-8ea4-ff6c173821bb")
+		(property "Reference" "C1053"
+			(at 1076.96 537.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 1076.96 539.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 1076.96 543.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 1076.96 543.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 1076.96 543.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 1076.96 543.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f1694869-f5aa-4a0d-8ec4-0be554b4ab90")
+		)
+		(pin "2"
+			(uuid "8564d355-3995-4ad5-8595-a730a510819c")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "C1053")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 294.64 447.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "94c2908b-2d33-4a6a-a7c9-21ac568c07e7")
+		(property "Reference" "R778"
+			(at 294.64 440.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 294.64 443.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 294.64 447.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 294.64 447.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 294.64 447.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 294.64 447.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6047df32-ee55-48f2-91c8-6cbe7814de9f")
+		)
+		(pin "2"
+			(uuid "54e5299f-4c15-41c1-94ea-3bca3bac49df")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R778")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(dnp no)
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 685.8 350.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "974bb886-ff35-47b5-bf36-b5cfd42ea4f8")
+		(property "Reference" "R656"
+			(at 685.8 344.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 685.8 346.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 685.8 350.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 685.8 350.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 685.8 350.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 685.8 350.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f64951d9-020c-4681-8a22-e2959a071293")
+		)
+		(pin "2"
+			(uuid "fcce7e3a-008a-4f2f-afe6-68806b397418")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R656")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(dnp no)
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:C_1e49f0cc6d4c55")
+		(at 881.38 543.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9c62861e-1ee4-4273-8986-97808b9f20c9")
+		(property "Reference" "C1052"
+			(at 881.38 537.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 881.38 539.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 881.38 543.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 881.38 543.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 881.38 543.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 881.38 543.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "11660b39-0575-4bc2-a7a2-8814589d3ffd")
+		)
+		(pin "2"
+			(uuid "cc095345-e6dd-4e56-b074-4c3bb8f87f6c")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "C1052")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 685.8 254 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "a070282c-7afd-47fa-8a93-192bac72d371")
+		(property "Reference" "R497"
+			(at 685.8 247.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "0R / translator HOLD"
+			(at 685.8 250.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 685.8 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 685.8 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 685.8 254 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 685.8 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "12f88434-c6e0-4354-bb42-817258d4d38d")
+		)
+		(pin "2"
+			(uuid "579c14e4-8183-4691-9ceb-59c4aa2a7004")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R497")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(dnp no)
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 881.38 205.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "a385f443-d7e0-4fef-b632-22bbb4bc51ea")
+		(property "Reference" "R492"
+			(at 881.38 199.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "0R / translator HOLD"
+			(at 881.38 201.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 881.38 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 881.38 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 881.38 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 881.38 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "638d90dd-74ec-4021-9c2f-855e1ac8fea4")
+		)
+		(pin "2"
+			(uuid "750088ca-940a-4696-aa8b-dda67b4414ed")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R492")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(dnp no)
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 685.8 398.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "a3b91398-e8eb-4a29-8d80-27e7728844d9")
+		(property "Reference" "R660"
+			(at 685.8 392.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "0R JTAG VTREF HOLD"
+			(at 685.8 394.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 685.8 398.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 685.8 398.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 685.8 398.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 685.8 398.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c03e5b6f-b929-42d2-8b8a-5772cb626ee3")
+		)
+		(pin "2"
+			(uuid "ad2b38b6-4228-4a29-87ae-0aec69aa2d88")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R660")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(dnp no)
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 1076.96 157.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "a3c96fe4-9efb-4cb4-8b0a-0a052d598764")
+		(property "Reference" "R487"
+			(at 1076.96 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "0R / translator HOLD"
+			(at 1076.96 153.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 1076.96 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 1076.96 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 1076.96 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 1076.96 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "97954ec2-8a64-4a14-8f6f-b173c9dbe009")
+		)
+		(pin "2"
+			(uuid "bbfdee39-5d09-497f-a267-a27d071373b7")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R487")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(dnp no)
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 881.38 350.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "ae7bf1fc-415f-45b2-851a-64ec4c154148")
+		(property "Reference" "R657"
+			(at 881.38 344.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 881.38 346.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 881.38 350.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 881.38 350.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 881.38 350.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 881.38 350.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "44961241-07fc-4738-9550-63993c743967")
+		)
+		(pin "2"
+			(uuid "9f5acd9f-9812-4ccb-9f83-3633e3d70455")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R657")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(dnp no)
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 294.64 495.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "af89123e-57b0-4c82-97a5-75f2e6c7576e")
+		(property "Reference" "R782"
+			(at 294.64 488.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 294.64 491.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 294.64 495.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 294.64 495.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 294.64 495.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 294.64 495.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f32f5e8f-d83a-48ac-8569-86cb3bc7db89")
+		)
+		(pin "2"
+			(uuid "1d293e53-d707-43ff-b2a9-1533d40a61a6")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R782")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(dnp no)
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 99.06 302.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "b1cc5e8b-f98e-465b-b1a0-9f43afe6898f")
+		(property "Reference" "R500"
+			(at 99.06 295.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "0R VTREF HOLD"
+			(at 99.06 298.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 99.06 302.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 99.06 302.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 99.06 302.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 99.06 302.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4e2d6894-a791-4b60-ad69-f6dbffbd8fd2")
+		)
+		(pin "2"
+			(uuid "496b0eb6-fd37-41b6-9374-dda0b8b3491f")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R500")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(dnp no)
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 1076.96 205.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "b30e4b8d-e5e7-4f0b-867a-b8d869ba0c2a")
+		(property "Reference" "R493"
+			(at 1076.96 199.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "0R / translator HOLD"
+			(at 1076.96 201.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 1076.96 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 1076.96 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 1076.96 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 1076.96 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "343e448b-dd61-4b00-98c0-892869cfa480")
+		)
+		(pin "2"
+			(uuid "86c3f02e-ce7b-472d-a21a-4d0d9b2c6193")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R493")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(dnp no)
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 1076.96 447.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "b4942591-9216-45c0-a37c-40efebac4a61")
+		(property "Reference" "R780"
+			(at 1076.96 440.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "0R commissioning HOLD"
+			(at 1076.96 443.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 1076.96 447.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 1076.96 447.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 1076.96 447.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 1076.96 447.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6e1c6ada-3fbb-4843-9c27-18a0a13d535a")
+		)
+		(pin "2"
+			(uuid "27e300d4-85f5-42ee-a3b8-b58bec3da9b3")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R780")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(dnp no)
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 99.06 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "b97c36aa-9eb1-4bd8-96d4-1fbd0f62575f")
+		(property "Reference" "R470"
+			(at 99.06 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "0R 3V3 header power HOLD"
+			(at 99.06 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+			(at 99.06 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 99.06 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 99.06 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 99.06 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8573bf22-8247-40a0-a6ee-fdf6b4351402")
+		)
+		(pin "2"
+			(uuid "7fbc97eb-5da6-4416-bce1-835c52e21b36")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R470")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(dnp no)
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 490.22 543.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c657c301-b0f7-44f7-a6e4-c7140e70cb80")
+		(property "Reference" "R785"
+			(at 490.22 537.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "10k default disabled"
+			(at 490.22 539.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 490.22 543.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 490.22 543.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 490.22 543.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 490.22 543.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bcbc59f7-6cbc-4d00-8efe-8fa3da16aad1")
+		)
+		(pin "2"
+			(uuid "4198bc1d-fed2-49d1-81ad-7f7d6adac3d5")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R785")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 490.22 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "cc9639ee-22b5-4a47-a32c-65953f4ca632")
+		(property "Reference" "R472"
+			(at 490.22 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "0R / translator HOLD"
+			(at 490.22 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 490.22 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 490.22 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 490.22 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 490.22 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8d388e4f-932c-4f3e-ae49-c033cb151ae2")
+		)
+		(pin "2"
+			(uuid "88efabfa-838f-4a37-bfb9-1084d21bc687")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R472")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(dnp no)
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:C_1e49f0cc6d4c55")
+		(at 294.64 398.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cd0f567b-8112-4d9a-9ec4-ca0ad869d8ca")
+		(property "Reference" "C987"
+			(at 294.64 392.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 294.64 394.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 294.64 398.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 294.64 398.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 294.64 398.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 294.64 398.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "efcae183-fccc-469e-9c85-35d85f85ab94")
+		)
+		(pin "2"
+			(uuid "0300a79c-e459-4c3b-84e1-6522a4abee4e")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "C987")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 1076.96 350.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "d2fd2fe0-2f9b-4121-a2b6-fcffe70fff28")
+		(property "Reference" "R658"
+			(at 1076.96 344.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 1076.96 346.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 1076.96 350.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 1076.96 350.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 1076.96 350.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 1076.96 350.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f3409312-10d7-490e-8014-376e20c3e96f")
+		)
+		(pin "2"
+			(uuid "9884bee3-075c-451e-b208-8a4bed7aa843")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R658")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(dnp no)
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 1076.96 495.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e3a7e322-8001-4b42-887d-2d4a53418e9c")
+		(property "Reference" "R784"
+			(at 1076.96 488.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "10k default disabled"
+			(at 1076.96 491.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 1076.96 495.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 1076.96 495.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 1076.96 495.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 1076.96 495.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e4550976-fa08-4ad8-811b-976f86102fdf")
+		)
+		(pin "2"
+			(uuid "3dd2567d-da1e-4e28-a40e-91b6d82c3707")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R784")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 881.38 398.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e89ceb3a-143c-4fbc-9bf2-701b1d63a3cc")
+		(property "Reference" "R775"
+			(at 881.38 392.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "100k"
+			(at 881.38 394.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 881.38 398.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 881.38 398.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 881.38 398.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 881.38 398.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "13df7f55-2004-434a-b069-799063e38602")
+		)
+		(pin "2"
+			(uuid "10471410-601c-4e92-8362-bc9ab83b83a0")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R775")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 99.06 157.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "ee0cd3e8-6d7e-4b9c-9a0f-d7e4f7198962")
+		(property "Reference" "R482"
+			(at 99.06 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "0R / translator HOLD"
+			(at 99.06 153.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 99.06 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 99.06 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 99.06 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 99.06 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a905d1b2-f80b-4218-ac0e-aa282652e9c9")
+		)
+		(pin "2"
+			(uuid "620e092e-0765-4f8a-bf7b-11bea4345b70")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R482")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(dnp no)
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 881.38 302.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "f677510c-b49a-4af7-a1b5-45a147be621a")
+		(property "Reference" "R653"
+			(at 881.38 295.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 881.38 298.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 881.38 302.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 881.38 302.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 881.38 302.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 881.38 302.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2161fd69-e4bb-4df9-97c2-8e229460a449")
+		)
+		(pin "2"
+			(uuid "a080e973-883a-4e05-85cb-e56cd9351725")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R653")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(dnp no)
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 294.64 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "fab213fe-9801-4863-8345-80baa639fc2e")
+		(property "Reference" "R471"
+			(at 294.64 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "0R 5V header power HOLD"
+			(at 294.64 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+			(at 294.64 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 294.64 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 294.64 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 294.64 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "69871591-80a8-44da-80e8-d9c0fe7ce0da")
+		)
+		(pin "2"
+			(uuid "85979731-e0dc-432b-8f42-73d8ba178d47")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R471")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(dnp no)
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 1076.96 109.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "fc51ce72-49d9-40a4-af62-01bdc8f2e4e5")
+		(property "Reference" "R481"
+			(at 1076.96 102.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "0R / translator HOLD"
+			(at 1076.96 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 1076.96 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 1076.96 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 1076.96 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 1076.96 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "53b3d9fb-8bc7-46cc-b097-40fba97f5e74")
+		)
+		(pin "2"
+			(uuid "8bfb608a-bc78-4827-a014-1574351d6d24")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490"
+					(reference "R481")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(dnp no)
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+
+    (no_connect (at 110.49 302.26) (uuid "b8f94b70-43dd-45df-85c1-a6a2a7000005"))
+)

@@ -1,0 +1,29 @@
+Pin,Signal,Proposed connection,Notes
+1,DR1L,External buck low-side MOSFET gate,External MOSFET required
+2,DR1H,External buck high-side MOSFET gate,External MOSFET required
+3,VIN,SHARED_20V_PROTECTED,Local input bypass
+4,EN/UVLO,U51 GPIO via PA_PWM candidate,Confirm GPIO polarity and UVLO network
+5,SCL,U51 I2C2_SCL,Check bus pull-ups and address
+6,SDA,U51 I2C2_SDA,Check bus pull-ups and address
+7,DITH/SYNC,U51 PA_SYNC,Series damping option
+8,FSW,Frequency resistor to AGND,Calculate for selected switching frequency
+9,PGND,Power ground,High-current return
+10,AGND,Quiet analogue ground,Join PGND at TI-recommended VCC capacitor terminal
+11,VOUT,Converter output before U55,Power output
+12,ISP,Current-sense resistor positive side,10mohm is datasheet example only
+13,ISN,Current-sense resistor negative side,10mohm is datasheet example only
+14,FB/INT,Fault indication in internal feedback mode,Not a dedicated power-good pin
+15,MODE,Mode and I2C address strap,Select from TI mode/address table
+16,CDC,Cable-droop compensation network,Not a generic IOUT pin
+17,ILIM,Inductor-current limit resistor,Calculate from TI equation
+18,COMP,Compensation network,Calculate for selected power stage
+19,VCC,Local capacitor to AGND,Per TI datasheet
+20,BOOT2,Capacitor to SW2,Per TI datasheet
+21,SW2,Boost switching node,Integrated boost leg
+22,BOOT1,Capacitor to SW1,Per TI datasheet
+23,SW1,External buck-leg switching node,External MOSFET half bridge
+24,PGND,Power ground exposed pad,Thermal/via connection
+25,SW2,Boost switching node exposed pad,Do not short to ground
+26,VOUT,Output exposed pad,Connect to VOUT copper
+
+[executed on device: DESKTOP-3RIF576 (bfbac76a-58e1-4b77-b9b1-a7b28e5214c8)]
