@@ -1,0 +1,17 @@
+{
+  "authority": {
+    "track_count": 21583,
+    "via_count": 2426,
+    "track_hash": "c8bf0d349cfbff1df03f2fd90b12c9a84782cbed9a0232f39038e2270a5e0f21",
+    "zone_count": 192,
+    "zone_bbox_hash": "8c84fe40ee0bfa9dc98e91e1b8c7743a533cd3b07e3ddac77f53c2cfad255227"
+  },
+  "trial": {
+    "track_count": 21583,
+    "via_count": 2426,
+    "track_hash": "c8bf0d349cfbff1df03f2fd90b12c9a84782cbed9a0232f39038e2270a5e0f21",
+    "zone_count": 192,
+    "zone_bbox_hash": "8c84fe40ee0bfa9dc98e91e1b8c7743a533cd3b07e3ddac77f53c2cfad255227"
+  },
+  "routing_identical": true
+}

@@ -1,0 +1,237 @@
+{
+  "board": "E:\\PCB_DESIGN\\RK3588_FLEX_SOC\\FlexPassport_Schematic_RevA_Audit\\FlexPassport_RK3588_PCB_AUTHORITY_REV_B_WORKING\\FlexPassport_RK3588_RevB_PERIPHERAL_RECOVERY_TRIAL3.kicad_pcb",
+  "outline_bbox_mm": [
+    -56.54,
+    -79.146,
+    64.541,
+    52.603
+  ],
+  "group": [
+    "C2028",
+    "C2029",
+    "C2030",
+    "C2031",
+    "C2032",
+    "C2033",
+    "L2002",
+    "NT2001",
+    "R2017",
+    "R2018",
+    "R2021",
+    "U2009"
+  ],
+  "anchor_ref": "J2006",
+  "anchor_xy_mm": [
+    -42.0,
+    45.0
+  ],
+  "centroid_xy_mm": [
+    -25.708333333333332,
+    35.833333333333336
+  ],
+  "vector_mm": [
+    -16.291666666666668,
+    9.166666666666664
+  ],
+  "routed_signal_nets_in_group": 0,
+  "note": "All non-GND MODEM nets have zero existing track segments; MST is pad-to-pad ratsnest estimate only, not routed length.",
+  "candidates": [
+    {
+      "translation_fraction_to_J2006": 0,
+      "translation_mm": [
+        -0.0,
+        0.0
+      ],
+      "estimated_modem_net_MST_mm": 236.854,
+      "net_MST_mm": {
+        "MODEM_3V8_REG": 48.978,
+        "MODEM_AGND": 32.151,
+        "MODEM_BOOT": 14.19,
+        "MODEM_EN": 15.685,
+        "MODEM_FB": 18.911,
+        "MODEM_FULL_CARD_POWER_OFF_N": 50.733,
+        "MODEM_SW": 23.599,
+        "RK_VCC_1V8_S0": 10.735,
+        "SHARED_20V_PROTECTED": 21.872
+      },
+      "courtyard_edge_conflicts": 0,
+      "same_side_footprint_conflicts": 0,
+      "conflicts": [],
+      "feasible": true
+    },
+    {
+      "translation_fraction_to_J2006": 0.15,
+      "translation_mm": [
+        -2.444,
+        1.375
+      ],
+      "estimated_modem_net_MST_mm": 238.197,
+      "net_MST_mm": {
+        "MODEM_3V8_REG": 49.281,
+        "MODEM_AGND": 32.151,
+        "MODEM_BOOT": 14.19,
+        "MODEM_EN": 17.253,
+        "MODEM_FB": 18.911,
+        "MODEM_FULL_CARD_POWER_OFF_N": 49.316,
+        "MODEM_SW": 23.599,
+        "RK_VCC_1V8_S0": 7.933,
+        "SHARED_20V_PROTECTED": 25.565
+      },
+      "courtyard_edge_conflicts": 0,
+      "same_side_footprint_conflicts": 4,
+      "conflicts": [
+        "FP:R2021/C2034",
+        "FP:C2032/C2039",
+        "FP:C2032/C2035",
+        "FP:C2030/C2039"
+      ],
+      "feasible": false
+    },
+    {
+      "translation_fraction_to_J2006": 0.3,
+      "translation_mm": [
+        -4.888,
+        2.75
+      ],
+      "estimated_modem_net_MST_mm": 236.647,
+      "net_MST_mm": {
+        "MODEM_3V8_REG": 50.53,
+        "MODEM_AGND": 32.151,
+        "MODEM_BOOT": 14.19,
+        "MODEM_EN": 17.567,
+        "MODEM_FB": 18.911,
+        "MODEM_FULL_CARD_POWER_OFF_N": 46.518,
+        "MODEM_SW": 23.599,
+        "RK_VCC_1V8_S0": 5.132,
+        "SHARED_20V_PROTECTED": 28.051
+      },
+      "courtyard_edge_conflicts": 1,
+      "same_side_footprint_conflicts": 6,
+      "conflicts": [
+        "FP:L2002/C2311",
+        "FP:R2021/C2034",
+        "FP:C2032/C2039",
+        "FP:C2032/C2035",
+        "FP:R2018/C2045",
+        "EDGE:C2033",
+        "FP:C2028/C2039"
+      ],
+      "feasible": false
+    },
+    {
+      "translation_fraction_to_J2006": 0.45,
+      "translation_mm": [
+        -7.331,
+        4.125
+      ],
+      "estimated_modem_net_MST_mm": 235.685,
+      "net_MST_mm": {
+        "MODEM_3V8_REG": 52.393,
+        "MODEM_AGND": 32.151,
+        "MODEM_BOOT": 14.19,
+        "MODEM_EN": 18.625,
+        "MODEM_FB": 18.911,
+        "MODEM_FULL_CARD_POWER_OFF_N": 44.145,
+        "MODEM_SW": 23.599,
+        "RK_VCC_1V8_S0": 2.339,
+        "SHARED_20V_PROTECTED": 29.334
+      },
+      "courtyard_edge_conflicts": 1,
+      "same_side_footprint_conflicts": 5,
+      "conflicts": [
+        "FP:R2021/C2034",
+        "FP:R2021/R2013",
+        "FP:R2021/R2015",
+        "FP:C2032/C2035",
+        "FP:R2018/C2044",
+        "EDGE:C2033"
+      ],
+      "feasible": false
+    },
+    {
+      "translation_fraction_to_J2006": 0.6,
+      "translation_mm": [
+        -9.775,
+        5.5
+      ],
+      "estimated_modem_net_MST_mm": 237.428,
+      "net_MST_mm": {
+        "MODEM_3V8_REG": 54.606,
+        "MODEM_AGND": 32.151,
+        "MODEM_BOOT": 14.19,
+        "MODEM_EN": 20.238,
+        "MODEM_FB": 18.911,
+        "MODEM_FULL_CARD_POWER_OFF_N": 42.187,
+        "MODEM_SW": 23.599,
+        "RK_VCC_1V8_S0": 0.571,
+        "SHARED_20V_PROTECTED": 30.976
+      },
+      "courtyard_edge_conflicts": 1,
+      "same_side_footprint_conflicts": 2,
+      "conflicts": [
+        "FP:R2021/C2043",
+        "FP:R2021/R2013",
+        "EDGE:C2033"
+      ],
+      "feasible": false
+    },
+    {
+      "translation_fraction_to_J2006": 0.75,
+      "translation_mm": [
+        -12.219,
+        6.875
+      ],
+      "estimated_modem_net_MST_mm": 245.054,
+      "net_MST_mm": {
+        "MODEM_3V8_REG": 57.015,
+        "MODEM_AGND": 32.151,
+        "MODEM_BOOT": 14.19,
+        "MODEM_EN": 22.222,
+        "MODEM_FB": 18.911,
+        "MODEM_FULL_CARD_POWER_OFF_N": 40.624,
+        "MODEM_SW": 23.599,
+        "RK_VCC_1V8_S0": 3.303,
+        "SHARED_20V_PROTECTED": 33.041
+      },
+      "courtyard_edge_conflicts": 2,
+      "same_side_footprint_conflicts": 1,
+      "conflicts": [
+        "FP:R2021/C2035",
+        "EDGE:C2031",
+        "EDGE:C2033"
+      ],
+      "feasible": false
+    },
+    {
+      "translation_fraction_to_J2006": 1.0,
+      "translation_mm": [
+        -16.292,
+        9.167
+      ],
+      "estimated_modem_net_MST_mm": 259.931,
+      "net_MST_mm": {
+        "MODEM_3V8_REG": 61.267,
+        "MODEM_AGND": 32.151,
+        "MODEM_BOOT": 14.19,
+        "MODEM_EN": 26.014,
+        "MODEM_FB": 18.911,
+        "MODEM_FULL_CARD_POWER_OFF_N": 38.86,
+        "MODEM_SW": 23.599,
+        "RK_VCC_1V8_S0": 7.968,
+        "SHARED_20V_PROTECTED": 36.972
+      },
+      "courtyard_edge_conflicts": 5,
+      "same_side_footprint_conflicts": 2,
+      "conflicts": [
+        "FP:U2009/J2006",
+        "EDGE:C2029",
+        "EDGE:R2017",
+        "FP:R2021/C2035",
+        "EDGE:R2018",
+        "EDGE:C2031",
+        "EDGE:C2033"
+      ],
+      "feasible": false
+    }
+  ]
+}
