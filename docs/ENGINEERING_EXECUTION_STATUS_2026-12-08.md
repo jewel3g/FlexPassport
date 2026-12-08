@@ -146,4 +146,22 @@ No changes were made to the original authority .kicad_pcb or .kicad_sch during t
 - GitHub review branch: https://github.com/jewel3g/FlexPassport/tree/usb-c-pd-60w-trial-rev-b
 - Draft PR: https://github.com/jewel3g/FlexPassport/pull/13
 
-[executed on device: DESKTOP-3RIF576 (bfbac76a-58e1-4b77-b9b1-a7b28e5214c8)]
+## 2026-12-08 16:09 CET: unused-pin ERC cleanup
+
+- Latest KiCad 10.0.8 ERC for the Rev B trial: **0 errors, 0 warnings** (`hardware/USB_C_PD_60W_TRIAL_REV_B/ERC_AFTER_UNUSED_PIN_CLEANUP.rpt`).
+- The five earlier isolated-label warnings were resolved explicitly, not hidden: unused RK3588 USB Host0/Host1 pins were marked No Connect; the isolated debug VTREF label was removed and the DNP R500 pin was marked No Connect.
+- Updated trial child sheets: `020_03_RK3588_Core_devices_1.kicad_sch` and `091_RK_GPIO_Debug_passives_1.kicad_sch`.
+- Added `USB_UNUSED_SIGNALS_DISPOSITION.md` to document the decisions and limitations.
+- This cleanup does **not** implement or expose a new USB-A host connector. No USB-A connector was added in this pass.
+- Changes remain confined to the separate Rev B trial. The authority schematic and PCB remain unchanged.
+- This ERC result is schematic-only. Trial PCB placement/routing, PCB DRC, switching-loop review, thermal analysis, manufacturer package qualification, transient/ESD tests and hardware power testing remain open.
+
+## 2026-12-08 16:09 CET: unused-pin ERC cleanup
+
+- Latest KiCad 10.0.8 ERC for the Rev B trial: **0 errors, 0 warnings** (`hardware/USB_C_PD_60W_TRIAL_REV_B/ERC_AFTER_UNUSED_PIN_CLEANUP.rpt`).
+- The five earlier isolated-label warnings were resolved explicitly, not hidden: unused RK3588 USB Host0/Host1 pins were marked No Connect; the isolated debug VTREF label was removed and the DNP R500 pin was marked No Connect.
+- Updated trial child sheets: `020_03_RK3588_Core_devices_1.kicad_sch` and `091_RK_GPIO_Debug_passives_1.kicad_sch`.
+- Added `USB_UNUSED_SIGNALS_DISPOSITION.md` to document the decisions and limitations.
+- This cleanup does **not** implement or expose a new USB-A host connector. No USB-A connector was added in this pass.
+- Changes remain confined to the separate Rev B trial. The authority schematic and PCB remain unchanged.
+- This ERC result is schematic-only. Trial PCB placement/routing, PCB DRC, switching-loop review, thermal analysis, manufacturer package qualification, transient/ESD tests and hardware power testing remain open.
