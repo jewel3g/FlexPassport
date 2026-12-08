@@ -1,0 +1,7 @@
+batch_id,stage,result,changes_applied,validation,blocker
+0,Isolation copy,Pass,0,"Source and trial PCB/SCH SHA256 match","None"
+1,Fresh netlist and inventory,Pass,0,"1082 components; 4489 schematic pin-net rows; 516 PCB footprints; 2790 pad-net rows","Revision mismatch"
+2,Parity classification,Pass,0,"571 issue objects; 573 evidence rows; all classified","No safe electrical batch"
+3,ERC/DRC baseline,Pass,0,"ERC 0 errors/9 warnings; DRC 2505 violations/78 unconnected","Existing baseline backlog"
+4,Protected-core comparison,Blocked,0,"RK3588/LPDDR4X/RK806 pin-by-pin comparison generated","Functional conflicts and NC-but-netted pads"
+5,RJ45 architecture review,Resolved for current authority,0,"J2004/J2005 absent; dual 2.5GbE not approved in current 8GB baseline","Future architecture decision required"
