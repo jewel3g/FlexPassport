@@ -1,0 +1,253 @@
+{
+  "authority": {
+    "footprints": 516,
+    "tracks": 21583,
+    "vias": 2426,
+    "zones": 192,
+    "netnames": 759,
+    "multi_pad_nets": 291,
+    "multi_pad_nets_no_tracks": 3,
+    "multi_pad_nets_no_tracks_or_zones": 3,
+    "multi_pad_nets_zone_only": 0,
+    "worst_missing": [
+      [
+        "N18396738",
+        2
+      ],
+      [
+        "PMIC_SW5",
+        2
+      ],
+      [
+        "SARADC_VIN5_HW_ID",
+        2
+      ]
+    ],
+    "zone_only": []
+  },
+  "trial6": {
+    "footprints": 590,
+    "tracks": 5766,
+    "vias": 409,
+    "zones": 192,
+    "netnames": 832,
+    "multi_pad_nets": 338,
+    "multi_pad_nets_no_tracks": 185,
+    "multi_pad_nets_no_tracks_or_zones": 167,
+    "multi_pad_nets_zone_only": 18,
+    "worst_missing": [
+      [
+        "VDD_GPU_S0",
+        34
+      ],
+      [
+        "VDD_NPU_S0",
+        29
+      ],
+      [
+        "VDD_LOG_S0",
+        29
+      ],
+      [
+        "VDD_CPU_LIT_S0",
+        29
+      ],
+      [
+        "VDD_VDENC_S0",
+        26
+      ],
+      [
+        "MODEM_3V7",
+        19
+      ],
+      [
+        "USB5744_1V2",
+        14
+      ],
+      [
+        "VCCA_3V3_S0",
+        8
+      ],
+      [
+        "SHARED_20V_PROTECTED",
+        8
+      ],
+      [
+        "RESET_L",
+        6
+      ],
+      [
+        "RK_VCC_3V3_S0",
+        6
+      ],
+      [
+        "N17758921",
+        5
+      ],
+      [
+        "BIG/NPU_EN",
+        5
+      ],
+      [
+        "N17759951",
+        5
+      ],
+      [
+        "N17758514",
+        5
+      ],
+      [
+        "MODEM_3V8_REG",
+        5
+      ],
+      [
+        "RK_USB_SRC_5V",
+        4
+      ],
+      [
+        "N18396710",
+        4
+      ],
+      [
+        "BOOT_SARADC_IN0",
+        4
+      ],
+      [
+        "PMIC_FB9",
+        4
+      ],
+      [
+        "PMIC_FB6",
+        4
+      ],
+      [
+        "XIN24M",
+        4
+      ],
+      [
+        "USB5744_XTALO",
+        4
+      ],
+      [
+        "SHARED_3V3",
+        4
+      ],
+      [
+        "USB5744_XTALI",
+        4
+      ],
+      [
+        "MODEM_FULL_CARD_POWER_OFF_N",
+        4
+      ],
+      [
+        "MODEM_USIM1_VDD",
+        4
+      ],
+      [
+        "SIM_CARD_IO",
+        4
+      ],
+      [
+        "PMIC_SPI_MOSI",
+        4
+      ],
+      [
+        "PMIC_VDC",
+        4
+      ]
+    ],
+    "zone_only": [
+      [
+        "GND",
+        1042,
+        7
+      ],
+      [
+        "VCC4V0_SYS",
+        47,
+        6
+      ],
+      [
+        "VCCA_1V8_S0",
+        36,
+        1
+      ],
+      [
+        "VCC_1V8_S0",
+        35,
+        1
+      ],
+      [
+        "VDD_CPU_BIG0_S0",
+        34,
+        1
+      ],
+      [
+        "VDD_CPU_BIG1_S0",
+        32,
+        1
+      ],
+      [
+        "VCC_1V8_S3",
+        27,
+        2
+      ],
+      [
+        "VDD_0V75_S0",
+        23,
+        4
+      ],
+      [
+        "VCC_3V3_S3",
+        19,
+        2
+      ],
+      [
+        "VDDA_0V85_S0",
+        16,
+        4
+      ],
+      [
+        "VDDA_0V75_S0",
+        15,
+        2
+      ],
+      [
+        "VCC_1V1_NLDO_S3",
+        9,
+        1
+      ],
+      [
+        "VDDA_1V2_S0",
+        6,
+        1
+      ],
+      [
+        "VDD_CPU_BIG1_MEM_S0",
+        6,
+        1
+      ],
+      [
+        "VCC_2V0_PLDO_S3",
+        6,
+        1
+      ],
+      [
+        "VDD_0V75_S3",
+        5,
+        2
+      ],
+      [
+        "VCCIO_SD_S0",
+        4,
+        1
+      ],
+      [
+        "VCC_3V3_S0",
+        4,
+        2
+      ]
+    ]
+  }
+}

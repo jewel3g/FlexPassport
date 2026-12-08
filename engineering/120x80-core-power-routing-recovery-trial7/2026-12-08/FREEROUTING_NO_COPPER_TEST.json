@@ -1,0 +1,10 @@
+{
+  "export_ok": true,
+  "tracks_removed": 5766,
+  "zones_removed": 192,
+  "footprints": 590,
+  "dsn_bytes": 742667,
+  "router_exit": 3221225477,
+  "stdout": "",
+  "stderr": ""
+}
