@@ -88,6 +88,7 @@ Final port counts, lane assignments, connector pinouts and simultaneous interfac
 - Processor and memory placement, BGA escape routing and power distribution are being optimized.
 - Six-layer reference-layout techniques are being evaluated alongside higher-layer-count routing trials.
 - DDR signal routing, power integrity, impedance control and peripheral integration remain engineering verification priorities.
+- USB-C PD/PPS 60 W Rev B is an isolated review trial. U54 footprint geometry is checked, but the power stage, U55 output protection and upstream 100 W input path remain incomplete. Trial ERC: 0 errors and 21 warnings, including an off-grid U54 DR1L endpoint that must be corrected. See [USB-C PD/PPS 60 W trial status](docs/engineering/USB_C_PD_60W_TRIAL_REV_B_STATUS.md).
 - Mechanical fit, thermal management and connector access must be verified against the final PCB.
 - Fabrication release, electrical bring-up and system validation are pending.
 
