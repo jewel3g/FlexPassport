@@ -1,0 +1,180 @@
+(kicad_sch (version 20260306) (generator eeschema) (uuid "e8f86df1-9943-42b3-9d35-97b3592f56cf") (paper "A1") (title_block (title "Physically wired power paths - startup holds remain")) (lib_symbols (symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		))
+(symbol (lib_id "power:PWR_FLAG") (at 63.50 30.48 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid "179d2766-8ded-4f0e-afc6-dd95009654ac") (property "Reference" "#FLG1500" (at 63.50 25.40 0) (effects (font (size 1 1)) (hide yes))) (property "Value" "PWR_FLAG" (at 63.50 26.67 0) (effects (font (size 1 1)))) (pin "1" (uuid "5c2ff0ad-0605-47ab-8d59-0cbef570f58d")) (instances (project "FlexSoC_Slim_Rev0.5_Peripheral_Integration" (path "/e4ed5510-287c-4930-9e70-87d573880ea2/6a295a12-56ac-47d1-865f-8f2efb9b7d41" (reference "#FLG1500") (unit 1)))))
+(global_label "SHARED_USB_VBUS_RAW" (shape passive) (at 63.5000 30.4800 0) (effects (font (size 0.78 0.78)) (justify left)) (uuid "89557e2d-b916-4b41-a66c-e0d7aa77f0e4"))
+(symbol (lib_id "power:PWR_FLAG") (at 170.18 30.48 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid "9949a05c-1ee4-4508-a37f-f23bae83f61c") (property "Reference" "#FLG1501" (at 170.18 25.40 0) (effects (font (size 1 1)) (hide yes))) (property "Value" "PWR_FLAG" (at 170.18 26.67 0) (effects (font (size 1 1)))) (pin "1" (uuid "48317e1a-9682-4093-937f-a8d303e79bf7")) (instances (project "FlexSoC_Slim_Rev0.5_Peripheral_Integration" (path "/e4ed5510-287c-4930-9e70-87d573880ea2/6a295a12-56ac-47d1-865f-8f2efb9b7d41" (reference "#FLG1501") (unit 1)))))
+(global_label "GND" (shape passive) (at 170.1800 30.4800 0) (effects (font (size 0.78 0.78)) (justify left)) (uuid "bd04b330-0714-4691-a87c-d3091b7a4690"))
+(symbol (lib_id "power:PWR_FLAG") (at 276.86 30.48 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid "0bcf90d5-bd60-4d42-82ec-0b5bf7d8f45b") (property "Reference" "#FLG1502" (at 276.86 25.40 0) (effects (font (size 1 1)) (hide yes))) (property "Value" "PWR_FLAG" (at 276.86 26.67 0) (effects (font (size 1 1)))) (pin "1" (uuid "6893880b-410d-4354-8940-484ecdc199ee")) (instances (project "FlexSoC_Slim_Rev0.5_Peripheral_Integration" (path "/e4ed5510-287c-4930-9e70-87d573880ea2/6a295a12-56ac-47d1-865f-8f2efb9b7d41" (reference "#FLG1502") (unit 1)))))
+(global_label "RK_VCC4V0_SYS" (shape passive) (at 276.8600 30.4800 0) (effects (font (size 0.78 0.78)) (justify left)) (uuid "a67352d9-6662-4fa9-b40e-2bb6421bf2e4"))
+(symbol (lib_id "power:PWR_FLAG") (at 383.54 30.48 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid "3bd48020-b6c2-4131-9ce4-c68029be9b0c") (property "Reference" "#FLG1503" (at 383.54 25.40 0) (effects (font (size 1 1)) (hide yes))) (property "Value" "PWR_FLAG" (at 383.54 26.67 0) (effects (font (size 1 1)))) (pin "1" (uuid "4cd9f199-42cb-4483-95db-02f5c9629a76")) (instances (project "FlexSoC_Slim_Rev0.5_Peripheral_Integration" (path "/e4ed5510-287c-4930-9e70-87d573880ea2/6a295a12-56ac-47d1-865f-8f2efb9b7d41" (reference "#FLG1503") (unit 1)))))
+(global_label "RK_VCC_3V3_S3" (shape passive) (at 383.5400 30.4800 0) (effects (font (size 0.78 0.78)) (justify left)) (uuid "f445c22d-0561-4a85-a641-7b31023d1c19"))
+(symbol (lib_id "power:PWR_FLAG") (at 490.22 30.48 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid "b455df33-000e-4e19-9c5d-c5ed6c302b7c") (property "Reference" "#FLG1504" (at 490.22 25.40 0) (effects (font (size 1 1)) (hide yes))) (property "Value" "PWR_FLAG" (at 490.22 26.67 0) (effects (font (size 1 1)))) (pin "1" (uuid "eeba3479-2892-4754-8a51-4d6148c68f2f")) (instances (project "FlexSoC_Slim_Rev0.5_Peripheral_Integration" (path "/e4ed5510-287c-4930-9e70-87d573880ea2/6a295a12-56ac-47d1-865f-8f2efb9b7d41" (reference "#FLG1504") (unit 1)))))
+(global_label "RK_CC_2V0_PLDO_S3" (shape passive) (at 490.2200 30.4800 0) (effects (font (size 0.78 0.78)) (justify left)) (uuid "8d6a3bb6-b329-4ccc-b7db-85d5a90ac46a"))
+(symbol (lib_id "power:PWR_FLAG") (at 63.50 55.88 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid "53627442-fee1-438a-8110-5869ee9be3c3") (property "Reference" "#FLG1505" (at 63.50 50.80 0) (effects (font (size 1 1)) (hide yes))) (property "Value" "PWR_FLAG" (at 63.50 52.07 0) (effects (font (size 1 1)))) (pin "1" (uuid "d8abe817-ec9b-4e07-95c1-011720f6cb71")) (instances (project "FlexSoC_Slim_Rev0.5_Peripheral_Integration" (path "/e4ed5510-287c-4930-9e70-87d573880ea2/6a295a12-56ac-47d1-865f-8f2efb9b7d41" (reference "#FLG1505") (unit 1)))))
+(global_label "RK_CC_1V1_NLDO_S3" (shape passive) (at 63.5000 55.8800 0) (effects (font (size 0.78 0.78)) (justify left)) (uuid "f36bba1e-e7de-4e17-bf07-572796600ccf"))
+(symbol (lib_id "power:PWR_FLAG") (at 170.18 55.88 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid "88f28e8a-2e09-4356-8f8b-2ecf4ff568f6") (property "Reference" "#FLG1506" (at 170.18 50.80 0) (effects (font (size 1 1)) (hide yes))) (property "Value" "PWR_FLAG" (at 170.18 52.07 0) (effects (font (size 1 1)))) (pin "1" (uuid "87c31a0f-23bb-46b0-be85-ac68c6f463e4")) (instances (project "FlexSoC_Slim_Rev0.5_Peripheral_Integration" (path "/e4ed5510-287c-4930-9e70-87d573880ea2/6a295a12-56ac-47d1-865f-8f2efb9b7d41" (reference "#FLG1506") (unit 1)))))
+(global_label "RK_VDD2_DDR_S3" (shape passive) (at 170.1800 55.8800 0) (effects (font (size 0.78 0.78)) (justify left)) (uuid "46b2eb8c-8f17-43ea-ba5e-fa51d0f8004c"))
+(symbol (lib_id "power:PWR_FLAG") (at 276.86 55.88 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid "48e4ebdf-722e-46e6-8d7c-a52a0117d70e") (property "Reference" "#FLG1507" (at 276.86 50.80 0) (effects (font (size 1 1)) (hide yes))) (property "Value" "PWR_FLAG" (at 276.86 52.07 0) (effects (font (size 1 1)))) (pin "1" (uuid "804c71b8-3177-4701-a2be-385d8b8a7af1")) (instances (project "FlexSoC_Slim_Rev0.5_Peripheral_Integration" (path "/e4ed5510-287c-4930-9e70-87d573880ea2/6a295a12-56ac-47d1-865f-8f2efb9b7d41" (reference "#FLG1507") (unit 1)))))
+(global_label "RK_VDD_DDR_S0" (shape passive) (at 276.8600 55.8800 0) (effects (font (size 0.78 0.78)) (justify left)) (uuid "1057248f-7d3d-4f0d-bd5c-2fb7b7eb9547"))
+(symbol (lib_id "power:PWR_FLAG") (at 383.54 55.88 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid "3a61e423-c15f-4ede-927a-8df83d2aa2c5") (property "Reference" "#FLG1508" (at 383.54 50.80 0) (effects (font (size 1 1)) (hide yes))) (property "Value" "PWR_FLAG" (at 383.54 52.07 0) (effects (font (size 1 1)))) (pin "1" (uuid "cf5beb81-9f4d-454a-b861-d72a3cd0f09c")) (instances (project "FlexSoC_Slim_Rev0.5_Peripheral_Integration" (path "/e4ed5510-287c-4930-9e70-87d573880ea2/6a295a12-56ac-47d1-865f-8f2efb9b7d41" (reference "#FLG1508") (unit 1)))))
+(global_label "RK_VDDQ_DDR" (shape passive) (at 383.5400 55.8800 0) (effects (font (size 0.78 0.78)) (justify left)) (uuid "c1d32196-2339-4f31-92fa-185e36b74e21"))
+(symbol (lib_id "power:PWR_FLAG") (at 490.22 55.88 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid "5b7d3c97-a550-48ac-b599-0fe82f261516") (property "Reference" "#FLG1509" (at 490.22 50.80 0) (effects (font (size 1 1)) (hide yes))) (property "Value" "PWR_FLAG" (at 490.22 52.07 0) (effects (font (size 1 1)))) (pin "1" (uuid "c9fa5328-e36b-40f0-bd73-20615c6dd625")) (instances (project "FlexSoC_Slim_Rev0.5_Peripheral_Integration" (path "/e4ed5510-287c-4930-9e70-87d573880ea2/6a295a12-56ac-47d1-865f-8f2efb9b7d41" (reference "#FLG1509") (unit 1)))))
+(global_label "RK_VDD_GPU_S0" (shape passive) (at 490.2200 55.8800 0) (effects (font (size 0.78 0.78)) (justify left)) (uuid "2a9e51f2-9869-4462-9a2c-8a77db112065"))
+(symbol (lib_id "power:PWR_FLAG") (at 63.50 81.28 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid "19680f7e-e93e-4ec1-a59f-0df05b4d9b6b") (property "Reference" "#FLG1510" (at 63.50 76.20 0) (effects (font (size 1 1)) (hide yes))) (property "Value" "PWR_FLAG" (at 63.50 77.47 0) (effects (font (size 1 1)))) (pin "1" (uuid "d40a933a-ed71-4a96-b97b-4305ade24416")) (instances (project "FlexSoC_Slim_Rev0.5_Peripheral_Integration" (path "/e4ed5510-287c-4930-9e70-87d573880ea2/6a295a12-56ac-47d1-865f-8f2efb9b7d41" (reference "#FLG1510") (unit 1)))))
+(global_label "RK_NETC244_2" (shape passive) (at 63.5000 81.2800 0) (effects (font (size 0.78 0.78)) (justify left)) (uuid "3270ff77-9b30-4708-b4c4-14d769722d81"))
+(symbol (lib_id "power:PWR_FLAG") (at 170.18 81.28 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid "ec3254e2-6541-44df-bbec-07f9727f315d") (property "Reference" "#FLG1511" (at 170.18 76.20 0) (effects (font (size 1 1)) (hide yes))) (property "Value" "PWR_FLAG" (at 170.18 77.47 0) (effects (font (size 1 1)))) (pin "1" (uuid "5a286aa0-65b7-4430-8210-12c851a17ca3")) (instances (project "FlexSoC_Slim_Rev0.5_Peripheral_Integration" (path "/e4ed5510-287c-4930-9e70-87d573880ea2/6a295a12-56ac-47d1-865f-8f2efb9b7d41" (reference "#FLG1511") (unit 1)))))
+(global_label "RK_VDD_LOGIC_S0" (shape passive) (at 170.1800 81.2800 0) (effects (font (size 0.78 0.78)) (justify left)) (uuid "c26d168a-6c35-4963-bed9-8c37c5b70724"))
+(symbol (lib_id "power:PWR_FLAG") (at 276.86 81.28 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid "df81fd06-9676-4350-a26c-f7697f562c45") (property "Reference" "#FLG1512" (at 276.86 76.20 0) (effects (font (size 1 1)) (hide yes))) (property "Value" "PWR_FLAG" (at 276.86 77.47 0) (effects (font (size 1 1)))) (pin "1" (uuid "8fd74f57-ff06-4b4d-a637-f4fda92556b5")) (instances (project "FlexSoC_Slim_Rev0.5_Peripheral_Integration" (path "/e4ed5510-287c-4930-9e70-87d573880ea2/6a295a12-56ac-47d1-865f-8f2efb9b7d41" (reference "#FLG1512") (unit 1)))))
+(global_label "RK_VDD_NPU_S0" (shape passive) (at 276.8600 81.2800 0) (effects (font (size 0.78 0.78)) (justify left)) (uuid "7dfbea47-c1bb-472d-85d8-27befead7e61"))
+(symbol (lib_id "power:PWR_FLAG") (at 383.54 81.28 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid "88ede779-39c3-49a2-9e9f-ae5f91ae16e8") (property "Reference" "#FLG1513" (at 383.54 76.20 0) (effects (font (size 1 1)) (hide yes))) (property "Value" "PWR_FLAG" (at 383.54 77.47 0) (effects (font (size 1 1)))) (pin "1" (uuid "630796e5-4138-40af-a0cd-1e61673cc244")) (instances (project "FlexSoC_Slim_Rev0.5_Peripheral_Integration" (path "/e4ed5510-287c-4930-9e70-87d573880ea2/6a295a12-56ac-47d1-865f-8f2efb9b7d41" (reference "#FLG1513") (unit 1)))))
+(global_label "RK_DD_CPU_BIG0_S0" (shape passive) (at 383.5400 81.2800 0) (effects (font (size 0.78 0.78)) (justify left)) (uuid "e754bac1-ecde-42d9-a723-764671b3605f"))
+(symbol (lib_id "power:PWR_FLAG") (at 490.22 81.28 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid "390a8d4e-6eba-4256-ae84-93c9f20602bb") (property "Reference" "#FLG1514" (at 490.22 76.20 0) (effects (font (size 1 1)) (hide yes))) (property "Value" "PWR_FLAG" (at 490.22 77.47 0) (effects (font (size 1 1)))) (pin "1" (uuid "d1987c22-317a-4d8b-b313-9d7cfe893bd0")) (instances (project "FlexSoC_Slim_Rev0.5_Peripheral_Integration" (path "/e4ed5510-287c-4930-9e70-87d573880ea2/6a295a12-56ac-47d1-865f-8f2efb9b7d41" (reference "#FLG1514") (unit 1)))))
+(global_label "RK_VDD_VDENC_S0" (shape passive) (at 490.2200 81.2800 0) (effects (font (size 0.78 0.78)) (justify left)) (uuid "de054227-9efd-495f-aaf9-1c5baf32b240"))
+(symbol (lib_id "power:PWR_FLAG") (at 63.50 106.68 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid "146d66bf-6074-4996-9c4f-b0dbeea07bbe") (property "Reference" "#FLG1515" (at 63.50 101.60 0) (effects (font (size 1 1)) (hide yes))) (property "Value" "PWR_FLAG" (at 63.50 102.87 0) (effects (font (size 1 1)))) (pin "1" (uuid "4913ec08-fd83-4182-8b2c-3c14671fcab9")) (instances (project "FlexSoC_Slim_Rev0.5_Peripheral_Integration" (path "/e4ed5510-287c-4930-9e70-87d573880ea2/6a295a12-56ac-47d1-865f-8f2efb9b7d41" (reference "#FLG1515") (unit 1)))))
+(global_label "RK_VDD_CPU_LIT_S0" (shape passive) (at 63.5000 106.6800 0) (effects (font (size 0.78 0.78)) (justify left)) (uuid "f10044f8-b1f8-47d6-b899-0e78a535dc9c"))
+(symbol (lib_id "power:PWR_FLAG") (at 170.18 106.68 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid "b068f54d-ea61-47f4-8073-ac3241b5ddd9") (property "Reference" "#FLG1516" (at 170.18 101.60 0) (effects (font (size 1 1)) (hide yes))) (property "Value" "PWR_FLAG" (at 170.18 102.87 0) (effects (font (size 1 1)))) (pin "1" (uuid "51c2324d-ef72-4155-9122-a535de390ff6")) (instances (project "FlexSoC_Slim_Rev0.5_Peripheral_Integration" (path "/e4ed5510-287c-4930-9e70-87d573880ea2/6a295a12-56ac-47d1-865f-8f2efb9b7d41" (reference "#FLG1516") (unit 1)))))
+(global_label "RK_1V8_PMU_DDR_S3" (shape passive) (at 170.1800 106.6800 0) (effects (font (size 0.78 0.78)) (justify left)) (uuid "4141d40e-1c19-4dce-81f1-b8732b03121c"))
+(symbol (lib_id "power:PWR_FLAG") (at 276.86 106.68 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid "bbf80b02-c8d8-4aff-818d-59484f6c8e55") (property "Reference" "#FLG1517" (at 276.86 101.60 0) (effects (font (size 1 1)) (hide yes))) (property "Value" "PWR_FLAG" (at 276.86 102.87 0) (effects (font (size 1 1)))) (pin "1" (uuid "8344e4c0-4570-497a-bdac-eef9b276c3a8")) (instances (project "FlexSoC_Slim_Rev0.5_Peripheral_Integration" (path "/e4ed5510-287c-4930-9e70-87d573880ea2/6a295a12-56ac-47d1-865f-8f2efb9b7d41" (reference "#FLG1517") (unit 1)))))
+(global_label "RK_PU_BIG1_MEM_S0" (shape passive) (at 276.8600 106.6800 0) (effects (font (size 0.78 0.78)) (justify left)) (uuid "c310233f-6458-414a-993e-fed5c85d704c"))
+(symbol (lib_id "power:PWR_FLAG") (at 383.54 106.68 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid "48215217-2269-479f-9db4-cbeebd08aacc") (property "Reference" "#FLG1518" (at 383.54 101.60 0) (effects (font (size 1 1)) (hide yes))) (property "Value" "PWR_FLAG" (at 383.54 102.87 0) (effects (font (size 1 1)))) (pin "1" (uuid "a5109e75-b7cd-4aa7-8c9b-4d69ae0bbea4")) (instances (project "FlexSoC_Slim_Rev0.5_Peripheral_Integration" (path "/e4ed5510-287c-4930-9e70-87d573880ea2/6a295a12-56ac-47d1-865f-8f2efb9b7d41" (reference "#FLG1518") (unit 1)))))
+(global_label "RK_DD_CPU_BIG1_S0" (shape passive) (at 383.5400 106.6800 0) (effects (font (size 0.78 0.78)) (justify left)) (uuid "0e72442e-63f8-44f2-b8bf-d5e15a138221"))
+(symbol (lib_id "power:PWR_FLAG") (at 490.22 106.68 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid "4127e6ee-1f43-44a0-8b4b-cb3a90b9973a") (property "Reference" "#FLG1519" (at 490.22 101.60 0) (effects (font (size 1 1)) (hide yes))) (property "Value" "PWR_FLAG" (at 490.22 102.87 0) (effects (font (size 1 1)))) (pin "1" (uuid "29e4c311-1bee-499c-acd3-6aaf4ca8151f")) (instances (project "FlexSoC_Slim_Rev0.5_Peripheral_Integration" (path "/e4ed5510-287c-4930-9e70-87d573880ea2/6a295a12-56ac-47d1-865f-8f2efb9b7d41" (reference "#FLG1519") (unit 1)))))
+(global_label "RK_EMMC_3V3" (shape passive) (at 490.2200 106.6800 0) (effects (font (size 0.78 0.78)) (justify left)) (uuid "4e36e1fe-12b9-4720-897c-79495cc7a855"))
+(symbol (lib_id "power:PWR_FLAG") (at 63.50 132.08 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid "2ff26ac1-23da-4871-8310-3b0d5886afdd") (property "Reference" "#FLG1520" (at 63.50 127.00 0) (effects (font (size 1 1)) (hide yes))) (property "Value" "PWR_FLAG" (at 63.50 128.27 0) (effects (font (size 1 1)))) (pin "1" (uuid "0e2155e4-9c0b-467d-b1e9-3877c0d8d2da")) (instances (project "FlexSoC_Slim_Rev0.5_Peripheral_Integration" (path "/e4ed5510-287c-4930-9e70-87d573880ea2/6a295a12-56ac-47d1-865f-8f2efb9b7d41" (reference "#FLG1520") (unit 1)))))
+(global_label "RK_EMMC_1V8" (shape passive) (at 63.5000 132.0800 0) (effects (font (size 0.78 0.78)) (justify left)) (uuid "430a6aab-db49-4dce-9f4e-4c0caf10481b"))
+
+
+(symbol (lib_id "power:PWR_FLAG") (at 276.86 132.08 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid "9837524e-4e5b-4359-9f8c-bc51303a712a") (property "Reference" "#FLG1522" (at 276.86 127.00 0) (effects (font (size 1 1)) (hide yes))) (property "Value" "PWR_FLAG" (at 276.86 128.27 0) (effects (font (size 1 1)))) (pin "1" (uuid "477de268-1051-4338-aa21-ec178c8a650a")) (instances (project "FlexSoC_Slim_Rev0.5_Peripheral_Integration" (path "/e4ed5510-287c-4930-9e70-87d573880ea2/6a295a12-56ac-47d1-865f-8f2efb9b7d41" (reference "#FLG1522") (unit 1)))))
+(global_label "SHARED_5V_PERIPH" (shape passive) (at 276.8600 132.0800 0) (effects (font (size 0.78 0.78)) (justify left)) (uuid "df89c053-e305-49f5-be8b-3e4b56e43061"))
+(symbol (lib_id "power:PWR_FLAG") (at 383.54 132.08 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid "cb0564ca-9675-4143-a667-b9818cdf74ad") (property "Reference" "#FLG1523" (at 383.54 127.00 0) (effects (font (size 1 1)) (hide yes))) (property "Value" "PWR_FLAG" (at 383.54 128.27 0) (effects (font (size 1 1)))) (pin "1" (uuid "2b9edfae-9c80-4801-b743-9fc3484f85ef")) (instances (project "FlexSoC_Slim_Rev0.5_Peripheral_Integration" (path "/e4ed5510-287c-4930-9e70-87d573880ea2/6a295a12-56ac-47d1-865f-8f2efb9b7d41" (reference "#FLG1523") (unit 1)))))
+(global_label "RK_USB_SRC_5V" (shape passive) (at 383.5400 132.0800 0) (effects (font (size 0.78 0.78)) (justify left)) (uuid "33c5c257-66ca-4b42-9d7e-9ac794d0d470"))
+(symbol (lib_id "power:PWR_FLAG") (at 490.22 132.08 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid "8bc05096-209c-4e18-bf57-e14f3d4495cc") (property "Reference" "#FLG1524" (at 490.22 127.00 0) (effects (font (size 1 1)) (hide yes))) (property "Value" "PWR_FLAG" (at 490.22 128.27 0) (effects (font (size 1 1)))) (pin "1" (uuid "78a0c23d-fd25-463d-9040-f912a7881610")) (instances (project "FlexSoC_Slim_Rev0.5_Peripheral_Integration" (path "/e4ed5510-287c-4930-9e70-87d573880ea2/6a295a12-56ac-47d1-865f-8f2efb9b7d41" (reference "#FLG1524") (unit 1)))))
+(global_label "RK_HDMI_TX0_5V" (shape passive) (at 490.2200 132.0800 0) (effects (font (size 0.78 0.78)) (justify left)) (uuid "1239232c-ad00-4a17-8eba-0a9f1c271dd7"))
+(symbol (lib_id "power:PWR_FLAG") (at 63.50 157.48 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid "18ea472f-8982-4e16-90db-ea2de13dd1c2") (property "Reference" "#FLG1525" (at 63.50 152.40 0) (effects (font (size 1 1)) (hide yes))) (property "Value" "PWR_FLAG" (at 63.50 153.67 0) (effects (font (size 1 1)))) (pin "1" (uuid "eedcc280-9fca-4259-b582-525ec1f19e88")) (instances (project "FlexSoC_Slim_Rev0.5_Peripheral_Integration" (path "/e4ed5510-287c-4930-9e70-87d573880ea2/6a295a12-56ac-47d1-865f-8f2efb9b7d41" (reference "#FLG1525") (unit 1)))))
+(global_label "SHARED_3V3" (shape passive) (at 63.5000 157.4800 0) (effects (font (size 0.78 0.78)) (justify left)) (uuid "fff4f977-3566-482a-8bf8-6cdf88e78758"))
+
+
+
+
+(symbol (lib_id "power:PWR_FLAG") (at 276.86 157.48 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid "8e0b2a08-e9c4-454c-ab8a-31b244d034a6") (property "Reference" "#FLG1527" (at 276.86 152.40 0) (effects (font (size 1 1)) (hide yes))) (property "Value" "PWR_FLAG" (at 276.86 153.67 0) (effects (font (size 1 1)))) (pin "1" (uuid "ae4a6ed2-1dc8-45ba-9760-c2a314519e6c")) (instances (project "FlexSoC_Slim_Rev0.5_Peripheral_Integration" (path "/e4ed5510-287c-4930-9e70-87d573880ea2/6a295a12-56ac-47d1-865f-8f2efb9b7d41" (reference "#FLG1527") (unit 1)))))
+(global_label "SLIM_CAN_5V" (shape passive) (at 276.8600 157.4800 0) (effects (font (size 0.78 0.78)) (justify left)) (uuid "d89e1af6-3cc6-40cf-99d2-6117ab0c2f1b"))
+
+(symbol (lib_id "power:PWR_FLAG") (at 383.54 157.48 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid "a4f651de-df20-483e-babe-3de1a9de1ffb") (property "Reference" "#FLG1528" (at 383.54 152.40 0) (effects (font (size 1 1)) (hide yes))) (property "Value" "PWR_FLAG" (at 383.54 153.67 0) (effects (font (size 1 1)))) (pin "1" (uuid "fcc3f807-5368-4b44-a691-c99c2be1a937")) (instances (project "FlexSoC_Slim_Rev0.5_Peripheral_Integration" (path "/e4ed5510-287c-4930-9e70-87d573880ea2/6a295a12-56ac-47d1-865f-8f2efb9b7d41" (reference "#FLG1528") (unit 1)))))
+(global_label "SLIM_CAN_VIO" (shape passive) (at 383.5400 157.4800 0) (effects (font (size 0.78 0.78)) (justify left)) (uuid "29ba840e-bbd2-4a74-828b-070c8f7c1163"))
+
+(symbol (lib_id "power:PWR_FLAG") (at 63.5 208.28 0) (unit 1) (in_bom no) (on_board no) (dnp no) (uuid "e7a0f7f8-f64c-4ce5-aaae-5233b06a1132") (property "Reference" "#FLG1600" (at 63.5 203.2 0) (effects (font (size 1 1)) (hide yes))) (property "Value" "PWR_FLAG" (at 63.5 204.47 0) (effects (font (size 1 1)))) (pin "1" (uuid "357d5dd6-57cf-48a7-8a7b-3afd2a68befa")) (instances (project "FlexSoC_Slim_Rev0.12_Layout_Corrections" (path "/e4ed5510-287c-4930-9e70-87d573880ea2/6a295a12-56ac-47d1-865f-8f2efb9b7d41" (reference "#FLG1600") (unit 1)))))
+(global_label "RK_WIFI_VDDIO" (shape passive) (at 63.5 208.28 0) (effects (font (size .8 .8)) (justify left)) (uuid "5e8c86d2-f55d-4aa6-ab50-7cff0e34e2b1"))
+)

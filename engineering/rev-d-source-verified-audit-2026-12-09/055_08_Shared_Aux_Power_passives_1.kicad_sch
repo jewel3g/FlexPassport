@@ -1,0 +1,3641 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "c5cfbe98-8e23-4c66-8955-a03f50927f84")
+	(paper "A0")
+	(title_block
+		(title "08_Shared_Aux_Power passives 1")
+		(rev "0.20 REVIEW ONLY")
+		(company "FlexSoC")
+	)
+	(lib_symbols
+		(symbol "Cluster_Rev05:C_1e49f0cc6d4c55"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "C"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_1e49f0cc6d4c55_1_1"
+				(polyline
+					(pts
+						(xy -1.27 -3.81) (xy -1.27 3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -3.81) (xy 1.27 3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -6.35 0 0)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 0.76 0.76)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.76 0.76)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 6.35 0 180)
+					(length 5.08)
+					(name "~"
+						(effects
+							(font
+								(size 0.76 0.76)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.76 0.76)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Cluster_Rev05:L_fcab0ad42c1331"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "L"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "L"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "L_fcab0ad42c1331_1_1"
+				(rectangle
+					(start -2.54 -1.905)
+					(end 2.54 1.905)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -6.35 0 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 0.76 0.76)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.76 0.76)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 6.35 0 180)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 0.76 0.76)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.76 0.76)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Cluster_Rev05:R_191d48c597db60"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_191d48c597db60_1_1"
+				(rectangle
+					(start -2.54 -1.905)
+					(end 2.54 1.905)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -6.35 0 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 0.76 0.76)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.76 0.76)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 6.35 0 180)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 0.76 0.76)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.76 0.76)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "08_Shared_Aux_Power passives 1"
+		(exclude_from_sim no)
+		(at 19.05 15.24 0)
+		(effects
+			(font
+				(size 2.4 2.4)
+			)
+			(justify left)
+		)
+		(uuid "5be8f201-6d68-4849-a761-584f318f3c5a")
+	)
+	(text "ENGINEERING DRAFT - select CLEAN_REVIEW_ONLY for no crosses. Default preserves DNP holds. NO MANUFACTURE."
+		(exclude_from_sim no)
+		(at 19.05 25.4 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "b89d61e9-3ceb-4a06-9c41-6aff41399b03")
+	)
+	
+	(wire
+		(pts
+			(xy 288.29 109.22) (xy 283.21 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "006a6435-d23e-4945-8c06-0a1d544acd0b")
+	)
+	
+	
+	(wire
+		(pts
+			(xy 692.15 109.22) (xy 697.23 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06e62229-f108-44bf-b86c-a17a9b254dd5")
+	)
+	(wire
+		(pts
+			(xy 496.57 109.22) (xy 501.65 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0974e8e9-b097-4bc7-a4e3-43960c0a098a")
+	)
+	
+	
+	(wire
+		(pts
+			(xy 1083.31 60.96) (xy 1088.39 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b5904dc-33fe-4609-aa51-d7a041c055b3")
+	)
+	(wire
+		(pts
+			(xy 92.71 205.74) (xy 87.63 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b628320-a9f3-4d7a-9168-4f3ddb48aa64")
+	)
+	(wire
+		(pts
+			(xy 1070.61 157.48) (xy 1065.53 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d8bd0d7-1c79-47a3-ae08-a1e03e347fe1")
+	)
+	(wire
+		(pts
+			(xy 496.57 60.96) (xy 501.65 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0fba3167-8db2-470a-b33a-7fab1cce3766")
+	)
+	(wire
+		(pts
+			(xy 300.99 157.48) (xy 306.07 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10f0fb14-dc80-49a8-ae43-92af8613c592")
+	)
+	
+	(wire
+		(pts
+			(xy 288.29 205.74) (xy 283.21 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "173e971d-95e3-47a6-a04d-f7d1f471ac3b")
+	)
+	(wire
+		(pts
+			(xy 300.99 109.22) (xy 306.07 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1753a152-f721-4fff-af0d-c7d5267543e9")
+	)
+	
+	
+	(wire
+		(pts
+			(xy 300.99 205.74) (xy 306.07 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e6806c7-6a25-4cfe-bc4c-1dfbb65265da")
+	)
+	
+	
+	(wire
+		(pts
+			(xy 679.45 60.96) (xy 674.37 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2396be85-6954-419d-8a46-927534dc0ee3")
+	)
+	(wire
+		(pts
+			(xy 105.41 60.96) (xy 110.49 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2518e0f4-71ef-40f6-85e3-ee5214ee3952")
+	)
+	(wire
+		(pts
+			(xy 887.73 157.48) (xy 892.81 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a824abf-b9d1-4a8b-85a4-79f8b24c5b87")
+	)
+	
+	
+	(wire
+		(pts
+			(xy 875.03 60.96) (xy 869.95 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2fb3f41e-390d-43ee-92e5-8a229734d4d3")
+	)
+	(wire
+		(pts
+			(xy 692.15 60.96) (xy 697.23 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30a56324-2b9c-4ce7-b058-7ea5f2759af8")
+	)
+	
+	(wire
+		(pts
+			(xy 92.71 60.96) (xy 87.63 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ce6c1cf-a588-453f-9eb5-dac5f28a3453")
+	)
+	
+	(wire
+		(pts
+			(xy 496.57 157.48) (xy 501.65 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4eb9fb48-77a6-40d1-a63a-561ff942357c")
+	)
+	
+	
+	
+	
+	
+	(wire
+		(pts
+			(xy 679.45 109.22) (xy 674.37 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55353059-66a8-4d16-85f7-8c630d0ea354")
+	)
+	(wire
+		(pts
+			(xy 1070.61 60.96) (xy 1065.53 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5dbeaefd-b427-4717-ae1b-dc8dd5fd8b75")
+	)
+	(wire
+		(pts
+			(xy 1083.31 109.22) (xy 1088.39 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5faa922a-1752-4113-b672-b81c73623586")
+	)
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	(wire
+		(pts
+			(xy 105.41 157.48) (xy 110.49 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82f3b2e6-3e62-4759-8109-4304dfcab7df")
+	)
+	(wire
+		(pts
+			(xy 300.99 60.96) (xy 306.07 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84cdbc21-226c-4408-ae4f-c91ad52eff3b")
+	)
+	(wire
+		(pts
+			(xy 92.71 109.22) (xy 87.63 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "90d4a18d-fb25-44ba-ba1f-9712f9986672")
+	)
+	
+	(wire
+		(pts
+			(xy 679.45 157.48) (xy 674.37 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93ba86e0-1444-474f-9aef-40048857c73c")
+	)
+	
+	(wire
+		(pts
+			(xy 875.03 157.48) (xy 869.95 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9dae2598-8e41-427a-98ec-1ef49134cb0f")
+	)
+	
+	
+	(wire
+		(pts
+			(xy 105.41 109.22) (xy 110.49 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8863e04-de58-4777-b941-436ec460f0a9")
+	)
+	(wire
+		(pts
+			(xy 887.73 60.96) (xy 892.81 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab37004a-9955-4fb6-9d68-14a17d8dd75b")
+	)
+	
+	(wire
+		(pts
+			(xy 1070.61 109.22) (xy 1065.53 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5320835-c6ef-4454-b08d-44cd5903eb23")
+	)
+	(wire
+		(pts
+			(xy 483.87 60.96) (xy 478.79 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6d43ebd-adde-4b30-a55b-2022589fdc96")
+	)
+	(wire
+		(pts
+			(xy 92.71 157.48) (xy 87.63 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bcdf1af5-255f-4239-90ab-92da35deee6a")
+	)
+	(wire
+		(pts
+			(xy 288.29 157.48) (xy 283.21 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c057fd1c-4a25-4019-87df-409568e3c493")
+	)
+	(wire
+		(pts
+			(xy 483.87 157.48) (xy 478.79 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c613ba96-2f48-458d-8550-fba4105fcfcd")
+	)
+	
+	(wire
+		(pts
+			(xy 105.41 205.74) (xy 110.49 205.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5f47533-4109-4b68-8b07-ebc201632340")
+	)
+	
+	(wire
+		(pts
+			(xy 483.87 109.22) (xy 478.79 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "daa4dfcc-5701-4f9a-8680-aad08e2402a2")
+	)
+	(wire
+		(pts
+			(xy 692.15 157.48) (xy 697.23 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4c87444-682f-4da4-ade6-5d8314729fe4")
+	)
+	(wire
+		(pts
+			(xy 1083.31 157.48) (xy 1088.39 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5be2d23-e9be-4e06-a6d2-4f80cb2ac4d5")
+	)
+	
+	(wire
+		(pts
+			(xy 875.03 109.22) (xy 869.95 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e96502cf-80ad-47e8-90e4-0d0f0979ee65")
+	)
+	
+	(wire
+		(pts
+			(xy 288.29 60.96) (xy 283.21 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb8e9492-85b7-4b41-a131-df35eee2ff88")
+	)
+	
+	(wire
+		(pts
+			(xy 887.73 109.22) (xy 892.81 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa300705-f203-4811-a09c-96490b78d2cb")
+	)
+	
+	
+	
+	(global_label "SHARED_3V3_REG_SS"
+		(shape passive)
+		(at 869.95 60.96 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "082d4e4f-1282-4a47-bce0-f72122e006de")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 869.95 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	
+	(global_label "GND"
+		(shape passive)
+		(at 501.65 109.22 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "14a453a6-2784-46c2-ab9c-20c45ba7cd0f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 501.65 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "SHARED_1V8_REG_EN"
+		(shape passive)
+		(at 87.63 157.48 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "159060cb-fe7b-423c-ac78-e6dc8df59e76")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 87.63 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	
+	(global_label "SHARED_1V8_REG_SW"
+		(shape passive)
+		(at 674.37 157.48 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "26116e55-6fe7-4b74-9682-561ce9a0e221")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 674.37 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "SHARED_5V_PERIPH"
+		(shape passive)
+		(at 283.21 60.96 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "26b2dd8f-4c27-48e0-8e9e-1a81a05570a7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 283.21 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	
+	(global_label "SHARED_3V3"
+		(shape passive)
+		(at 1088.39 60.96 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "2ab4a53a-1383-4d45-a3fe-bd55ba3a46e0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 1088.39 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	
+	
+	
+	
+	(global_label "SHARED_3V3_REG_FB"
+		(shape passive)
+		(at 306.07 109.22 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "3bf0134b-a31a-48a6-ac01-ea8d4ac0a4c9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 306.07 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 892.81 60.96 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "3bf9b8a0-a635-43fd-b18b-6dd9f0e9b493")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 892.81 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 110.49 205.74 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "3e06b55d-53cd-4d12-99ef-888f1e9c5b95")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 110.49 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	
+	
+	(global_label "SHARED_1V8_REG_EN"
+		(shape passive)
+		(at 306.07 157.48 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "424805d1-f8d9-40ea-b6c9-1a86d86e1fa9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 306.07 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "SHARED_3V3_REG_SW"
+		(shape passive)
+		(at 1065.53 60.96 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "443f8356-1f45-4156-ab0d-07654e896fb1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 1065.53 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "SHARED_5V_PERIPH"
+		(shape passive)
+		(at 87.63 60.96 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "465865b4-2711-4c43-9645-1513e3a5c9d6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 87.63 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	
+	
+	(global_label "SHARED_1V8"
+		(shape passive)
+		(at 869.95 157.48 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "4ead85c3-170d-49cf-b8f6-07563384d6a0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 869.95 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	
+	(global_label "SHARED_1V8"
+		(shape passive)
+		(at 1065.53 157.48 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "51aebf0e-5f63-45fa-b458-21832f784ff5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 1065.53 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "SHARED_1V8_REG_SS"
+		(shape passive)
+		(at 478.79 157.48 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "525cd424-bb02-4db4-b36c-81edb155088f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 478.79 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 1088.39 109.22 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "562663b5-34bb-4a19-977a-fa34a0dda671")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 1088.39 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	
+	(global_label "SHARED_5V_PERIPH"
+		(shape passive)
+		(at 674.37 60.96 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "5a04bf5b-6cd3-4302-a903-9aa49f6be53c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 674.37 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	
+	
+	
+	
+	
+	
+	
+	
+	(global_label "SHARED_1V8_REG_PG"
+		(shape passive)
+		(at 306.07 205.74 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "6ca48a16-4ef1-4fd2-909c-4c3c12fa887b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 306.07 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "SHARED_3V3"
+		(shape passive)
+		(at 674.37 109.22 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "7049013a-404f-43b2-a92f-5e7f3df005e5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 674.37 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "SHARED_3V3_REG_EN"
+		(shape passive)
+		(at 478.79 60.96 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "7422f741-a604-4af2-bd8d-ad6ca7f72810")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 478.79 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "SHARED_3V3_REG_FB"
+		(shape passive)
+		(at 478.79 109.22 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "75dd9ad8-d557-41c5-87f5-0eda80e72632")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 478.79 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	
+	
+	(global_label "SHARED_3V3"
+		(shape passive)
+		(at 283.21 109.22 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "822d9f85-0d09-4598-b3e2-bd7989a1e0ab")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 283.21 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 892.81 157.48 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "9a8f38dc-20f5-45b4-bf5a-d9635021c7b5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 892.81 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 892.81 109.22 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "9cf02698-db24-4085-8494-08fb8acd497a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 892.81 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 306.07 60.96 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "9e47b719-b168-4b39-ae9d-eca0433e15cb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 306.07 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	
+	
+	(global_label "GND"
+		(shape passive)
+		(at 501.65 157.48 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "a8686261-bc0b-4323-be7a-5b57d79e18a3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 501.65 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "SHARED_3V3"
+		(shape passive)
+		(at 87.63 109.22 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "ade07ec1-a5df-4cc3-8672-90bb44cb5ee3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 87.63 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "SHARED_5V_PERIPH"
+		(shape passive)
+		(at 1065.53 109.22 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "ae7d06fc-e0f9-4901-ac51-86dc2644fa10")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 1065.53 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	
+	
+	
+	
+	(global_label "SHARED_1V8_REG_FB"
+		(shape passive)
+		(at 1088.39 157.48 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "c1efff4a-ab39-4360-a796-4f4076964192")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 1088.39 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "SHARED_3V3_REG_PG"
+		(shape passive)
+		(at 697.23 109.22 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "c64486b3-2e04-4a6b-b675-847356992fa1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 697.23 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "SHARED_1V8"
+		(shape passive)
+		(at 283.21 205.74 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "c6bb7883-e8f2-4127-8589-1a0285df8b44")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 283.21 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	
+	(global_label "SHARED_1V8"
+		(shape passive)
+		(at 697.23 157.48 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "d4c9e6f1-fef6-4189-89e5-e7b3971c1126")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 697.23 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	
+	(global_label "SHARED_3V3_REG_EN"
+		(shape passive)
+		(at 697.23 60.96 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "d71f0a37-dc30-43bb-baa5-02876d24bcf8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 697.23 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	
+	(global_label "GND"
+		(shape passive)
+		(at 501.65 60.96 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "dae3f861-11cf-40f9-85e5-70a9da172fc1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 501.65 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	
+	(global_label "SHARED_5V_PERIPH"
+		(shape passive)
+		(at 869.95 109.22 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "dcc1c19b-d750-477c-bcbf-d2f1c9430eb5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 869.95 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 110.49 157.48 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "de01bf2c-2e09-4e83-8a1c-5eb944b87272")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 110.49 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "SHARED_5V_PERIPH"
+		(shape passive)
+		(at 283.21 157.48 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "df1b7a61-9343-44ef-851e-aa95fa25768e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 283.21 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 110.49 60.96 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "df1e2e23-1515-47f1-8b86-ac6f2dc08b4e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 110.49 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "SHARED_1V8_REG_FB"
+		(shape passive)
+		(at 87.63 205.74 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "e20ff673-e2ed-4819-a873-a6c11977681d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 87.63 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 110.49 109.22 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "e68c4dbc-0a59-4fa3-beff-5aaa487daf47")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 110.49 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	
+	
+	
+	
+	
+	
+	(symbol
+		(lib_id "Cluster_Rev05:C_1e49f0cc6d4c55")
+		(at 881.38 109.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "04470185-bea5-427c-bac0-fabbf8fde171")
+		(property "Reference" "C728"
+			(at 881.38 102.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "10uF 10V"
+			(at 881.38 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 881.38 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 881.38 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 881.38 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 881.38 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ab51dede-829b-40aa-9bf3-6cb96999f8d0")
+		)
+		(pin "2"
+			(uuid "0285e2cf-4bf4-425f-861f-fc8e484be9e3")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/786fef98-1d31-446a-907c-2dc1e81acae1"
+					(reference "C728")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	
+	
+	
+	
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 685.8 109.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "16079e3d-e28d-4fe6-99b7-8d74ccfe9e1c")
+		(property "Reference" "R289"
+			(at 685.8 102.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "100k"
+			(at 685.8 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 685.8 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 685.8 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 685.8 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 685.8 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ef6125a9-56f8-48c0-8a01-5ddcbbc2ce0c")
+		)
+		(pin "2"
+			(uuid "f20330f1-fe91-4e8d-be0c-480ad1420295")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/786fef98-1d31-446a-907c-2dc1e81acae1"
+					(reference "R289")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:C_1e49f0cc6d4c55")
+		(at 1076.96 109.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1748a45b-24b6-4a0e-8300-a44703f393f8")
+		(property "Reference" "C729"
+			(at 1076.96 102.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 1076.96 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 1076.96 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 1076.96 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 1076.96 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 1076.96 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ea06964b-9d8d-48cc-8352-1e6a08e2b8ba")
+		)
+		(pin "2"
+			(uuid "b2178baf-78d7-4773-97f6-3cbd7253495f")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/786fef98-1d31-446a-907c-2dc1e81acae1"
+					(reference "C729")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 99.06 157.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "23504167-5031-451d-b467-fc8a0ad13a20")
+		(property "Reference" "R290"
+			(at 99.06 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "100k"
+			(at 99.06 153.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 99.06 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 99.06 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 99.06 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 99.06 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a6c3cd53-558a-44c0-b9ab-08bfda710013")
+		)
+		(pin "2"
+			(uuid "506166b1-1777-4437-9466-aac7bf618b88")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/786fef98-1d31-446a-907c-2dc1e81acae1"
+					(reference "R290")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:C_1e49f0cc6d4c55")
+		(at 99.06 109.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2954218e-d382-4359-9395-84d0b217ce25")
+		(property "Reference" "C727"
+			(at 99.06 102.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "22uF 6.3V"
+			(at 99.06 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 99.06 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 99.06 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 99.06 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 99.06 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "72b7042e-7dfa-4fa3-a5e4-920524609ca8")
+		)
+		(pin "2"
+			(uuid "08efa7c7-7939-48d2-b1d0-7696fccf6c48")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/786fef98-1d31-446a-907c-2dc1e81acae1"
+					(reference "C727")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 294.64 205.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "35e06b08-bb57-40b8-878d-3a16a731c8cc")
+		(property "Reference" "R294"
+			(at 294.64 199.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "100k"
+			(at 294.64 201.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 294.64 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 294.64 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 294.64 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 294.64 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "613ba0cd-5040-4f7d-8eae-e421437e29be")
+		)
+		(pin "2"
+			(uuid "bc439a6e-6c0a-4904-b02a-28630aa8d8bb")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/786fef98-1d31-446a-907c-2dc1e81acae1"
+					(reference "R294")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	
+	
+	
+	
+	(symbol
+		(lib_id "Cluster_Rev05:L_fcab0ad42c1331")
+		(at 1076.96 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "61b4fbc8-62be-4c7b-9eb9-2ae68a15f7b3")
+		(property "Reference" "L38"
+			(at 1076.96 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "1uH >=4A REVIEW"
+			(at 1076.96 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Slim_Rev12_Artwork:L_0805_2012Metric__L38"
+			(at 1076.96 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 1076.96 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 1076.96 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 1076.96 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b10af43e-d269-4ff7-8b87-eb4381a713d6")
+		)
+		(pin "2"
+			(uuid "6a90b5c1-78d3-4bc1-9ba0-a9a099aee9d8")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/786fef98-1d31-446a-907c-2dc1e81acae1"
+					(reference "L38")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 685.8 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "62a0871c-ba59-4649-a5d7-065f24273ddb")
+		(property "Reference" "R286"
+			(at 685.8 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "0R enable HOLD"
+			(at 685.8 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 685.8 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 685.8 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 685.8 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 685.8 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "98d5bb01-de0f-4e27-9691-e5423e83a4d3")
+		)
+		(pin "2"
+			(uuid "defe2902-2515-4092-b660-ccd086bf8dd3")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/786fef98-1d31-446a-907c-2dc1e81acae1"
+					(reference "R286")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(dnp no)
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 294.64 109.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "71e7c022-e780-45a8-b392-5b3a1730d7c8")
+		(property "Reference" "R287"
+			(at 294.64 102.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "312k 1%"
+			(at 294.64 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 294.64 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 294.64 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 294.64 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 294.64 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "99d480e8-2bbe-4d1e-b6fb-ecb642bfc2cf")
+		)
+		(pin "2"
+			(uuid "51958ec5-8da9-4513-b266-ef17420108f9")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/786fef98-1d31-446a-907c-2dc1e81acae1"
+					(reference "R287")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 294.64 157.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "891b8165-c4f9-4b3b-9293-12e522b81eee")
+		(property "Reference" "R291"
+			(at 294.64 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "0R enable HOLD"
+			(at 294.64 153.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 294.64 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 294.64 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 294.64 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 294.64 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "948c51d7-ae02-4333-a4ed-4aec9611d450")
+		)
+		(pin "2"
+			(uuid "669ff173-452b-4c00-b52c-88e4bef18aab")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/786fef98-1d31-446a-907c-2dc1e81acae1"
+					(reference "R291")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(dnp no)
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:L_fcab0ad42c1331")
+		(at 685.8 157.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8b2ff489-d1c4-4954-b422-725d4f31e71f")
+		(property "Reference" "L39"
+			(at 685.8 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "1uH >=4A REVIEW"
+			(at 685.8 153.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_0805_2012Metric"
+			(at 685.8 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 685.8 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 685.8 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 685.8 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "22494ce8-6f19-4ef1-b84a-1b5f1a4e3419")
+		)
+		(pin "2"
+			(uuid "d44a06d6-a08d-4572-9fb0-13583e7b9d7a")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/786fef98-1d31-446a-907c-2dc1e81acae1"
+					(reference "L39")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:C_1e49f0cc6d4c55")
+		(at 99.06 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8cb6c779-4f3e-4ce6-a409-23065dd175bf")
+		(property "Reference" "C724"
+			(at 99.06 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "10uF 10V"
+			(at 99.06 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 99.06 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 99.06 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 99.06 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 99.06 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a51bc2ac-4300-4532-91d1-55db9a32b983")
+		)
+		(pin "2"
+			(uuid "6a51e553-5590-4481-8416-0b138462a7f4")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/786fef98-1d31-446a-907c-2dc1e81acae1"
+					(reference "C724")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	
+	
+	
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 490.22 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9e1fe939-d2ce-4de5-ae84-2f5c39e6d47b")
+		(property "Reference" "R285"
+			(at 490.22 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "100k"
+			(at 490.22 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 490.22 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 490.22 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 490.22 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 490.22 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e93d560f-cdd4-4325-823e-e29230300331")
+		)
+		(pin "2"
+			(uuid "614e1e99-f73d-4b45-ae7a-2117c73aaeac")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/786fef98-1d31-446a-907c-2dc1e81acae1"
+					(reference "R285")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 1076.96 157.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ae301be8-c9a9-4bfb-8e45-667297678431")
+		(property "Reference" "R292"
+			(at 1076.96 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "124k 1%"
+			(at 1076.96 153.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 1076.96 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 1076.96 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 1076.96 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 1076.96 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a2f8d258-3b86-41cc-9df7-12ad02f6e6a4")
+		)
+		(pin "2"
+			(uuid "7fbba2d2-e8c8-4bc4-92a9-e05e956a7657")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/786fef98-1d31-446a-907c-2dc1e81acae1"
+					(reference "R292")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 490.22 109.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b0561462-0c65-4e58-807a-945bd4fe80ff")
+		(property "Reference" "R288"
+			(at 490.22 102.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "100k 1%"
+			(at 490.22 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 490.22 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 490.22 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 490.22 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 490.22 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ebf9113f-ff8c-4eaf-98ee-48e38f07b06f")
+		)
+		(pin "2"
+			(uuid "64875f1b-b651-4191-865d-05551470adb6")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/786fef98-1d31-446a-907c-2dc1e81acae1"
+					(reference "R288")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	
+	(symbol
+		(lib_id "Cluster_Rev05:C_1e49f0cc6d4c55")
+		(at 881.38 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "baeff517-2c69-484a-a5c8-f2b43f2a228a")
+		(property "Reference" "C726"
+			(at 881.38 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "3.3nF"
+			(at 881.38 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 881.38 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 881.38 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 881.38 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 881.38 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0b09914a-104e-488a-8abb-8e76d36c0cb6")
+		)
+		(pin "2"
+			(uuid "46fd6388-c12b-47c2-b55e-1269a9e3f6f8")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/786fef98-1d31-446a-907c-2dc1e81acae1"
+					(reference "C726")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 99.06 205.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bb203a86-05a4-4720-a3b1-a1850a107922")
+		(property "Reference" "R293"
+			(at 99.06 199.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "100k 1%"
+			(at 99.06 201.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 99.06 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 99.06 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 99.06 205.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 99.06 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8640c840-ee23-4eeb-b980-6c9033097a66")
+		)
+		(pin "2"
+			(uuid "2ef4128f-3ad3-4cc7-9f5e-d4f5409e3369")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/786fef98-1d31-446a-907c-2dc1e81acae1"
+					(reference "R293")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	
+	
+	(symbol
+		(lib_id "Cluster_Rev05:C_1e49f0cc6d4c55")
+		(at 294.64 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d7b9be57-3213-4adb-8da3-d96a277c7bb2")
+		(property "Reference" "C725"
+			(at 294.64 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 294.64 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 294.64 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 294.64 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 294.64 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 294.64 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1e4f2f5a-512e-47d8-b6b9-47016e53893e")
+		)
+		(pin "2"
+			(uuid "9147c188-cbac-4204-b2d5-aa2a84f898a1")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/786fef98-1d31-446a-907c-2dc1e81acae1"
+					(reference "C725")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:C_1e49f0cc6d4c55")
+		(at 490.22 157.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d898f30f-6738-457f-8bd5-d42bbc81a295")
+		(property "Reference" "C730"
+			(at 490.22 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "3.3nF"
+			(at 490.22 153.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 490.22 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 490.22 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 490.22 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 490.22 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "78039535-f32d-459e-91d8-e8fa2837cead")
+		)
+		(pin "2"
+			(uuid "106a7299-5b4c-4180-92cf-5bdb6ea249fe")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/786fef98-1d31-446a-907c-2dc1e81acae1"
+					(reference "C730")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	
+	
+	(symbol
+		(lib_id "Cluster_Rev05:C_1e49f0cc6d4c55")
+		(at 881.38 157.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f278f6ed-b777-4242-ad89-6770241b7bfb")
+		(property "Reference" "C731"
+			(at 881.38 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "22uF 6.3V"
+			(at 881.38 153.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 881.38 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 881.38 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 881.38 157.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" ""
+			(at 881.38 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "656fe9c1-eebe-48f8-b4c3-43d17f9eb676")
+		)
+		(pin "2"
+			(uuid "738db3c7-6e62-4a68-9d81-98d89c8a8ce6")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/786fef98-1d31-446a-907c-2dc1e81acae1"
+					(reference "C731")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(in_bom no)
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+)

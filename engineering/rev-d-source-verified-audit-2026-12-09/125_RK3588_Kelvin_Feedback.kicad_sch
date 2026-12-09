@@ -1,0 +1,1416 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "03f17ded-7502-460d-8d35-1482d5bd1e77")
+	(paper "A3")
+	(title_block
+		(title "RK3588 Kelvin feedback")
+		(rev "0.20 REVIEW ONLY")
+	)
+	(lib_symbols
+		(symbol "Cluster_Rev05:RK_Kelvin_NetTie"
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "NT"
+				(at 0 4 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "Kelvin net tie at SoC"
+				(at 0 -4 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" "NetTie:NetTie-2_SMD_Pad0.5mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "RK_Kelvin_NetTie_1_1"
+				(polyline
+					(pts
+						(xy -7.62 0) (xy 7.62 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -7.62 -2.54)
+					(end 7.62 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at -12.7 0 0)
+					(length 5.08)
+					(name "POWER"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 12.7 0 180)
+					(length 5.08)
+					(name "SENSE"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "Place each NT directly at its respective RK3588 rail load, not near the regulator."
+		(exclude_from_sim no)
+		(at 15.24 25.4 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left)
+		)
+		(uuid "0d16607c-9d4f-469d-8e59-24c2d3c05239")
+	)
+	(text "Keep the original 100R || 1uF at regulator output. No power-current flow through sense traces."
+		(exclude_from_sim no)
+		(at 15.24 33.02 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left)
+		)
+		(uuid "eaa98125-564b-478a-9942-e2f6c36ad4c3")
+	)
+	(text "Eight dedicated Kelvin feedback routes â€” copper tie at farthest load"
+		(exclude_from_sim no)
+		(at 15.24 15.24 0)
+		(effects
+			(font
+				(size 2.4 2.4)
+			)
+			(justify left)
+		)
+		(uuid "ed9c8738-6d41-41e8-ae8a-f896f22caed2")
+	)
+	(wire
+		(pts
+			(xy 331.47 106.68) (xy 336.55 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01eb509c-ab20-4be3-8d36-c87a5a268a37")
+	)
+	(wire
+		(pts
+			(xy 133.35 149.86) (xy 138.43 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "087303ac-e4be-44af-889e-04bef0c45603")
+	)
+	(wire
+		(pts
+			(xy 133.35 193.04) (xy 138.43 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0daa1f49-b708-4ce2-a69f-bcbbf7321c2d")
+	)
+	(wire
+		(pts
+			(xy 133.35 106.68) (xy 138.43 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27032803-c222-4b99-a0a4-b7c551c8ef53")
+	)
+	(wire
+		(pts
+			(xy 133.35 63.5) (xy 138.43 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "535f61fc-e37f-4893-a203-9b627138a946")
+	)
+	(wire
+		(pts
+			(xy 107.95 193.04) (xy 102.87 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "578fbe13-edc2-4933-b2e9-5ae69c33df35")
+	)
+	(wire
+		(pts
+			(xy 107.95 63.5) (xy 102.87 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c0d1ee0-5cc3-47c4-aa01-017eff6935de")
+	)
+	(wire
+		(pts
+			(xy 331.47 63.5) (xy 336.55 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64314f41-b4fe-4da0-845e-18a7af21f7b4")
+	)
+	(wire
+		(pts
+			(xy 306.07 106.68) (xy 300.99 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67965375-cf70-4156-97f1-a4fd2eca3c6c")
+	)
+	(wire
+		(pts
+			(xy 306.07 63.5) (xy 300.99 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7786266a-e5c5-48b7-97e3-bdc9f43c8a66")
+	)
+	(wire
+		(pts
+			(xy 306.07 149.86) (xy 300.99 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8852eb27-883c-4a06-ac4f-bae402291576")
+	)
+	(wire
+		(pts
+			(xy 107.95 149.86) (xy 102.87 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9bc7ddda-4fff-4245-9f15-da7d89193b62")
+	)
+	(wire
+		(pts
+			(xy 107.95 106.68) (xy 102.87 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba6248f8-0019-452f-828d-d4db68e8cf32")
+	)
+	(wire
+		(pts
+			(xy 306.07 193.04) (xy 300.99 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7162c6d-8037-4987-bdce-e7c5e82a976a")
+	)
+	(wire
+		(pts
+			(xy 331.47 149.86) (xy 336.55 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7e4d635-1db0-4add-ad39-5df7c59cfeba")
+	)
+	(wire
+		(pts
+			(xy 331.47 193.04) (xy 336.55 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1f08b70-4051-4bd0-8c71-9d6015220799")
+	)
+	(global_label "RK_VDD_DDR_S0_KELVIN_SENSE"
+		(shape passive)
+		(at 336.55 149.86 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "0382c4b6-1eb3-472d-8a54-af2453d83fd9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 336.55 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_VDD_CPU_LIT_S0"
+		(shape passive)
+		(at 102.87 63.5 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "09bc76ac-eb65-4f2e-9db7-0fcd187339bb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 102.87 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_DD_CPU_BIG1_S0"
+		(shape passive)
+		(at 102.87 149.86 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "12b92c76-9425-4c62-92f1-6134a986c9fd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 102.87 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_DD_CPU_BIG1_S0_KELVIN_SENSE"
+		(shape passive)
+		(at 138.43 149.86 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "1f75427c-31ae-45e5-801c-faccd53183dc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 138.43 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_VDD_LOGIC_S0"
+		(shape passive)
+		(at 102.87 106.68 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "2c0d9431-7af2-45a2-8287-9a6205d59b19")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 102.87 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_VDD_NPU_S0"
+		(shape passive)
+		(at 102.87 193.04 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "2f5b7288-9905-4c37-93fb-21ef4231ab90")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 102.87 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_VDD_VDENC_S0_KELVIN_SENSE"
+		(shape passive)
+		(at 336.55 106.68 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "3e4403ed-dd48-4336-9c09-6997ccddd79e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 336.55 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_DD_CPU_BIG0_S0_KELVIN_SENSE"
+		(shape passive)
+		(at 336.55 193.04 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "452a6158-c62e-43a6-ab07-df1c6ebca226")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 336.55 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_VDD_CPU_LIT_S0_KELVIN_SENSE"
+		(shape passive)
+		(at 138.43 63.5 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "6c3bbde3-b033-458f-af48-f8f630f0bf0c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 138.43 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_VDD_LOGIC_S0_KELVIN_SENSE"
+		(shape passive)
+		(at 138.43 106.68 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "85ded50c-953c-490f-85cb-c9429bad5313")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 138.43 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_VDD_VDENC_S0"
+		(shape passive)
+		(at 300.99 106.68 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "865d2aa5-3ef4-440c-bea9-af5dcc2a68a5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 300.99 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_DD_CPU_BIG0_S0"
+		(shape passive)
+		(at 300.99 193.04 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "8a66bc3e-25c8-4fc4-990e-62134c6a7b9f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 300.99 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_VDD_DDR_S0"
+		(shape passive)
+		(at 300.99 149.86 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "a4d47ee6-0b83-4307-b319-90dcb1df7668")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 300.99 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_VDD_NPU_S0_KELVIN_SENSE"
+		(shape passive)
+		(at 138.43 193.04 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "e6b0b320-e032-41a6-916f-a32a419d0697")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 138.43 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_VDD_GPU_S0"
+		(shape passive)
+		(at 300.99 63.5 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "eb85591c-50e3-4433-ad81-f1ddd1f552f5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 300.99 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "RK_VDD_GPU_S0_KELVIN_SENSE"
+		(shape passive)
+		(at 336.55 63.5 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "faeeaa8f-9ade-45a9-8aff-9fc228d1e0f1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 336.55 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:RK_Kelvin_NetTie")
+		(at 318.77 106.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0447dd86-3058-47a8-a6a2-91e708aa73f7")
+		(property "Reference" "NT4"
+			(at 318.77 100.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "Kelvin tie RK_VDD_VDENC_S0"
+			(at 318.77 102.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTie:NetTie-2_SMD_Pad0.5mm"
+			(at 318.77 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 318.77 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 318.77 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" "Rockchip RK3588 HDG remote feedback and Hardkernel M2 page18; place at far SoC power load"
+			(at 318.77 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2d1f61ba-fdcf-442d-a8dd-0b457e6dc234")
+		)
+		(pin "2"
+			(uuid "ac04a0a2-60c5-4988-9e6f-f01518904c48")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/0c581ceb-536c-41b1-abbe-085f54d2acd9"
+					(reference "NT4")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:RK_Kelvin_NetTie")
+		(at 120.65 193.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "31b6d359-0f74-4f16-a721-76fe6bacc467")
+		(property "Reference" "NT7"
+			(at 120.65 187.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "Kelvin tie RK_VDD_NPU_S0"
+			(at 120.65 189.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTie:NetTie-2_SMD_Pad0.5mm"
+			(at 120.65 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 120.65 193.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 120.65 193.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" "Rockchip RK3588 HDG remote feedback and Hardkernel M2 page18; place at far SoC power load"
+			(at 120.65 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "85a7960d-ca00-4034-862b-ae71986c4622")
+		)
+		(pin "2"
+			(uuid "1b3c89a7-cbde-4a2b-bc25-444430104c99")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/0c581ceb-536c-41b1-abbe-085f54d2acd9"
+					(reference "NT7")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:RK_Kelvin_NetTie")
+		(at 318.77 193.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3a87c366-dd52-41ba-8af2-97e2c62306d2")
+		(property "Reference" "NT8"
+			(at 318.77 187.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "Kelvin tie RK_DD_CPU_BIG0_S0"
+			(at 318.77 189.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTie:NetTie-2_SMD_Pad0.5mm"
+			(at 318.77 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 318.77 193.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 318.77 193.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" "Rockchip RK3588 HDG remote feedback and Hardkernel M2 page18; place at far SoC power load"
+			(at 318.77 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "26f33b3f-d33b-4ced-9f1d-0ff9b66d75b5")
+		)
+		(pin "2"
+			(uuid "0d873f3a-5972-4afc-bc66-19790b22560e")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/0c581ceb-536c-41b1-abbe-085f54d2acd9"
+					(reference "NT8")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:RK_Kelvin_NetTie")
+		(at 120.65 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "47671d47-22ad-4221-9dea-5db94e7a892b")
+		(property "Reference" "NT1"
+			(at 120.65 57.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "Kelvin tie RK_VDD_CPU_LIT_S0"
+			(at 120.65 59.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTie:NetTie-2_SMD_Pad0.5mm"
+			(at 120.65 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 120.65 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 120.65 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" "Rockchip RK3588 HDG remote feedback and Hardkernel M2 page18; place at far SoC power load"
+			(at 120.65 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "10af7dae-a9e2-4bfb-ae4a-5baf532820df")
+		)
+		(pin "2"
+			(uuid "fad54346-e525-4667-8565-6f0812d84674")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/0c581ceb-536c-41b1-abbe-085f54d2acd9"
+					(reference "NT1")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:RK_Kelvin_NetTie")
+		(at 120.65 149.86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "83f12065-0ee8-4424-a838-9e3d3c7f2cb1")
+		(property "Reference" "NT5"
+			(at 120.65 143.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "Kelvin tie RK_DD_CPU_BIG1_S0"
+			(at 120.65 145.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTie:NetTie-2_SMD_Pad0.5mm"
+			(at 120.65 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 120.65 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 120.65 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" "Rockchip RK3588 HDG remote feedback and Hardkernel M2 page18; place at far SoC power load"
+			(at 120.65 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4b709a12-851f-4f4a-a448-f8ed958fa5f4")
+		)
+		(pin "2"
+			(uuid "bc94843c-4bd7-4068-997b-2b41bb60a62e")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/0c581ceb-536c-41b1-abbe-085f54d2acd9"
+					(reference "NT5")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:RK_Kelvin_NetTie")
+		(at 120.65 106.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a57d0860-dfb1-4aff-b234-118db9986c9c")
+		(property "Reference" "NT3"
+			(at 120.65 100.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "Kelvin tie RK_VDD_LOGIC_S0"
+			(at 120.65 102.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTie:NetTie-2_SMD_Pad0.5mm"
+			(at 120.65 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 120.65 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 120.65 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" "Rockchip RK3588 HDG remote feedback and Hardkernel M2 page18; place at far SoC power load"
+			(at 120.65 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "54548493-a1c0-4a50-a242-f400c5e80e2e")
+		)
+		(pin "2"
+			(uuid "526f0560-02ce-4381-bf2b-c0c6e41c3654")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/0c581ceb-536c-41b1-abbe-085f54d2acd9"
+					(reference "NT3")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:RK_Kelvin_NetTie")
+		(at 318.77 149.86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ac57f6cc-9c90-4a0a-bdcd-130c8229d5d6")
+		(property "Reference" "NT6"
+			(at 318.77 143.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "Kelvin tie RK_VDD_DDR_S0"
+			(at 318.77 145.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTie:NetTie-2_SMD_Pad0.5mm"
+			(at 318.77 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 318.77 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 318.77 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" "Rockchip RK3588 HDG remote feedback and Hardkernel M2 page18; place at far SoC power load"
+			(at 318.77 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2cccb01d-05b6-4e88-82be-4ebbe1ad354c")
+		)
+		(pin "2"
+			(uuid "b93e013c-ff19-4e6e-9990-2bbae3b7d779")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/0c581ceb-536c-41b1-abbe-085f54d2acd9"
+					(reference "NT6")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Cluster_Rev05:RK_Kelvin_NetTie")
+		(at 318.77 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c252956e-acec-4341-a269-a389f07c7840")
+		(property "Reference" "NT2"
+			(at 318.77 57.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "Kelvin tie RK_VDD_GPU_S0"
+			(at 318.77 59.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "NetTie:NetTie-2_SMD_Pad0.5mm"
+			(at 318.77 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 318.77 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 318.77 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Source" "Rockchip RK3588 HDG remote feedback and Hardkernel M2 page18; place at far SoC power load"
+			(at 318.77 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d674c726-d0b0-4928-a2e7-395300069e63")
+		)
+		(pin "2"
+			(uuid "12573f97-9a69-4708-8f2c-eb9c05266ae0")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/0c581ceb-536c-41b1-abbe-085f54d2acd9"
+					(reference "NT2")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(in_pos_files no)
+					)
+				)
+			)
+		)
+	)
+)

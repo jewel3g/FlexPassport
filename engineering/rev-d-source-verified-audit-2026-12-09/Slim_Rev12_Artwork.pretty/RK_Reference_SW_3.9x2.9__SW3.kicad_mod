@@ -1,0 +1,121 @@
+(footprint "RK_Reference_SW_3.9x2.9__SW3"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Original GT-TC029B-H020-L1N IPC copper candidate; verify switch orientation and mechanical model")
+	(property "Reference" "REF**"
+		(at 0 -2.45 180)
+		(layer "F.Fab")
+		(uuid "25b6a088-16a1-453b-a8c5-39b519eedc92")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Value" "RK_Reference_SW_3.9x2.9__SW3"
+		(at 0 2.45 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6ab30833-adda-4ac8-96bd-dcb351e23a9e")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7015e3e8-947d-4cf5-938f-d40b0eaecd19")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8942cc58-c279-43eb-9d44-a78d862673f8")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Source" "RK3588 core-board IPC/BOM SW3"
+		(at 0 0 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1798fd35-15a4-4622-981e-b276e468c8c1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(sheetname "/018 04_RK_Reference_Power devices 1/")
+	(sheetfile "018_04_RK_Reference_Power_devices_1.kicad_sch")
+	(attr smd dnp)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_circle
+		(center -2.25 -1.75)
+		(end -2.15 -1.75)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "b27b3a17-7e22-4824-837d-db9164afcddd")
+	)
+	(fp_rect
+		(start -3.1749 -1.7)
+		(end 3.1749 1.7)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "aa93b863-4915-4b21-8155-ec64dfa6b0ac")
+	)
+	(fp_rect
+		(start -1.95 -1.45)
+		(end 1.95 1.45)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "b3690306-967b-4540-90d8-6fa933677c8d")
+	)
+	(pad "1" smd rect
+		(at -2.2492 0)
+		(size 1.3513 1.999)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "83f88ad0-04e9-49a4-8177-bab878c56449")
+	)
+	(pad "2" smd rect
+		(at 2.2492 0)
+		(size 1.3513 1.999)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "74c51189-9a5e-40a4-9d80-18ab0fcfdbde")
+	)
+	(variant
+		(name "CLEAN_REVIEW_ONLY")
+		(dnp no)
+		(exclude_from_bom yes)
+		(exclude_from_pos_files yes)
+	)
+	(embedded_fonts no)
+)

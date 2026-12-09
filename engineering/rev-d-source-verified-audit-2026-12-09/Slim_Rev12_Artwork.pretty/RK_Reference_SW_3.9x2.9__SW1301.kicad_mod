@@ -1,0 +1,100 @@
+(footprint "RK_Reference_SW_3.9x2.9__SW1301"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Original GT-TC029B-H020-L1N IPC copper candidate; verify switch orientation and mechanical model")
+	(property "Reference" "REF**"
+		(at 0 -2.45 0)
+		(layer "F.Fab")
+		(uuid "bd110a0b-fd5f-427d-a25f-424e891dbf4f")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Value" "RK_Reference_SW_3.9x2.9__SW1301"
+		(at 0 2.45 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f3edd3d5-ee13-49d8-b5a8-a4e657a25797")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "aba6aaff-8ed4-4df8-a0e4-25d9264a72e5")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "22b7dd8b-f9b4-468e-8fc3-1616c474f161")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd dnp)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -3.1749 -1.7)
+		(end 3.1749 1.7)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "dd54140e-a61f-4589-b2d6-5a1c2f531619")
+	)
+	(fp_rect
+		(start -1.95 -1.45)
+		(end 1.95 1.45)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "9fdb085a-56fe-49a8-8143-77199288670a")
+	)
+	(fp_circle
+		(center -2.25 -1.75)
+		(end -2.15 -1.75)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "6eeecb3c-03ce-41ed-a57b-73bea5abcf23")
+	)
+	(pad "1" smd rect
+		(at -2.2492 0)
+		(size 1.3513 1.999)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "97f425fd-b9be-4cfa-b108-f739e43d6457")
+	)
+	(pad "2" smd rect
+		(at 2.2492 0)
+		(size 1.3513 1.999)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "e7743700-4afb-438a-bfb9-7cf2b3749e53")
+	)
+	(embedded_fonts no)
+)

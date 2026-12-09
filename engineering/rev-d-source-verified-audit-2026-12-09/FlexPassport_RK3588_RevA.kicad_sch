@@ -1,0 +1,1686 @@
+(kicad_sch
+(version 20260306)
+(generator "eeschema")
+(generator_version "10.0")
+(uuid "e4ed5510-287c-4930-9e70-87d573880ea2")
+(paper "A0")
+(title_block (title "FlexPassport RK3588 8GB LPDDR4X") (rev "Rev A.02 8GB REVIEW ONLY"))
+(lib_symbols)
+(sheet
+		(at 401.32 618.49)
+		(size 180.34 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "07fbdfc6-7f38-4cee-ace8-306abb7d03a1")
+		(property "Sheetname" "117 RK_Clock_Boot devices 1"
+			(at 491.49 615.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Sheetfile" "117_RK_Clock_Boot_devices_1.kicad_sch"
+			(at 491.49 641.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.65 0.65)
+				)
+			)
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2"
+					(page "118")
+				)
+			)
+		)
+	)
+(sheet
+		(at 787.4 654.05)
+		(size 180.34 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "0c581ceb-536c-41b1-abbe-085f54d2acd9")
+		(property "Sheetname" "125 Kelvin feedback"
+			(at 877.57 651.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Sheetfile" "125_RK3588_Kelvin_Feedback.kicad_sch"
+			(at 877.57 678.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2"
+					(page "126")
+				)
+			)
+		)
+	)
+(sheet
+		(at 787.4 121.92)
+		(size 180.34 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "136c38e7-8dc3-459e-908b-78aeb4166bec")
+		(property "Sheetname" "017 05_RK_Reference_Passives passives 6"
+			(at 877.57 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Sheetfile" "017_05_RK_Reference_Passives_passives_6.kicad_sch"
+			(at 877.57 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.65 0.65)
+				)
+			)
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2"
+					(page "18")
+				)
+			)
+		)
+	)
+(sheet
+		(at 980.44 530.86)
+		(size 180.34 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "1b547ccc-d7e7-45e7-ac3a-3525e9a4a56f")
+		(property "Sheetname" "102 19_RK_PHY_Power passives 1"
+			(at 1070.61 528.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Sheetfile" "102_19_RK_PHY_Power_passives_1.kicad_sch"
+			(at 1070.61 553.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.65 0.65)
+				)
+			)
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2"
+					(page "103")
+				)
+			)
+		)
+	)
+(sheet
+		(at 787.4 92.71)
+		(size 180.34 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "1d48ca5b-06fc-42b9-9f18-0dfab5021897")
+		(property "Sheetname" "011 05_RK_Reference_Passives devices 1"
+			(at 877.57 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Sheetfile" "011_05_RK_Reference_Passives_devices_1.kicad_sch"
+			(at 877.57 115.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.65 0.65)
+				)
+			)
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2"
+					(page "12")
+				)
+			)
+		)
+	)
+(sheet
+		(at 15.24 63.5)
+		(size 180.34 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "20057d19-f464-4cee-936e-6339683bd749")
+		(property "Sheetname" "001 01_Shared_PD_Input devices 1"
+			(at 105.41 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Sheetfile" "001_01_Shared_PD_Input_devices_1.kicad_sch"
+			(at 105.41 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.65 0.65)
+				)
+			)
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2"
+					(page "2")
+				)
+			)
+		)
+	)
+(sheet
+		(at 208.28 121.92)
+		(size 180.34 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "2870256d-6f27-47a4-b949-7fb8b664ca74")
+		(property "Sheetname" "014 05_RK_Reference_Passives passives 3"
+			(at 298.45 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Sheetfile" "014_05_RK_Reference_Passives_passives_3.kicad_sch"
+			(at 298.45 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.65 0.65)
+				)
+			)
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2"
+					(page "15")
+				)
+			)
+		)
+	)
+(sheet
+		(at 594.36 618.49)
+		(size 180.34 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "2d730331-47d7-4170-b6b5-b3d85636b15a")
+		(property "Sheetname" "118 RK_Clock_Boot passives 1"
+			(at 684.53 615.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Sheetfile" "118_RK_Clock_Boot_passives_1.kicad_sch"
+			(at 684.53 641.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.65 0.65)
+				)
+			)
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2"
+					(page "119")
+				)
+			)
+		)
+	)
+(sheet
+		(at 594.36 414.02)
+		(size 180.34 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "30586833-61b2-4f08-ad64-d26c661d53b2")
+		(property "Sheetname" "076 15_RK_CSI_DPHY devices 1"
+			(at 684.53 411.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Sheetfile" "076_15_RK_CSI_DPHY_devices_1.kicad_sch"
+			(at 684.53 436.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.65 0.65)
+				)
+			)
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2"
+					(page "77")
+				)
+			)
+		)
+	)
+(sheet
+		(at 401.32 326.39)
+		(size 180.34 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "3e3b2ebe-a679-4d2d-b2a6-b27a7fc9a8ed")
+		(property "Sheetname" "057 09_RK_USB_C_DP passives 1"
+			(at 491.49 323.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Sheetfile" "057_09_RK_USB_C_DP_passives_1.kicad_sch"
+			(at 491.49 349.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.65 0.65)
+				)
+			)
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2"
+					(page "58")
+				)
+			)
+		)
+	)
+
+(sheet
+		(at 980.44 121.92)
+		(size 180.34 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4a27743c-9567-4c92-bd69-bddb515e0cb2")
+		(property "Sheetname" "018 04_RK_Reference_Power devices 1"
+			(at 1070.61 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Sheetfile" "018_04_RK_Reference_Power_devices_1.kicad_sch"
+			(at 1070.61 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.65 0.65)
+				)
+			)
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2"
+					(page "19")
+				)
+			)
+		)
+	)
+(sheet
+		(at 401.32 121.92)
+		(size 180.34 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "54582f74-fb0e-4f38-9362-dc90a7f26fa3")
+		(property "Sheetname" "015 05_RK_Reference_Passives passives 4"
+			(at 491.49 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Sheetfile" "015_05_RK_Reference_Passives_passives_4.kicad_sch"
+			(at 491.49 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.65 0.65)
+				)
+			)
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2"
+					(page "16")
+				)
+			)
+		)
+	)
+(sheet
+		(at 401.32 151.13)
+		(size 180.34 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "5a67c147-c1ee-4279-b67d-2040a5d3a24f")
+		(property "Sheetname" "021 06_RK_LPDDR4X devices 1"
+			(at 491.49 148.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Sheetfile" "021_06_RK_LPDDR4X_devices_1.kicad_sch"
+			(at 491.49 173.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.65 0.65)
+				)
+			)
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2"
+					(page "22")
+				)
+			)
+		)
+	)
+(sheet
+		(at 15.24 121.92)
+		(size 180.34 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "64d2a33b-923a-40e2-909a-57caa9843946")
+		(property "Sheetname" "013 05_RK_Reference_Passives passives 2"
+			(at 105.41 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Sheetfile" "013_05_RK_Reference_Passives_passives_2.kicad_sch"
+			(at 105.41 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.65 0.65)
+				)
+			)
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2"
+					(page "14")
+				)
+			)
+		)
+	)
+(sheet
+		(at 787.4 414.02)
+		(size 180.34 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "64fe9893-50f7-4045-929f-56675f9b58ff")
+		(property "Sheetname" "077 15_RK_CSI_DPHY passives 1"
+			(at 877.57 411.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Sheetfile" "077_15_RK_CSI_DPHY_passives_1.kicad_sch"
+			(at 877.57 436.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.65 0.65)
+				)
+			)
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2"
+					(page "78")
+				)
+			)
+		)
+	)
+(sheet
+		(at 208.28 63.5)
+		(size 180.34 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "6d1b24da-e4f8-4209-a288-3bd82ce2050c")
+		(property "Sheetname" "002 01_Shared_PD_Input passives 1"
+			(at 298.45 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Sheetfile" "002_01_Shared_PD_Input_passives_1.kicad_sch"
+			(at 298.45 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.65 0.65)
+				)
+			)
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2"
+					(page "3")
+				)
+			)
+		)
+	)
+(sheet
+		(at 401.32 472.44)
+		(size 180.34 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "78bb6cea-a915-4d7b-9171-5d2553270452")
+		(property "Sheetname" "087 16_RK_WiFi_BT passives 1"
+			(at 491.49 469.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Sheetfile" "087_16_RK_WiFi_BT_passives_1.kicad_sch"
+			(at 491.49 495.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.65 0.65)
+				)
+			)
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2"
+					(page "88")
+				)
+			)
+		)
+	)
+
+
+(sheet
+		(at 15.24 414.02)
+		(size 180.34 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "819a764d-1c06-4390-b1d7-c16872b7c152")
+		(property "Sheetname" "073 13_RK_DSI passives 1"
+			(at 105.41 411.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Sheetfile" "073_13_RK_DSI_passives_1.kicad_sch"
+			(at 105.41 436.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.65 0.65)
+				)
+			)
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2"
+					(page "74")
+				)
+			)
+		)
+	)
+
+(sheet
+		(at 980.44 92.71)
+		(size 180.34 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "8e97a4ed-f86e-4083-9595-7f8c235e1c6a")
+		(property "Sheetname" "012 05_RK_Reference_Passives passives 1"
+			(at 1070.61 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Sheetfile" "012_05_RK_Reference_Passives_passives_1.kicad_sch"
+			(at 1070.61 115.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.65 0.65)
+				)
+			)
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2"
+					(page "13")
+				)
+			)
+		)
+	)
+(sheet
+		(at 980.44 472.44)
+		(size 180.34 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "99b76797-a308-4235-9e94-9f58774755d3")
+		(property "Sheetname" "090 RK_GPIO_Debug devices 1"
+			(at 1070.61 469.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Sheetfile" "090_RK_GPIO_Debug_devices_1.kicad_sch"
+			(at 1070.61 495.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.65 0.65)
+				)
+			)
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2"
+					(page "91")
+				)
+			)
+		)
+	)
+(sheet
+		(at 15.24 384.81)
+		(size 180.34 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "9d33ef0a-d418-4e7b-a65a-a55f4cdb4a7e")
+		(property "Sheetname" "067 12_RK_HDMI_TX0 passives 1"
+			(at 105.41 382.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Sheetfile" "067_12_RK_HDMI_TX0_passives_1.kicad_sch"
+			(at 105.41 407.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.65 0.65)
+				)
+			)
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2"
+					(page "68")
+				)
+			)
+		)
+	)
+(sheet
+		(at 208.28 326.39)
+		(size 180.34 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "9f10f286-ef25-48e9-8bde-2e4995da9d2f")
+		(property "Sheetname" "056 09_RK_USB_C_DP devices 1"
+			(at 298.45 323.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Sheetfile" "056_09_RK_USB_C_DP_devices_1.kicad_sch"
+			(at 298.45 349.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.65 0.65)
+				)
+			)
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2"
+					(page "57")
+				)
+			)
+		)
+	)
+(sheet
+		(at 980.44 355.6)
+		(size 180.34 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a2ed470b-abb4-4e0f-aa1a-e17e278da9cb")
+		(property "Sheetname" "066 12_RK_HDMI_TX0 devices 1"
+			(at 1070.61 353.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Sheetfile" "066_12_RK_HDMI_TX0_devices_1.kicad_sch"
+			(at 1070.61 378.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.65 0.65)
+				)
+			)
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2"
+					(page "67")
+				)
+			)
+		)
+	)
+(sheet
+		(at 15.24 501.65)
+		(size 180.34 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a641f680-6421-4491-85c5-60cf1cf53490")
+		(property "Sheetname" "091 RK_GPIO_Debug passives 1"
+			(at 105.41 499.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Sheetfile" "091_RK_GPIO_Debug_passives_1.kicad_sch"
+			(at 105.41 524.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.65 0.65)
+				)
+			)
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2"
+					(page "92")
+				)
+			)
+		)
+	)
+(sheet
+		(at 208.28 151.13)
+		(size 180.34 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "bf533520-2bf1-446f-a039-e659a25f54ba")
+		(property "Sheetname" "020 03_RK3588_Core devices 1"
+			(at 298.45 148.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Sheetfile" "020_03_RK3588_Core_devices_1.kicad_sch"
+			(at 298.45 173.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.65 0.65)
+				)
+			)
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2"
+					(page "21")
+				)
+			)
+		)
+	)
+(sheet
+		(at 401.32 589.28)
+		(size 180.34 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c641d147-c836-43cc-9feb-b787ea56a673")
+		(property "Sheetname" "111 RK_NVMe_Control devices 1"
+			(at 491.49 586.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Sheetfile" "111_RK_NVMe_Control_devices_1.kicad_sch"
+			(at 491.49 612.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.65 0.65)
+				)
+			)
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2"
+					(page "112")
+				)
+			)
+		)
+	)
+(sheet
+		(at 401.32 63.5)
+		(size 180.34 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "d3197182-ba95-404a-81f0-7bdb496c5e90")
+		(property "Sheetname" "003 02_RK_Input_Buck devices 1"
+			(at 491.49 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Sheetfile" "003_02_RK_Input_Buck_devices_1.kicad_sch"
+			(at 491.49 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.65 0.65)
+				)
+			)
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2"
+					(page "4")
+				)
+			)
+		)
+	)
+
+(sheet
+		(at 787.4 209.55)
+		(size 180.34 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e1a2e92f-2447-4e27-b400-1f5a421302c9")
+		(property "Sheetname" "035 RK_eMMC passives 1"
+			(at 877.57 207.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Sheetfile" "035_RK_eMMC_passives_1.kicad_sch"
+			(at 877.57 232.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.65 0.65)
+				)
+			)
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2"
+					(page "36")
+				)
+			)
+		)
+	)
+(sheet
+		(at 594.36 63.5)
+		(size 180.34 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "eb966024-15a3-4fc8-a903-9365e8bc4fc3")
+		(property "Sheetname" "004 02_RK_Input_Buck passives 1"
+			(at 684.53 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Sheetfile" "004_02_RK_Input_Buck_passives_1.kicad_sch"
+			(at 684.53 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.65 0.65)
+				)
+			)
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2"
+					(page "5")
+				)
+			)
+		)
+	)
+(sheet
+		(at 594.36 209.55)
+		(size 180.34 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "ec5bead7-0768-4105-93ab-5eca59ca7db0")
+		(property "Sheetname" "034 RK_eMMC devices 1"
+			(at 684.53 207.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Sheetfile" "034_RK_eMMC_devices_1.kicad_sch"
+			(at 684.53 232.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.65 0.65)
+				)
+			)
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2"
+					(page "35")
+				)
+			)
+		)
+	)
+(sheet
+		(at 594.36 121.92)
+		(size 180.34 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f0d89460-ea9a-4924-b9b7-063e812d6476")
+		(property "Sheetname" "016 05_RK_Reference_Passives passives 5"
+			(at 684.53 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Sheetfile" "016_05_RK_Reference_Passives_passives_5.kicad_sch"
+			(at 684.53 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.65 0.65)
+				)
+			)
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2"
+					(page "17")
+				)
+			)
+		)
+	)
+(sheet
+		(at 980.44 384.81)
+		(size 180.34 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f3c84d80-7e4a-4f09-bc1e-9c8cf3748924")
+		(property "Sheetname" "072 13_RK_DSI devices 1"
+			(at 1070.61 382.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Sheetfile" "072_13_RK_DSI_devices_1.kicad_sch"
+			(at 1070.61 407.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.65 0.65)
+				)
+			)
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2"
+					(page "73")
+				)
+			)
+		)
+	)
+(sheet
+		(at 208.28 472.44)
+		(size 180.34 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f51c91c2-14a4-4d26-b825-73af44f34749")
+		(property "Sheetname" "086 16_RK_WiFi_BT devices 1"
+			(at 298.45 469.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Sheetfile" "086_16_RK_WiFi_BT_devices_1.kicad_sch"
+			(at 298.45 495.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.65 0.65)
+				)
+			)
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2"
+					(page "87")
+				)
+			)
+		)
+	)
+(sheet
+		(at 15.24 151.13)
+		(size 180.34 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "faa89caf-d835-454c-8b3c-acd6fc28fd32")
+		(property "Sheetname" "019 04_RK_Reference_Power passives 1"
+			(at 105.41 148.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Sheetfile" "019_04_RK_Reference_Power_passives_1.kicad_sch"
+			(at 105.41 173.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.65 0.65)
+				)
+			)
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2"
+					(page "20")
+				)
+			)
+		)
+	)
+(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+(embedded_fonts no)
+
+(sheet (at 19.05 698.5) (size 180.34 21.59) (stroke (width 0.254) (type solid)) (fill (color 0 0 0 0)) (uuid "46f2d9f5-5883-4ce0-8348-fae57f4e2945") (property "Sheetname" "132 Slim Pi-style interfaces" (at 19.05 695.96 0) (effects (font (size 1 1)) (justify left))) (property "Sheetfile" "132_Slim_Pi_Interfaces.kicad_sch" (at 19.05 722.63 0) (effects (font (size 0.8 0.8)) (justify left))) (instances (project "FlexSoC_Slim_Rev0.4_Pi_Interfaces" (path "/e4ed5510-287c-4930-9e70-87d573880ea2" (page "132")))))
+
+(sheet
+		(at 401.32 92.71)
+		(size 180.34 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c692d399-2a2e-4f20-aacd-b398f0ccb50d")
+		(property "Sheetname" "009 02_SHARED_Input_Buck devices 1"
+			(at 491.49 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Sheetfile" "009_02_SHARED_Input_Buck_devices_1.kicad_sch"
+			(at 491.49 115.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.65 0.65)
+				)
+			)
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2"
+					(page "10")
+				)
+			)
+		)
+	)
+
+(sheet
+		(at 594.36 92.71)
+		(size 180.34 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4104bcad-44cf-44fa-8ff4-aa020de18c3e")
+		(property "Sheetname" "010 02_SHARED_Input_Buck passives 1"
+			(at 684.53 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Sheetfile" "010_02_SHARED_Input_Buck_passives_1.kicad_sch"
+			(at 684.53 115.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.65 0.65)
+				)
+			)
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2"
+					(page "11")
+				)
+			)
+		)
+	)
+
+(sheet
+		(at 980.44 297.18)
+		(size 180.34 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c0d46238-38e3-4529-8ec2-fd36f9327d58")
+		(property "Sheetname" "054 08_Shared_Aux_Power devices 1"
+			(at 1070.61 294.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Sheetfile" "054_08_Shared_Aux_Power_devices_1.kicad_sch"
+			(at 1070.61 320.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.65 0.65)
+				)
+			)
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2"
+					(page "55")
+				)
+			)
+		)
+	)
+
+(sheet
+		(at 15.24 326.39)
+		(size 180.34 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "786fef98-1d31-446a-907c-2dc1e81acae1")
+		(property "Sheetname" "055 08_Shared_Aux_Power passives 1"
+			(at 105.41 323.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Sheetfile" "055_08_Shared_Aux_Power_passives_1.kicad_sch"
+			(at 105.41 349.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.65 0.65)
+				)
+			)
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2"
+					(page "56")
+				)
+			)
+		)
+	)
+
+(sheet (at 19.05 751.84) (size 180.34 21.59) (stroke (width 0.254) (type solid)) (fill (color 0 0 0 0)) (uuid "7001ca68-4557-418e-b371-610d6846194e") (property "Sheetname" "133 Boot_WLAN_Closure" (at 19.05 749.30 0) (effects (font (size 1 1)) (justify left))) (property "Sheetfile" "133_Slim_Boot_WLAN_Closure.kicad_sch" (at 19.05 775.97 0) (effects (font (size 0.8 0.8)) (justify left))) (instances (project "FlexSoC_Slim_Rev0.5_Peripheral_Integration" (path "/e4ed5510-287c-4930-9e70-87d573880ea2" (page "133")))))
+
+(sheet (at 212.09 751.84) (size 180.34 21.59) (stroke (width 0.254) (type solid)) (fill (color 0 0 0 0)) (uuid "8cf4483c-4cea-4a6b-afc4-d781af49bd88") (property "Sheetname" "134 Native_Gigabit_Ethernet" (at 212.09 749.30 0) (effects (font (size 1 1)) (justify left))) (property "Sheetfile" "134_Slim_Native_Gigabit_Ethernet.kicad_sch" (at 212.09 775.97 0) (effects (font (size 0.8 0.8)) (justify left))) (instances (project "FlexSoC_Slim_Rev0.5_Peripheral_Integration" (path "/e4ed5510-287c-4930-9e70-87d573880ea2" (page "134")))))
+
+
+
+(sheet (at 598.17 751.84) (size 180.34 21.59) (stroke (width 0.254) (type solid)) (fill (color 0 0 0 0)) (uuid "0b319d75-bb51-4ad5-af40-3b88689afdcb") (property "Sheetname" "136 RS485_CANFD" (at 598.17 749.30 0) (effects (font (size 1 1)) (justify left))) (property "Sheetfile" "136_Slim_RS485_CANFD.kicad_sch" (at 598.17 775.97 0) (effects (font (size 0.8 0.8)) (justify left))) (instances (project "FlexSoC_Slim_Rev0.5_Peripheral_Integration" (path "/e4ed5510-287c-4930-9e70-87d573880ea2" (page "136")))))
+
+
+
+(sheet (at 19.05 779.78) (size 180.34 21.59) (stroke (width 0.254) (type solid)) (fill (color 0 0 0 0)) (uuid "9e005f62-9b92-4537-9059-d12d9d9b2846") (property "Sheetname" "138 Status_GPIO_Protection" (at 19.05 777.24 0) (effects (font (size 1 1)) (justify left))) (property "Sheetfile" "138_Slim_Status_GPIO_Protection.kicad_sch" (at 19.05 803.91 0) (effects (font (size 0.8 0.8)) (justify left))) (instances (project "FlexSoC_Slim_Rev0.5_Peripheral_Integration" (path "/e4ed5510-287c-4930-9e70-87d573880ea2" (page "138")))))
+
+(sheet (at 212.09 779.78) (size 180.34 21.59) (stroke (width 0.254) (type solid)) (fill (color 0 0 0 0)) (uuid "6993771b-c92f-4408-ac6b-4f9c48e323e3") (property "Sheetname" "139 Native_Pinmux_Closure" (at 212.09 777.24 0) (effects (font (size 1 1)) (justify left))) (property "Sheetfile" "139_Slim_Native_Pinmux_Closure.kicad_sch" (at 212.09 803.91 0) (effects (font (size 0.8 0.8)) (justify left))) (instances (project "FlexSoC_Slim_Rev0.5_Peripheral_Integration" (path "/e4ed5510-287c-4930-9e70-87d573880ea2" (page "139")))))
+
+(sheet (at 405.13 779.78) (size 180.34 21.59) (stroke (width 0.254) (type solid)) (fill (color 0 0 0 0)) (uuid "6a295a12-56ac-47d1-865f-8f2efb9b7d41") (property "Sheetname" "140 Power path annotations" (at 405.13 777.24 0) (effects (font (size 1 1)) (justify left))) (property "Sheetfile" "140_Slim_Power_Path_Annotations.kicad_sch" (at 405.13 803.91 0) (effects (font (size 0.8 0.8)) (justify left))) (instances (project "FlexSoC_Slim_Rev0.5_Peripheral_Integration" (path "/e4ed5510-287c-4930-9e70-87d573880ea2" (page "140")))))
+
+(sheet (at 598.17 779.78) (size 180.34 21.59) (stroke (width 0.254) (type solid)) (fill (color 0 0 0 0)) (uuid "272f1d36-a483-4bd6-ad7a-42f4f04f979f") (property "Sheetname" "141 Camera_LAN_Power_Closure" (at 598.17 777.24 0) (effects (font (size 1 1)) (justify left))) (property "Sheetfile" "141_Slim_Camera_LAN_Power_Closure.kicad_sch" (at 598.17 803.91 0) (effects (font (size 0.8 0.8)) (justify left))) (instances (project "FlexSoC_Slim_Rev0.5_Peripheral_Integration" (path "/e4ed5510-287c-4930-9e70-87d573880ea2" (page "141")))))
+
+(sheet (at 791.21 779.78) (size 180.34 21.59) (stroke (width 0.254) (type solid)) (fill (color 0 0 0 0)) (uuid "0170c2ca-f279-4c6c-8bc0-04249775561e") (property "Sheetname" "142 Reduced_Service_Clock" (at 791.21 777.24 0) (effects (font (size 1 1)) (justify left))) (property "Sheetfile" "142_Slim_Reduced_Service_Clock.kicad_sch" (at 791.21 803.91 0) (effects (font (size 0.8 0.8)) (justify left))) (instances (project "FlexSoC_Slim_Rev0.6_Reduced" (path "/e4ed5510-287c-4930-9e70-87d573880ea2" (page "142")))))
+
+(sheet (at 19.05 807.72) (size 180.34 21.59) (stroke (width 0.254) (type solid)) (fill (color 0 0 0 0)) (uuid "c194e5f7-eaef-41de-a7ce-90104b3cbaab") (property "Sheetname" "143 SATA0_External_SSD" (at 19.05 805.18 0) (effects (font (size 1 1)) (justify left))) (property "Sheetfile" "143_Slim_SATA0_External_SSD.kicad_sch" (at 19.05 831.85 0) (effects (font (size 0.8 0.8)) (justify left))) (instances (project "FlexSoC_Slim_Rev0.8_1p6mm_Midmount" (path "/e4ed5510-287c-4930-9e70-87d573880ea2" (page "143")))))
+
+(sheet (at 212.09 807.72) (size 180.34 21.59) (stroke (width 0.254) (type solid)) (fill (color 0 0 0 0)) (uuid "47793354-91f0-4ecb-88b4-aea9292a7b84") (property "Sheetname" "144 GPIO_PicoBlade_40" (at 212.09 805.18 0) (effects (font (size 1 1)) (justify left))) (property "Sheetfile" "144_Slim_GPIO_PicoBlade_40.kicad_sch" (at 212.09 831.85 0) (effects (font (size 0.8 0.8)) (justify left))) (instances (project "FlexSoC_Slim_Rev0.13_PicoBlade_Reduced" (path "/e4ed5510-287c-4930-9e70-87d573880ea2" (page "144")))))
+
+(sheet (at 405.13 807.72) (size 180.34 21.59) (stroke (width 0.254) (type solid)) (fill (color 0 0 0 0)) (uuid "8811e52c-d08b-490f-8530-1f85753e70b0") (property "Sheetname" "145 USB3_TypeA_Fixed_Host" (at 405.13 805.18 0) (effects (font (size 1 1)) (justify left))) (property "Sheetfile" "145_Slim_USB3_TypeA_Fixed_Host.kicad_sch" (at 405.13 831.85 0) (effects (font (size 0.8 0.8)) (justify left))) (instances (project "FlexSoC_Slim_Rev0.14_USB_Layout" (path "/e4ed5510-287c-4930-9e70-87d573880ea2" (page "145")))))
+)

@@ -1,0 +1,112 @@
+ERC report (2026-12-09T06:11:31, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
+
+***** Sheet /
+
+***** Sheet /001 01_Shared_PD_Input devices 1/
+
+***** Sheet /002 01_Shared_PD_Input passives 1/
+
+***** Sheet /003 02_RK_Input_Buck devices 1/
+
+***** Sheet /004 02_RK_Input_Buck passives 1/
+
+***** Sheet /009 02_SHARED_Input_Buck devices 1/
+
+***** Sheet /010 02_SHARED_Input_Buck passives 1/
+
+***** Sheet /011 05_RK_Reference_Passives devices 1/
+
+***** Sheet /012 05_RK_Reference_Passives passives 1/
+
+***** Sheet /013 05_RK_Reference_Passives passives 2/
+
+***** Sheet /014 05_RK_Reference_Passives passives 3/
+
+***** Sheet /015 05_RK_Reference_Passives passives 4/
+
+***** Sheet /016 05_RK_Reference_Passives passives 5/
+
+***** Sheet /017 05_RK_Reference_Passives passives 6/
+
+***** Sheet /018 04_RK_Reference_Power devices 1/
+
+***** Sheet /019 04_RK_Reference_Power passives 1/
+
+***** Sheet /020 03_RK3588_Core devices 1/
+
+***** Sheet /021 06_RK_LPDDR4X devices 1/
+
+***** Sheet /034 RK_eMMC devices 1/
+
+***** Sheet /035 RK_eMMC passives 1/
+
+***** Sheet /054 08_Shared_Aux_Power devices 1/
+
+***** Sheet /055 08_Shared_Aux_Power passives 1/
+
+***** Sheet /056 09_RK_USB_C_DP devices 1/
+
+***** Sheet /057 09_RK_USB_C_DP passives 1/
+
+***** Sheet /066 12_RK_HDMI_TX0 devices 1/
+
+***** Sheet /067 12_RK_HDMI_TX0 passives 1/
+
+***** Sheet /072 13_RK_DSI devices 1/
+
+***** Sheet /073 13_RK_DSI passives 1/
+
+***** Sheet /076 15_RK_CSI_DPHY devices 1/
+
+***** Sheet /077 15_RK_CSI_DPHY passives 1/
+
+***** Sheet /086 16_RK_WiFi_BT devices 1/
+
+***** Sheet /087 16_RK_WiFi_BT passives 1/
+
+***** Sheet /090 RK_GPIO_Debug devices 1/
+
+***** Sheet /091 RK_GPIO_Debug passives 1/
+
+***** Sheet /102 19_RK_PHY_Power passives 1/
+
+***** Sheet /111 RK_NVMe_Control devices 1/
+
+***** Sheet /117 RK_Clock_Boot devices 1/
+
+***** Sheet /118 RK_Clock_Boot passives 1/
+
+***** Sheet /125 Kelvin feedback/
+
+***** Sheet /132 Slim Pi-style interfaces/
+
+***** Sheet /133 Boot_WLAN_Closure/
+
+***** Sheet /134 Native_Gigabit_Ethernet/
+
+***** Sheet /136 RS485_CANFD/
+
+***** Sheet /138 Status_GPIO_Protection/
+
+***** Sheet /139 Native_Pinmux_Closure/
+
+***** Sheet /140 Power path annotations/
+
+***** Sheet /141 Camera_LAN_Power_Closure/
+
+***** Sheet /142 Reduced_Service_Clock/
+
+***** Sheet /143 SATA0_External_SSD/
+
+***** Sheet /144 GPIO_PicoBlade_40/
+
+***** Sheet /145 USB3_TypeA_Fixed_Host/
+
+ ** ERC messages: 0  Errors 0  Warnings 0
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters
