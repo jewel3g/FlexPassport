@@ -1,0 +1,30 @@
+[
+  {
+    "ref": "U1000",
+    "export": true,
+    "dsn_bytes": 121997,
+    "router_exit": 0,
+    "stdout": "d.ComponentOutline\", \"nets\": [], \"bbox\": [404366,-675637,405636,-664366]},\n    {\"id\": 1145, \"type\": \"board.ComponentOutline\", \"nets\": [], \"bbox\": [404366,-695637,405636,-684366]},\n    {\"id\": 1146, \"type\": \"board.ComponentOutline\", \"nets\": [], \"bbox\": [404366,-715637,405636,-704366]},\n    {\"id\": 1147, \"type\": \"board.ComponentOutline\", \"nets\": [], \"bbox\": [404366,-735636,405636,-724366]},\n    {\"id\": 1148, \"type\": \"board.ComponentOutline\", \"nets\": [], \"bbox\": [404366,-755636,405636,-744366]}\n  ]\n}\n"
+  },
+  {
+    "ref": "U3800",
+    "export": true,
+    "dsn_bytes": 37824,
+    "router_exit": 3221225477,
+    "stdout": ""
+  },
+  {
+    "ref": "U3801",
+    "export": true,
+    "dsn_bytes": 37702,
+    "router_exit": 3221225477,
+    "stdout": ""
+  },
+  {
+    "ref": "U2200",
+    "export": true,
+    "dsn_bytes": 25621,
+    "router_exit": 3221225477,
+    "stdout": ""
+  }
+]
