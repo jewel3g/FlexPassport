@@ -1,0 +1,21 @@
+{
+  "source": "E:\\PCB_DESIGN\\FlexPassport_GitHub\\engineering\\120x80-core-power-routing-recovery-trial7\\2026-12-08\\FlexPassport_RK3588_CORE_DDR_POWER_TRIAL8_FINAL.kicad_pcb",
+  "output": "E:\\PCB_DESIGN\\FlexPassport_GitHub\\engineering\\120x80-core-power-routing-recovery-trial7\\2026-12-08\\FlexPassport_RK3588_CORE_DDR_POWER_TRIAL9_NO_ZONES.kicad_pcb",
+  "zones_removed": 40,
+  "before": {
+    "footprints": 455,
+    "tracks_vias": 20548,
+    "zones": 40,
+    "nets": 639,
+    "copper_layers": 8
+  },
+  "after": {
+    "footprints": 455,
+    "tracks_vias": 20548,
+    "zones": 0,
+    "nets": 639,
+    "copper_layers": 8
+  },
+  "pcb_sha256": "5872ac38f3cb866ca868a2a79825c0e36a6e3c9cd2765e5df12e473207fca77a",
+  "note": "All copper zones removed on every copper layer. Footprints, tracks/vias and net definitions retained; zone-based copper connectivity is intentionally removed."
+}
