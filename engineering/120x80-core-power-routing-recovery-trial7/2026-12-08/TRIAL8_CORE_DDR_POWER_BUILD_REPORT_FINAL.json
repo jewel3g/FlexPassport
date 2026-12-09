@@ -1,0 +1,119 @@
+{
+    "source":  "E:\\PCB_DESIGN\\RK3588_H1R0_Exact_Reference.kicad_pcb",
+    "output":  "E:\\PCB_DESIGN\\FlexPassport_GitHub\\engineering\\120x80-core-power-routing-recovery-trial7\\2026-12-08\\FlexPassport_RK3588_CORE_DDR_POWER_TRIAL8_FINAL.kicad_pcb",
+    "translation_mm":  [
+                           28.0,
+                           63.0
+                       ],
+    "source_soc_package_bbox_mm":  [
+                                       -12.563602,
+                                       -12.563602,
+                                       12.563602,
+                                       12.563602
+                                   ],
+    "output_soc_package_bbox_mm":  [
+                                       15.436398,
+                                       50.436398,
+                                       40.563602,
+                                       75.563602
+                                   ],
+    "protected_margin_mm_each_side":  20.0,
+    "protected_region_output_mm":  [
+                                       -4.5636019999999995,
+                                       30.436397999999997,
+                                       60.563602,
+                                       95.563602
+                                   ],
+    "core_region_dimensions_mm":  [
+                                      65.127204,
+                                      65.127204
+                                  ],
+    "copper_layers":  8,
+    "source_footprints":  514,
+    "core_intersect_footprints":  326,
+    "DDR_signal_nets":  182,
+    "DDR_related_footprints":  121,
+    "PMIC_nets_excluding_GND":  51,
+    "PMIC_power_footprints_in_window":  304,
+    "kept_footprints":  455,
+    "footprint_counts":  {
+                             "kept":  455,
+                             "removed":  61
+                         },
+    "kept_tracks_vias":  20548,
+    "track_selection_counts":  {
+                                   "PROTECTED_CORE":  7636,
+                                   "PMIC_POWER":  2019,
+                                   "DDR":  5143,
+                                   "GND_LOCAL":  5750
+                               },
+    "kept_zones":  40,
+    "zone_counts":  {
+                        "VDDA_0V85_S0":  4,
+                        "VCC1V8_PMU_DDR_S3":  3,
+                        "VDD_0V75_S0":  4,
+                        "GND":  5,
+                        "VDDA_0V75_S0":  2,
+                        "VDDA_DDR_PLL_S0":  1,
+                        "VDD_0V75_S3":  2,
+                        "VCC4V0_SYS":  6,
+                        "VCC_1V8_S0":  1,
+                        "VCCA_1V8_S0":  1,
+                        "VDDQ_DDR_S0":  2,
+                        "VDDQ_DDR":  1,
+                        "VCC_1V1_NLDO_S3":  1,
+                        "VCCIO_SD_S0":  1,
+                        "VCC_3V3_S3":  2,
+                        "VCC_1V8_S3":  1,
+                        "VDD2_DDR_S3":  1,
+                        "VDDA_1V2_S0":  1,
+                        "VCC_2V0_PLDO_S3":  1
+                    },
+    "geometry_extents_mm":  [
+                                -16.85513,
+                                -2.351025,
+                                83.16588,
+                                108.144564
+                            ],
+    "outline_clearance_margin_mm":  0.5,
+    "new_outline_mm":  [
+                           -17.35513,
+                           -2.851025,
+                           120.0,
+                           108.644564
+                       ],
+    "new_board_dimensions_mm":  [
+                                    137.35513,
+                                    111.495589
+                                ],
+    "extensions_mm":  {
+                          "left":  17.35513,
+                          "top":  2.851025,
+                          "right":  0.0,
+                          "bottom":  28.644564
+                      },
+    "drawings":  {
+                     "kept_local":  206,
+                     "removed_unrelated":  336,
+                     "old_edge_removed":  5
+                 },
+    "post_save_copper_layers":  8,
+    "pcb_sha256":  "82d4fbb47197ec1d33ee2051374073b77a1cc2dabc4de00797be4d1260bbab5f",
+    "drc_summary":  {
+                        "kicad_version":  "10.0.8",
+                        "violations":  2225,
+                        "unconnected_items":  128,
+                        "shorting_items":  40,
+                        "clearance_violations":  499,
+                        "copper_edge_clearance_violations":  10,
+                        "track_width_violations":  199,
+                        "hole_clearance_violations":  199,
+                        "items_not_allowed":  199
+                    },
+    "reference_baseline_drc":  {
+                                   "violations":  2271,
+                                   "unconnected_items":  138,
+                                   "delta_violations":  -46,
+                                   "delta_unconnected":  -10
+                               }
+}
