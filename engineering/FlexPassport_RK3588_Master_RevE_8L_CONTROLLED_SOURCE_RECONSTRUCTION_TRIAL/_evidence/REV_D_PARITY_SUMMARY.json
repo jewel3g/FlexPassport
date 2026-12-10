@@ -1,0 +1,16 @@
+{
+  "schematic_parity_total": 569,
+  "schematic_parity_by_type": {
+    "missing_footprint": 199,
+    "footprint_symbol_mismatch": 100,
+    "footprint_symbol_field_mismatch": 11,
+    "net_conflict": 60,
+    "extra_footprint": 199
+  },
+  "net_conflict_rows": 60,
+  "pcb_drc_violations": 2379,
+  "pcb_unconnected_items": 499,
+  "pcb_shorting_violations": 0,
+  "schematic_erc_errors": 0,
+  "schematic_erc_warnings": 0
+}

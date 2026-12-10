@@ -1,0 +1,287 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-10T02:36:26",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/e4ed5510-287c-4930-9e70-87d573880ea2",
+            "violations": []
+        },
+        {
+            "path": "/001 01_Shared_PD_Input devices 1/",
+            "uuid_path": "/e4ed5510-287c-4930-9e70-87d573880ea2/20057d19-f464-4cee-936e-6339683bd749",
+            "violations": []
+        },
+        {
+            "path": "/002 01_Shared_PD_Input passives 1/",
+            "uuid_path": "/e4ed5510-287c-4930-9e70-87d573880ea2/6d1b24da-e4f8-4209-a288-3bd82ce2050c",
+            "violations": []
+        },
+        {
+            "path": "/003 02_RK_Input_Buck devices 1/",
+            "uuid_path": "/e4ed5510-287c-4930-9e70-87d573880ea2/d3197182-ba95-404a-81f0-7bdb496c5e90",
+            "violations": []
+        },
+        {
+            "path": "/004 02_RK_Input_Buck passives 1/",
+            "uuid_path": "/e4ed5510-287c-4930-9e70-87d573880ea2/eb966024-15a3-4fc8-a903-9365e8bc4fc3",
+            "violations": []
+        },
+        {
+            "path": "/009 02_SHARED_Input_Buck devices 1/",
+            "uuid_path": "/e4ed5510-287c-4930-9e70-87d573880ea2/c692d399-2a2e-4f20-aacd-b398f0ccb50d",
+            "violations": []
+        },
+        {
+            "path": "/010 02_SHARED_Input_Buck passives 1/",
+            "uuid_path": "/e4ed5510-287c-4930-9e70-87d573880ea2/4104bcad-44cf-44fa-8ff4-aa020de18c3e",
+            "violations": []
+        },
+        {
+            "path": "/011 05_RK_Reference_Passives devices 1/",
+            "uuid_path": "/e4ed5510-287c-4930-9e70-87d573880ea2/1d48ca5b-06fc-42b9-9f18-0dfab5021897",
+            "violations": []
+        },
+        {
+            "path": "/012 05_RK_Reference_Passives passives 1/",
+            "uuid_path": "/e4ed5510-287c-4930-9e70-87d573880ea2/8e97a4ed-f86e-4083-9595-7f8c235e1c6a",
+            "violations": []
+        },
+        {
+            "path": "/013 05_RK_Reference_Passives passives 2/",
+            "uuid_path": "/e4ed5510-287c-4930-9e70-87d573880ea2/64d2a33b-923a-40e2-909a-57caa9843946",
+            "violations": []
+        },
+        {
+            "path": "/014 05_RK_Reference_Passives passives 3/",
+            "uuid_path": "/e4ed5510-287c-4930-9e70-87d573880ea2/2870256d-6f27-47a4-b949-7fb8b664ca74",
+            "violations": []
+        },
+        {
+            "path": "/015 05_RK_Reference_Passives passives 4/",
+            "uuid_path": "/e4ed5510-287c-4930-9e70-87d573880ea2/54582f74-fb0e-4f38-9362-dc90a7f26fa3",
+            "violations": []
+        },
+        {
+            "path": "/016 05_RK_Reference_Passives passives 5/",
+            "uuid_path": "/e4ed5510-287c-4930-9e70-87d573880ea2/f0d89460-ea9a-4924-b9b7-063e812d6476",
+            "violations": []
+        },
+        {
+            "path": "/017 05_RK_Reference_Passives passives 6/",
+            "uuid_path": "/e4ed5510-287c-4930-9e70-87d573880ea2/136c38e7-8dc3-459e-908b-78aeb4166bec",
+            "violations": []
+        },
+        {
+            "path": "/018 04_RK_Reference_Power devices 1/",
+            "uuid_path": "/e4ed5510-287c-4930-9e70-87d573880ea2/4a27743c-9567-4c92-bd69-bddb515e0cb2",
+            "violations": []
+        },
+        {
+            "path": "/019 04_RK_Reference_Power passives 1/",
+            "uuid_path": "/e4ed5510-287c-4930-9e70-87d573880ea2/faa89caf-d835-454c-8b3c-acd6fc28fd32",
+            "violations": []
+        },
+        {
+            "path": "/020 03_RK3588_Core devices 1/",
+            "uuid_path": "/e4ed5510-287c-4930-9e70-87d573880ea2/bf533520-2bf1-446f-a039-e659a25f54ba",
+            "violations": []
+        },
+        {
+            "path": "/021 06_RK_LPDDR4X devices 1/",
+            "uuid_path": "/e4ed5510-287c-4930-9e70-87d573880ea2/5a67c147-c1ee-4279-b67d-2040a5d3a24f",
+            "violations": []
+        },
+        {
+            "path": "/034 RK_eMMC devices 1/",
+            "uuid_path": "/e4ed5510-287c-4930-9e70-87d573880ea2/ec5bead7-0768-4105-93ab-5eca59ca7db0",
+            "violations": []
+        },
+        {
+            "path": "/035 RK_eMMC passives 1/",
+            "uuid_path": "/e4ed5510-287c-4930-9e70-87d573880ea2/e1a2e92f-2447-4e27-b400-1f5a421302c9",
+            "violations": []
+        },
+        {
+            "path": "/054 08_Shared_Aux_Power devices 1/",
+            "uuid_path": "/e4ed5510-287c-4930-9e70-87d573880ea2/c0d46238-38e3-4529-8ec2-fd36f9327d58",
+            "violations": []
+        },
+        {
+            "path": "/055 08_Shared_Aux_Power passives 1/",
+            "uuid_path": "/e4ed5510-287c-4930-9e70-87d573880ea2/786fef98-1d31-446a-907c-2dc1e81acae1",
+            "violations": []
+        },
+        {
+            "path": "/056 09_RK_USB_C_DP devices 1/",
+            "uuid_path": "/e4ed5510-287c-4930-9e70-87d573880ea2/9f10f286-ef25-48e9-8bde-2e4995da9d2f",
+            "violations": []
+        },
+        {
+            "path": "/057 09_RK_USB_C_DP passives 1/",
+            "uuid_path": "/e4ed5510-287c-4930-9e70-87d573880ea2/3e3b2ebe-a679-4d2d-b2a6-b27a7fc9a8ed",
+            "violations": []
+        },
+        {
+            "path": "/066 12_RK_HDMI_TX0 devices 1/",
+            "uuid_path": "/e4ed5510-287c-4930-9e70-87d573880ea2/a2ed470b-abb4-4e0f-aa1a-e17e278da9cb",
+            "violations": []
+        },
+        {
+            "path": "/067 12_RK_HDMI_TX0 passives 1/",
+            "uuid_path": "/e4ed5510-287c-4930-9e70-87d573880ea2/9d33ef0a-d418-4e7b-a65a-a55f4cdb4a7e",
+            "violations": []
+        },
+        {
+            "path": "/072 13_RK_DSI devices 1/",
+            "uuid_path": "/e4ed5510-287c-4930-9e70-87d573880ea2/f3c84d80-7e4a-4f09-bc1e-9c8cf3748924",
+            "violations": []
+        },
+        {
+            "path": "/073 13_RK_DSI passives 1/",
+            "uuid_path": "/e4ed5510-287c-4930-9e70-87d573880ea2/819a764d-1c06-4390-b1d7-c16872b7c152",
+            "violations": []
+        },
+        {
+            "path": "/076 15_RK_CSI_DPHY devices 1/",
+            "uuid_path": "/e4ed5510-287c-4930-9e70-87d573880ea2/30586833-61b2-4f08-ad64-d26c661d53b2",
+            "violations": []
+        },
+        {
+            "path": "/077 15_RK_CSI_DPHY passives 1/",
+            "uuid_path": "/e4ed5510-287c-4930-9e70-87d573880ea2/64fe9893-50f7-4045-929f-56675f9b58ff",
+            "violations": []
+        },
+        {
+            "path": "/086 16_RK_WiFi_BT devices 1/",
+            "uuid_path": "/e4ed5510-287c-4930-9e70-87d573880ea2/f51c91c2-14a4-4d26-b825-73af44f34749",
+            "violations": []
+        },
+        {
+            "path": "/087 16_RK_WiFi_BT passives 1/",
+            "uuid_path": "/e4ed5510-287c-4930-9e70-87d573880ea2/78bb6cea-a915-4d7b-9171-5d2553270452",
+            "violations": []
+        },
+        {
+            "path": "/090 RK_GPIO_Debug devices 1/",
+            "uuid_path": "/e4ed5510-287c-4930-9e70-87d573880ea2/99b76797-a308-4235-9e94-9f58774755d3",
+            "violations": []
+        },
+        {
+            "path": "/091 RK_GPIO_Debug passives 1/",
+            "uuid_path": "/e4ed5510-287c-4930-9e70-87d573880ea2/a641f680-6421-4491-85c5-60cf1cf53490",
+            "violations": []
+        },
+        {
+            "path": "/102 19_RK_PHY_Power passives 1/",
+            "uuid_path": "/e4ed5510-287c-4930-9e70-87d573880ea2/1b547ccc-d7e7-45e7-ac3a-3525e9a4a56f",
+            "violations": []
+        },
+        {
+            "path": "/111 RK_NVMe_Control devices 1/",
+            "uuid_path": "/e4ed5510-287c-4930-9e70-87d573880ea2/c641d147-c836-43cc-9feb-b787ea56a673",
+            "violations": []
+        },
+        {
+            "path": "/117 RK_Clock_Boot devices 1/",
+            "uuid_path": "/e4ed5510-287c-4930-9e70-87d573880ea2/07fbdfc6-7f38-4cee-ace8-306abb7d03a1",
+            "violations": []
+        },
+        {
+            "path": "/118 RK_Clock_Boot passives 1/",
+            "uuid_path": "/e4ed5510-287c-4930-9e70-87d573880ea2/2d730331-47d7-4170-b6b5-b3d85636b15a",
+            "violations": []
+        },
+        {
+            "path": "/125 Kelvin feedback/",
+            "uuid_path": "/e4ed5510-287c-4930-9e70-87d573880ea2/0c581ceb-536c-41b1-abbe-085f54d2acd9",
+            "violations": []
+        },
+        {
+            "path": "/132 Slim Pi-style interfaces/",
+            "uuid_path": "/e4ed5510-287c-4930-9e70-87d573880ea2/46f2d9f5-5883-4ce0-8348-fae57f4e2945",
+            "violations": []
+        },
+        {
+            "path": "/133 Boot_WLAN_Closure/",
+            "uuid_path": "/e4ed5510-287c-4930-9e70-87d573880ea2/7001ca68-4557-418e-b371-610d6846194e",
+            "violations": []
+        },
+        {
+            "path": "/134 Native_Gigabit_Ethernet/",
+            "uuid_path": "/e4ed5510-287c-4930-9e70-87d573880ea2/8cf4483c-4cea-4a6b-afc4-d781af49bd88",
+            "violations": []
+        },
+        {
+            "path": "/136 RS485_CANFD/",
+            "uuid_path": "/e4ed5510-287c-4930-9e70-87d573880ea2/0b319d75-bb51-4ad5-af40-3b88689afdcb",
+            "violations": []
+        },
+        {
+            "path": "/138 Status_GPIO_Protection/",
+            "uuid_path": "/e4ed5510-287c-4930-9e70-87d573880ea2/9e005f62-9b92-4537-9059-d12d9d9b2846",
+            "violations": []
+        },
+        {
+            "path": "/139 Native_Pinmux_Closure/",
+            "uuid_path": "/e4ed5510-287c-4930-9e70-87d573880ea2/6993771b-c92f-4408-ac6b-4f9c48e323e3",
+            "violations": []
+        },
+        {
+            "path": "/140 Power path annotations/",
+            "uuid_path": "/e4ed5510-287c-4930-9e70-87d573880ea2/6a295a12-56ac-47d1-865f-8f2efb9b7d41",
+            "violations": []
+        },
+        {
+            "path": "/141 Camera_LAN_Power_Closure/",
+            "uuid_path": "/e4ed5510-287c-4930-9e70-87d573880ea2/272f1d36-a483-4bd6-ad7a-42f4f04f979f",
+            "violations": []
+        },
+        {
+            "path": "/142 Reduced_Service_Clock/",
+            "uuid_path": "/e4ed5510-287c-4930-9e70-87d573880ea2/0170c2ca-f279-4c6c-8bc0-04249775561e",
+            "violations": []
+        },
+        {
+            "path": "/143 SATA0_External_SSD/",
+            "uuid_path": "/e4ed5510-287c-4930-9e70-87d573880ea2/c194e5f7-eaef-41de-a7ce-90104b3cbaab",
+            "violations": []
+        },
+        {
+            "path": "/144 GPIO_PicoBlade_40/",
+            "uuid_path": "/e4ed5510-287c-4930-9e70-87d573880ea2/47793354-91f0-4ecb-88b4-aea9292a7b84",
+            "violations": []
+        },
+        {
+            "path": "/145 USB3_TypeA_Fixed_Host/",
+            "uuid_path": "/e4ed5510-287c-4930-9e70-87d573880ea2/8811e52c-d08b-490f-8530-1f85753e70b0",
+            "violations": []
+        }
+    ],
+    "source": "FlexPassport_RK3588_Master_RevE_8L_CONTROLLED_SOURCE_RECONSTRUCTION_TRIAL.kicad_sch"
+}

@@ -1,0 +1,692 @@
+{
+  "schematic_components_checked": 38,
+  "missing_from_pcb": [
+    {
+      "schematic_ref": "C54",
+      "schematic_value": "22uF 10V",
+      "schematic_footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "C5401",
+      "schematic_value": "68uF 50V polymer",
+      "schematic_footprint": "Capacitor_SMD:CP_Elec_8x10.5",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "C5402",
+      "schematic_value": "10uF 75V X7R",
+      "schematic_footprint": "Capacitor_SMD:C_1210_3225Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "C5403",
+      "schematic_value": "10uF 75V X7R",
+      "schematic_footprint": "Capacitor_SMD:C_1210_3225Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "C5404",
+      "schematic_value": "1uF 50V X7R",
+      "schematic_footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "C5405",
+      "schematic_value": "1uF 50V X7R",
+      "schematic_footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "C5406",
+      "schematic_value": "10uF 50V X7R",
+      "schematic_footprint": "Capacitor_SMD:C_1210_3225Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "C5407",
+      "schematic_value": "10uF 50V X7R",
+      "schematic_footprint": "Capacitor_SMD:C_1210_3225Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "C5408",
+      "schematic_value": "10uF 50V X7R",
+      "schematic_footprint": "Capacitor_SMD:C_1210_3225Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "C5409",
+      "schematic_value": "10uF 50V X7R",
+      "schematic_footprint": "Capacitor_SMD:C_1210_3225Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "C5410",
+      "schematic_value": "220uF 25V polymer (TI EVM)",
+      "schematic_footprint": "Capacitor_SMD:CP_Elec_8x10.5",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "C5411",
+      "schematic_value": "100nF 50V X7R",
+      "schematic_footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "C5412",
+      "schematic_value": "100nF 50V X7R",
+      "schematic_footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "C5413",
+      "schematic_value": "4.7uF 16V X7R VCC bypass",
+      "schematic_footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "C5414",
+      "schematic_value": "4.7nF C0G COMP",
+      "schematic_footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "C5415",
+      "schematic_value": "100pF C0G COMP",
+      "schematic_footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "C5416",
+      "schematic_value": "10nF 50V C0G DNP DITH option",
+      "schematic_footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "Q5401",
+      "schematic_value": "IPZ40N04S5L4R8ATMA1",
+      "schematic_footprint": "FlexPassport_MOSFET:IPZ40N04S5L4R8ATMA1_PG-TSDSON-8-32",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "Q5402",
+      "schematic_value": "IPZ40N04S5L4R8ATMA1",
+      "schematic_footprint": "FlexPassport_MOSFET:IPZ40N04S5L4R8ATMA1_PG-TSDSON-8-32",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "R54",
+      "schematic_value": "120K",
+      "schematic_footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "R5401",
+      "schematic_value": "1R 1%",
+      "schematic_footprint": "Resistor_SMD:R_0603_1608Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "R5402",
+      "schematic_value": "1R 1%",
+      "schematic_footprint": "Resistor_SMD:R_0603_1608Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "R5403",
+      "schematic_value": "100k 1%",
+      "schematic_footprint": "Resistor_SMD:R_0603_1608Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "R5404",
+      "schematic_value": "100k 1%",
+      "schematic_footprint": "Resistor_SMD:R_0603_1608Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "R5405",
+      "schematic_value": "10mR 1% 1W Kelvin sense",
+      "schematic_footprint": "Resistor_SMD:R_1206_3216Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "R5410",
+      "schematic_value": "49.9k 1% FSW 400kHz",
+      "schematic_footprint": "Resistor_SMD:R_0603_1608Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "R5411",
+      "schematic_value": "20k 1% MODE",
+      "schematic_footprint": "Resistor_SMD:R_0603_1608Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "R5412",
+      "schematic_value": "20k 1% ILIM",
+      "schematic_footprint": "Resistor_SMD:R_0603_1608Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "R5413",
+      "schematic_value": "150k 1% CDC (TI EVM)",
+      "schematic_footprint": "Resistor_SMD:R_0603_1608Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "R5414",
+      "schematic_value": "56.2k 1% COMP",
+      "schematic_footprint": "Resistor_SMD:R_0603_1608Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "R5415",
+      "schematic_value": "33R 1% SYNC damping",
+      "schematic_footprint": "Resistor_SMD:R_0603_1608Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "R5416",
+      "schematic_value": "100k 1% EN pulldown",
+      "schematic_footprint": "Resistor_SMD:R_0603_1608Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "R5417",
+      "schematic_value": "10k 1% fault pull-up",
+      "schematic_footprint": "Resistor_SMD:R_0603_1608Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "U51",
+      "schematic_value": "TPS26744EAAQRHBRQ1",
+      "schematic_footprint": "Rev13_Reference_Candidates:TI_RHB0032V_5x5_P0.5_EP3.2",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "U52",
+      "schematic_value": "TPS2553QDBVRQ1",
+      "schematic_footprint": "Slim_Rev12_Artwork:SOT-23-6__U52",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "U53",
+      "schematic_value": "TPS2553QDBVRQ1",
+      "schematic_footprint": "Package_TO_SOT_SMD:SOT-23-6",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "U54",
+      "schematic_value": "TPS55288QWRPMRQ1",
+      "schematic_footprint": "TPS55288QWRPMRQ1:TPS55288QWRPMRQ1",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "U55",
+      "schematic_value": "TPS259470ARPWR",
+      "schematic_footprint": "IMAX95_Packages:TI_RPW0010A_VQFN-HR_2x2mm",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    }
+  ],
+  "present_by_same_ref": [],
+  "rows": [
+    {
+      "schematic_ref": "C54",
+      "schematic_value": "22uF 10V",
+      "schematic_footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "C5401",
+      "schematic_value": "68uF 50V polymer",
+      "schematic_footprint": "Capacitor_SMD:CP_Elec_8x10.5",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "C5402",
+      "schematic_value": "10uF 75V X7R",
+      "schematic_footprint": "Capacitor_SMD:C_1210_3225Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "C5403",
+      "schematic_value": "10uF 75V X7R",
+      "schematic_footprint": "Capacitor_SMD:C_1210_3225Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "C5404",
+      "schematic_value": "1uF 50V X7R",
+      "schematic_footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "C5405",
+      "schematic_value": "1uF 50V X7R",
+      "schematic_footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "C5406",
+      "schematic_value": "10uF 50V X7R",
+      "schematic_footprint": "Capacitor_SMD:C_1210_3225Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "C5407",
+      "schematic_value": "10uF 50V X7R",
+      "schematic_footprint": "Capacitor_SMD:C_1210_3225Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "C5408",
+      "schematic_value": "10uF 50V X7R",
+      "schematic_footprint": "Capacitor_SMD:C_1210_3225Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "C5409",
+      "schematic_value": "10uF 50V X7R",
+      "schematic_footprint": "Capacitor_SMD:C_1210_3225Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "C5410",
+      "schematic_value": "220uF 25V polymer (TI EVM)",
+      "schematic_footprint": "Capacitor_SMD:CP_Elec_8x10.5",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "C5411",
+      "schematic_value": "100nF 50V X7R",
+      "schematic_footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "C5412",
+      "schematic_value": "100nF 50V X7R",
+      "schematic_footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "C5413",
+      "schematic_value": "4.7uF 16V X7R VCC bypass",
+      "schematic_footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "C5414",
+      "schematic_value": "4.7nF C0G COMP",
+      "schematic_footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "C5415",
+      "schematic_value": "100pF C0G COMP",
+      "schematic_footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "C5416",
+      "schematic_value": "10nF 50V C0G DNP DITH option",
+      "schematic_footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "Q5401",
+      "schematic_value": "IPZ40N04S5L4R8ATMA1",
+      "schematic_footprint": "FlexPassport_MOSFET:IPZ40N04S5L4R8ATMA1_PG-TSDSON-8-32",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "Q5402",
+      "schematic_value": "IPZ40N04S5L4R8ATMA1",
+      "schematic_footprint": "FlexPassport_MOSFET:IPZ40N04S5L4R8ATMA1_PG-TSDSON-8-32",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "R54",
+      "schematic_value": "120K",
+      "schematic_footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "R5401",
+      "schematic_value": "1R 1%",
+      "schematic_footprint": "Resistor_SMD:R_0603_1608Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "R5402",
+      "schematic_value": "1R 1%",
+      "schematic_footprint": "Resistor_SMD:R_0603_1608Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "R5403",
+      "schematic_value": "100k 1%",
+      "schematic_footprint": "Resistor_SMD:R_0603_1608Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "R5404",
+      "schematic_value": "100k 1%",
+      "schematic_footprint": "Resistor_SMD:R_0603_1608Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "R5405",
+      "schematic_value": "10mR 1% 1W Kelvin sense",
+      "schematic_footprint": "Resistor_SMD:R_1206_3216Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "R5410",
+      "schematic_value": "49.9k 1% FSW 400kHz",
+      "schematic_footprint": "Resistor_SMD:R_0603_1608Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "R5411",
+      "schematic_value": "20k 1% MODE",
+      "schematic_footprint": "Resistor_SMD:R_0603_1608Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "R5412",
+      "schematic_value": "20k 1% ILIM",
+      "schematic_footprint": "Resistor_SMD:R_0603_1608Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "R5413",
+      "schematic_value": "150k 1% CDC (TI EVM)",
+      "schematic_footprint": "Resistor_SMD:R_0603_1608Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "R5414",
+      "schematic_value": "56.2k 1% COMP",
+      "schematic_footprint": "Resistor_SMD:R_0603_1608Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "R5415",
+      "schematic_value": "33R 1% SYNC damping",
+      "schematic_footprint": "Resistor_SMD:R_0603_1608Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "R5416",
+      "schematic_value": "100k 1% EN pulldown",
+      "schematic_footprint": "Resistor_SMD:R_0603_1608Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "R5417",
+      "schematic_value": "10k 1% fault pull-up",
+      "schematic_footprint": "Resistor_SMD:R_0603_1608Metric",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "U51",
+      "schematic_value": "TPS26744EAAQRHBRQ1",
+      "schematic_footprint": "Rev13_Reference_Candidates:TI_RHB0032V_5x5_P0.5_EP3.2",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "U52",
+      "schematic_value": "TPS2553QDBVRQ1",
+      "schematic_footprint": "Slim_Rev12_Artwork:SOT-23-6__U52",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "U53",
+      "schematic_value": "TPS2553QDBVRQ1",
+      "schematic_footprint": "Package_TO_SOT_SMD:SOT-23-6",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "U54",
+      "schematic_value": "TPS55288QWRPMRQ1",
+      "schematic_footprint": "TPS55288QWRPMRQ1:TPS55288QWRPMRQ1",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    },
+    {
+      "schematic_ref": "U55",
+      "schematic_value": "TPS259470ARPWR",
+      "schematic_footprint": "IMAX95_Packages:TI_RPW0010A_VQFN-HR_2x2mm",
+      "pcb_ref_present": false,
+      "pcb_value": "",
+      "pcb_pad_count": 0,
+      "status": "MISSING_FROM_PCB"
+    }
+  ]
+}

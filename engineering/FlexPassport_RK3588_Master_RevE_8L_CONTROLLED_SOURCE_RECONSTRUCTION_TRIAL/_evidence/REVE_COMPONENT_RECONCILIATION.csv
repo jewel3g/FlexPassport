@@ -1,0 +1,598 @@
+﻿reference,pcb_value,pcb_footprint,pcb_path,pcb_pad_count,schematic_reference_present,schematic_value,schematic_footprint,schematic_tstamps,schematic_sheetpath,value_match,pad_pairs_compared,pad_net_matches,pad_net_differences,identity_disposition
+C1000,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1001,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1002,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1003,22uF,:,,2,True,22uF 10V,Capacitor_SMD:C_0805_2012Metric,d9da0815-cdac-4a22-88ec-667609b554ec,"{'names': '/019 04_RK_Reference_Power passives 1/', 'tstamps': '/faa89caf-d835-454c-8b3c-acd6fc28fd32/'}",False,2,1,"[{'pad': '1', 'pcb_net': 'VDD_GPU_S0', 'schematic_net': 'RK_VCC4V0_SYS', 'net_match': False}]",HOLD_UNVERIFIED
+C1004,10uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1005,10uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1006,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1007,4.7uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1010,100nF,:,,2,True,100nF CT option HOLD,Capacitor_SMD:C_0402_1005Metric,4e511795-2112-41d3-a507-87644d562383,"{'names': '/134 Native_Gigabit_Ethernet/', 'tstamps': '/8cf4483c-4cea-4a6b-afc4-d781af49bd88/'}",False,2,1,"[{'pad': '1', 'pcb_net': 'VDD_CPU_BIG0_S0', 'schematic_net': 'SHARED_ETH_INTERNAL_CT2', 'net_match': False}]",HOLD_UNVERIFIED
+C1013,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1014,1uF,:,,2,True,100nF CT option HOLD,Capacitor_SMD:C_0402_1005Metric,2a4fae59-30e4-45e8-95c7-922cbedba909,"{'names': '/134 Native_Gigabit_Ethernet/', 'tstamps': '/8cf4483c-4cea-4a6b-afc4-d781af49bd88/'}",False,2,1,"[{'pad': '1', 'pcb_net': 'VDD_CPU_BIG0_S0', 'schematic_net': 'SHARED_ETH_INTERNAL_CT4', 'net_match': False}]",HOLD_UNVERIFIED
+C1015,4.7uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1016,10uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1017,10uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1018,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1019,22uF,:,,2,True,1nF 2kV safety-rated HOLD,Capacitor_SMD:C_0402_1005Metric,c9aa020b-6c0a-447b-8ced-6636fbcd9398,"{'names': '/134 Native_Gigabit_Ethernet/', 'tstamps': '/8cf4483c-4cea-4a6b-afc4-d781af49bd88/'}",False,2,0,"[{'pad': '1', 'pcb_net': 'VDD_CPU_BIG0_S0', 'schematic_net': 'SHARED_LAN_BS', 'net_match': False}, {'pad': '2', 'pcb_net': 'GND', 'schematic_net': 'SHARED_CHASSIS', 'net_match': False}]",HOLD_UNVERIFIED
+C1020,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1022,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1023,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1024,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1025,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1027,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1028,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1029,4.7uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1030,10uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1031,10uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1032,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1033,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1034,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1035,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1036,10uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1037,10uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1038,4.7uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1039,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1040,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1041,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1042,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1043,10uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1045,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1046,22uF,:,,2,True,100nF,Capacitor_SMD:C_0402_1005Metric,3dc03273-7d13-4b2f-9e87-70bab16a2c3e,"{'names': '/091 RK_GPIO_Debug passives 1/', 'tstamps': '/a641f680-6421-4491-85c5-60cf1cf53490/'}",False,2,1,"[{'pad': '1', 'pcb_net': 'VDD_VDENC_S0', 'schematic_net': 'SHARED_3V3', 'net_match': False}]",HOLD_UNVERIFIED
+C1047,10uF,:,,2,True,4.7uF,Capacitor_SMD:C_0402_1005Metric,793e40ae-0cd5-4911-a165-6ec23fe295af,"{'names': '/091 RK_GPIO_Debug passives 1/', 'tstamps': '/a641f680-6421-4491-85c5-60cf1cf53490/'}",False,2,1,"[{'pad': '1', 'pcb_net': 'VDD_VDENC_S0', 'schematic_net': 'RK_GPIO_3V3', 'net_match': False}]",HOLD_UNVERIFIED
+C1048,1uF,:,,2,True,100nF,Capacitor_SMD:C_0402_1005Metric,2a133ddd-dc5d-423d-989b-c90b7cccc35e,"{'names': '/091 RK_GPIO_Debug passives 1/', 'tstamps': '/a641f680-6421-4491-85c5-60cf1cf53490/'}",False,2,1,"[{'pad': '1', 'pcb_net': 'VDD_VDENC_S0', 'schematic_net': 'SHARED_5V_PERIPH', 'net_match': False}]",HOLD_UNVERIFIED
+C1049,100nF,:,,2,True,4.7uF,Capacitor_SMD:C_0402_1005Metric,803b57e2-5fdd-4ef8-bfdd-5fe785aede37,"{'names': '/091 RK_GPIO_Debug passives 1/', 'tstamps': '/a641f680-6421-4491-85c5-60cf1cf53490/'}",False,2,1,"[{'pad': '1', 'pcb_net': 'VDD_VDENC_S0', 'schematic_net': 'RK_GPIO_5V', 'net_match': False}]",HOLD_UNVERIFIED
+C1050,100nF,:,,2,True,100nF,Capacitor_SMD:C_0402_1005Metric,3c9f1fed-84a5-432c-b371-38a158fe60b9,"{'names': '/091 RK_GPIO_Debug passives 1/', 'tstamps': '/a641f680-6421-4491-85c5-60cf1cf53490/'}",True,2,1,"[{'pad': '1', 'pcb_net': 'VDD_VDENC_S0', 'schematic_net': 'RK_VCC_1V8_S0', 'net_match': False}]",HOLD_UNVERIFIED
+C1051,1uF,:,,2,True,100nF,Capacitor_SMD:C_0402_1005Metric,6ef280d6-8316-41e9-810d-c53cf8d7c097,"{'names': '/091 RK_GPIO_Debug passives 1/', 'tstamps': '/a641f680-6421-4491-85c5-60cf1cf53490/'}",False,2,1,"[{'pad': '1', 'pcb_net': 'VDD_CPU_BIG1_MEM_S0', 'schematic_net': 'RK_GPIO_3V3', 'net_match': False}]",HOLD_UNVERIFIED
+C1052,1uF,:,,2,True,100nF,Capacitor_SMD:C_0402_1005Metric,9c62861e-1ee4-4273-8986-97808b9f20c9,"{'names': '/091 RK_GPIO_Debug passives 1/', 'tstamps': '/a641f680-6421-4491-85c5-60cf1cf53490/'}",False,2,1,"[{'pad': '1', 'pcb_net': 'VDD_VDENC_S0', 'schematic_net': 'RK_VCC_1V8_S0', 'net_match': False}]",HOLD_UNVERIFIED
+C1054,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1057,4.7uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1058,10uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1059,10uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1060,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1061,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1062,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1063,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1064,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1065,10uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1066,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1069,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1070,100nF,:,,2,True,100nF,Capacitor_SMD:C_0402_1005Metric,ddbf6490-d649-47bc-bcec-078b38a5d8b6,"{'names': '/073 13_RK_DSI passives 1/', 'tstamps': '/819a764d-1c06-4390-b1d7-c16872b7c152/'}",True,2,1,"[{'pad': '1', 'pcb_net': 'VDD_CPU_LIT_S0', 'schematic_net': 'SHARED_3V3', 'net_match': False}]",HOLD_UNVERIFIED
+C1071,1uF,:,,2,True,4.7uF,Capacitor_SMD:C_0402_1005Metric,147b8873-742b-41e2-8b72-76b9eebd6a7e,"{'names': '/073 13_RK_DSI passives 1/', 'tstamps': '/819a764d-1c06-4390-b1d7-c16872b7c152/'}",False,2,1,"[{'pad': '1', 'pcb_net': 'VDD_CPU_LIT_S0', 'schematic_net': 'RK_DSI0_VDD', 'net_match': False}]",HOLD_UNVERIFIED
+C1072,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1073,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1080,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1081,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1082,22uF,:,,2,True,100nF,Capacitor_SMD:C_0402_1005Metric,e031b42b-b3d0-4ccf-b3e9-7bf234c37b16,"{'names': '/077 15_RK_CSI_DPHY passives 1/', 'tstamps': '/64fe9893-50f7-4045-929f-56675f9b58ff/'}",False,2,1,"[{'pad': '1', 'pcb_net': 'VDD_CPU_LIT_S0', 'schematic_net': 'SHARED_3V3', 'net_match': False}]",HOLD_UNVERIFIED
+C1083,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1085,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1086,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1100,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1101,18pF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1102,18pF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1103,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1104,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1105,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1106,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1107,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1109,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1110,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1111,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1112,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1113,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1200,10uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1201,1uF,:,,2,True,10uF 6.3V X5R,Capacitor_SMD:C_0603_1608Metric,f3cdfbf6-ef5a-4894-a4f1-f7e2c9bd5426,"{'names': '/132 Slim Pi-style interfaces/', 'tstamps': '/46f2d9f5-5883-4ce0-8348-fae57f4e2945/'}",False,2,1,"[{'pad': '1', 'pcb_net': 'VDDQ_DDR_S0', 'schematic_net': 'SLIM_SD_3V3', 'net_match': False}]",HOLD_UNVERIFIED
+C1202,1uF,:,,2,True,100nF 16V,Capacitor_SMD:C_0402_1005Metric,ec01d97e-5461-4e8d-8aac-cfb537c1ec2d,"{'names': '/132 Slim Pi-style interfaces/', 'tstamps': '/46f2d9f5-5883-4ce0-8348-fae57f4e2945/'}",False,2,1,"[{'pad': '1', 'pcb_net': 'VDDQ_DDR_S0', 'schematic_net': 'SLIM_SD_3V3', 'net_match': False}]",HOLD_UNVERIFIED
+C1203,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1204,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1205,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1206,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1207,10uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1208,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1209,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1210,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1211,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1212,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1213,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1214,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1215,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1216,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1217,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1218,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1219,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1220,10uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1221,4.7uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1223,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1224,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1225,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1226,10uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1227,4.7uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1228,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1229,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1231,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1232,10uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1300,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1301,100nF,:,,2,True,1uF,Capacitor_SMD:C_0402_1005Metric,390330ac-61ab-4495-9724-60d12f036c85,"{'names': '/134 Native_Gigabit_Ethernet/', 'tstamps': '/8cf4483c-4cea-4a6b-afc4-d781af49bd88/'}",False,2,1,"[{'pad': '1', 'pcb_net': 'VCC_1V8_S0', 'schematic_net': 'SHARED_3V3', 'net_match': False}]",HOLD_UNVERIFIED
+C1302,100nF,:,,2,True,4.7uF,Capacitor_SMD:C_0402_1005Metric,fbc4ec35-438b-4b2f-8d5a-141772474047,"{'names': '/134 Native_Gigabit_Ethernet/', 'tstamps': '/8cf4483c-4cea-4a6b-afc4-d781af49bd88/'}",False,2,1,"[{'pad': '1', 'pcb_net': 'VCCIO_SD_S0', 'schematic_net': 'RK_PHY_1V0', 'net_match': False}]",HOLD_UNVERIFIED
+C1400,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1401,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1402,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1403,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1404,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1405,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1406,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1407,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1408,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1409,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1410,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1501,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1502,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1503,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1505,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1510,1nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1511,1nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1512,1nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1513,1nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1600,2.2nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1601,1uF,:,,2,True,100nF,Capacitor_SMD:C_0402_1005Metric,1e071470-2154-46f7-a851-c5cb35538a53,"{'names': '/142 Reduced_Service_Clock/', 'tstamps': '/0170c2ca-f279-4c6c-8bc0-04249775561e/'}",False,2,1,"[{'pad': '1', 'pcb_net': 'VDD_0V75_S0', 'schematic_net': 'RK_WIFI_VDDIO', 'net_match': False}]",HOLD_UNVERIFIED
+C1602,100nF,:,,2,True,10nF 10V X5R,Capacitor_SMD:C_0201_0603Metric,f84990c2-7925-48ae-8363-26e0c434df72,"{'names': '/143 SATA0_External_SSD/', 'tstamps': '/c194e5f7-eaef-41de-a7ce-90104b3cbaab/'}",False,2,0,"[{'pad': '1', 'pcb_net': 'VDD_0V75_S0', 'schematic_net': 'SLIM_SATA0_TXP_PHY', 'net_match': False}, {'pad': '2', 'pcb_net': 'GND', 'schematic_net': 'SLIM_SATA0_TXP', 'net_match': False}]",HOLD_UNVERIFIED
+C1603,1uF,:,,2,True,10nF 10V X5R,Capacitor_SMD:C_0201_0603Metric,09481f2e-f842-4ff2-b56c-6433a5b68b49,"{'names': '/143 SATA0_External_SSD/', 'tstamps': '/c194e5f7-eaef-41de-a7ce-90104b3cbaab/'}",False,2,0,"[{'pad': '1', 'pcb_net': 'VDDA_1V2_S0', 'schematic_net': 'SLIM_SATA0_TXN_PHY', 'net_match': False}, {'pad': '2', 'pcb_net': 'GND', 'schematic_net': 'SLIM_SATA0_TXN', 'net_match': False}]",HOLD_UNVERIFIED
+C1605,100nF,:,,2,True,10nF 10V X5R,Capacitor_SMD:C_0201_0603Metric,17869a56-4a05-41c5-9777-6691ed3c644f,"{'names': '/143 SATA0_External_SSD/', 'tstamps': '/c194e5f7-eaef-41de-a7ce-90104b3cbaab/'}",False,2,0,"[{'pad': '1', 'pcb_net': 'VCC_1V8_S0', 'schematic_net': 'SLIM_SATA0_RXN_PHY', 'net_match': False}, {'pad': '2', 'pcb_net': 'GND', 'schematic_net': 'SLIM_SATA0_RXN', 'net_match': False}]",HOLD_UNVERIFIED
+C1608,2.2nF,:,,2,True,1uF 10V,Slim_Rev12_Artwork:C_0603_1608Metric__C1608,542356d1-c18d-48c5-8f8d-a3f997606ad7,"{'names': '/143 SATA0_External_SSD/', 'tstamps': '/c194e5f7-eaef-41de-a7ce-90104b3cbaab/'}",False,2,1,"[{'pad': '1', 'pcb_net': 'N18051781', 'schematic_net': 'SHARED_5V_PERIPH', 'net_match': False}]",HOLD_UNVERIFIED
+C1609,1uF,:,,2,True,10uF 10V,Capacitor_SMD:C_0805_2012Metric,6323f30d-876d-49a2-90de-c2b1b3f4f7dd,"{'names': '/143 SATA0_External_SSD/', 'tstamps': '/c194e5f7-eaef-41de-a7ce-90104b3cbaab/'}",False,2,1,"[{'pad': '1', 'pcb_net': 'VDD_0V75_S0', 'schematic_net': 'SLIM_SATA_5V_OUT', 'net_match': False}]",HOLD_UNVERIFIED
+C1611,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1613,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1615,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1616,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1617,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1619,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1621,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1714,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1715,4.7uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1716,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1717,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1729,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1731,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1732,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1733,4.7uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1735,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1738,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1740,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1741,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1742,4.7uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1752,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1800,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1801,4.7uF,:,,2,True,100nF 16V TX AC coupling HOLD,Capacitor_SMD:C_0402_1005Metric,ba32b536-3d67-4232-9e87-24839f1397f4,"{'names': '/145 USB3_TypeA_Fixed_Host/', 'tstamps': '/8811e52c-d08b-490f-8530-1f85753e70b0/'}",False,2,0,"[{'pad': '1', 'pcb_net': 'VCCA_1V8_S0', 'schematic_net': 'RK_USB_B_TX1_P', 'net_match': False}, {'pad': '2', 'pcb_net': 'GND', 'schematic_net': 'SLIM_USBA_TX_P', 'net_match': False}]",HOLD_UNVERIFIED
+C1802,1uF,:,,2,True,100nF 16V TX AC coupling HOLD,Capacitor_SMD:C_0402_1005Metric,da60cad4-1a44-4645-8afc-3381190868ea,"{'names': '/145 USB3_TypeA_Fixed_Host/', 'tstamps': '/8811e52c-d08b-490f-8530-1f85753e70b0/'}",False,2,0,"[{'pad': '1', 'pcb_net': 'VDD_0V75_S0', 'schematic_net': 'RK_USB_B_TX1_N', 'net_match': False}, {'pad': '2', 'pcb_net': 'GND', 'schematic_net': 'SLIM_USBA_TX_N', 'net_match': False}]",HOLD_UNVERIFIED
+C1803,4.7uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1804,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1806,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1808,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1810,10uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1812,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1813,4.7uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1814,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1815,4.7uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1816,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1818,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1902,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1903,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1907,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1908,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C1909,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2001,33pF C0G XTALO load,Capacitor_SMD:C_0402_1005Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/fec978bc-66dd-46f0-b1e8-93b2cd20f6a4,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2002,33pF C0G XTALI load,Capacitor_SMD:C_0402_1005Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/6ee45c21-722b-4666-a88a-d5841b89a71d,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2003,10uF 10V X7R input,Capacitor_SMD:C_0603_1608Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/c02435a3-bcf9-47ff-8672-cd0fed96a46d,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2004,22uF 6.3V X7R output,Capacitor_SMD:C_0805_2012Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/70f92426-c7df-4d8c-89b4-de572d445b61,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2009,100nF USB3 upstream TX P,Capacitor_SMD:C_0402_1005Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/95f2c744-4740-41e8-8a5c-60601b35b3cb,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2010,100nF USB3 upstream TX N,Capacitor_SMD:C_0402_1005Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/0f2f001b-c0bb-45a2-9ea1-c6cef8e51168,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2011,100nF USB3 downstream port1 TX P,Capacitor_SMD:C_0402_1005Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/17f18690-5a7d-4930-bb5b-1bc2cf9948a4,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2012,100nF USB3 downstream port1 TX N,Capacitor_SMD:C_0402_1005Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/c5935d15-3d45-438d-91c8-939c1523abdc,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2013,100nF USB3 modem port2 TX P,Capacitor_SMD:C_0402_1005Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/4e207542-0b14-4485-884c-9895c4abb4b3,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2014,100nF USB3 modem port2 TX N,Capacitor_SMD:C_0402_1005Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/60148de9-e107-44bf-9aeb-ddeb25a05224,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2015,100nF USB3 modem port2 RX P,Capacitor_SMD:C_0402_1005Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/7c6b801f-8017-48bf-ab55-22fda0c0ef6a,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2016,100nF USB3 modem port2 RX N,Capacitor_SMD:C_0402_1005Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/1db8e82e-8fe2-4920-8b17-5429fa5e5969,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2017,1uF VDD12 local bypass,Capacitor_SMD:C_0402_1005Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/4dddedb6-635e-44bc-af8c-ba9354cb3e9b,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2018,100nF VDD12 local bypass,Capacitor_SMD:C_0402_1005Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/b46883bf-d5c4-4f3e-8efb-48ec2d516bce,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2019,1uF VDD33 local bypass,Capacitor_SMD:C_0402_1005Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/1278f65b-ffbf-4fc4-b185-7b1d9493c58c,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2020,100nF VDD33 local bypass,Capacitor_SMD:C_0402_1005Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/74a62cd0-3b46-4613-9b4c-1f70e1fb4811,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2021,100nF SIM VDD bypass,Capacitor_SMD:C_0402_1005Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/859fe2e8-8d37-4bc8-aee6-f780729cd270,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2022,10pF SIM RST filter,Capacitor_SMD:C_0402_1005Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/4ce3805c-e9a4-4836-80f4-150ab8e56e8d,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2023,10pF SIM CLK filter,Capacitor_SMD:C_0402_1005Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/58fe982b-c9cf-4175-bc38-99553aadd2c3,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2024,10pF SIM DATA filter,Capacitor_SMD:C_0402_1005Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/4def9004-427a-4516-815e-48abbb7bd580,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2025,33pF RESET# filter,Capacitor_SMD:C_0402_1005Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/e893e753-1f05-4973-abd6-2bb81693303a,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2026,36pF C0G,Capacitor_SMD:C_0402_1005Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/b12e0fa9-80dd-4a49-bb9d-a8d395fa661a,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2027,36pF C0G,Capacitor_SMD:C_0402_1005Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/56d1a5be-ce24-4408-ba7e-8ea48dd616a1,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2028,10uF 50V X7R,Capacitor_SMD:C_1210_3225Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/4104bcad-44cf-44fa-8ff4-aa020de18c3e/7a1573d1-6348-4b23-a4e8-9a9eee020338,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2029,10uF 50V X7R,Capacitor_SMD:C_1210_3225Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/4104bcad-44cf-44fa-8ff4-aa020de18c3e/426bbb13-a322-4a4b-b267-e4c173bde416,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2030,100nF 50V X7R,Capacitor_SMD:C_0603_1608Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/4104bcad-44cf-44fa-8ff4-aa020de18c3e/5d4b599c-40ca-45b3-9e59-66be88744f2e,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2031,100nF 50V X7R BOOT,Capacitor_SMD:C_0603_1608Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/4104bcad-44cf-44fa-8ff4-aa020de18c3e/fac7d7dd-0f34-474d-ab98-676e38e604b5,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2032,22uF 25V X7R,Capacitor_SMD:C_1210_3225Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/4104bcad-44cf-44fa-8ff4-aa020de18c3e/8c0c5047-09e5-48d5-921b-3553d04fc5f2,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2033,22uF 25V X7R,Capacitor_SMD:C_1210_3225Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/4104bcad-44cf-44fa-8ff4-aa020de18c3e/82911c5b-eb49-4864-96a7-022856aea4cb,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2034,220uF 6.3V low-ESR KEMET A700V227M006PTE015,Rev07_Qualified_Candidates:KEMET_A700_7343_2817,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/13e1a2a1-b068-4e21-9022-352de22adeaf,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2035,220uF 6.3V low-ESR KEMET A700V227M006PTE015,Rev07_Qualified_Candidates:KEMET_A700_7343_2817,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/fd612690-3b8c-4409-a5b6-5fab7fecb35f,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2036,100nF X7R 10V,Capacitor_SMD:C_0402_1005Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/20ead753-20be-4d29-a119-5782646d4623,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2037,100nF X7R 10V,Capacitor_SMD:C_0402_1005Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/4e863131-4ca8-467c-a085-0919d3fc4bbb,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2038,6.8nF X7R 10V,Capacitor_SMD:C_0402_1005Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/43eb63a0-7fb9-424b-aa85-38ab5a6164d7,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2039,220pF C0G 50V,Capacitor_SMD:C_0402_1005Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/7663614f-8388-454d-a773-7d93a500d0f1,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2040,220pF C0G 50V,Capacitor_SMD:C_0402_1005Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/0c3a3b0e-01be-48ec-bc37-d19b052b2fd2,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2041,68pF C0G 50V,Capacitor_SMD:C_0402_1005Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/f0960d98-1635-47e8-a046-c8ec65aa8f2d,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2042,68pF C0G 50V,Capacitor_SMD:C_0402_1005Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/acd13334-1ca7-4a39-91e1-f2351d9c7327,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2043,15pF C0G 50V,Capacitor_SMD:C_0402_1005Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/469b4655-7126-4fe1-805e-3935274d2c28,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2044,9.1pF C0G 50V,Capacitor_SMD:C_0402_1005Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/03cd16a5-4954-49c4-96f0-697a68924b97,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2045,4.7pF C0G 50V,Capacitor_SMD:C_0402_1005Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/3d80e37a-75f8-4fac-843c-81d2bfd392b7,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2200,10uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2201,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2202,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2203,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2204,10uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2205,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2206,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2207,47uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2208,47uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2209,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2210,10uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2211,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2212,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2213,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2214,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2215,10uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2216,100pF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2217,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2218,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2219,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2220,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2221,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2222,10uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2223,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2224,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2225,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2226,10uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2228,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2229,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2230,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2231,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2232,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2233,100pF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2234,10uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2235,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2236,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2237,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2239,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2240,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2241,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2242,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2243,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2244,10uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2245,10uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2246,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2247,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2249,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2250,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2252,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2253,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2254,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2255,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2256,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2257,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2258,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2259,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2260,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2261,4.7uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2262,2.2uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2263,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2264,2.2uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2265,1nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2266,10nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2267,2.2uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2268,1nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2269,2.2uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2270,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2271,2.2uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2300,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2301,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2302,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2303,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2304,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2305,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2306,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2307,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2308,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2309,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2310,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2311,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2312,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2313,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2314,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2315,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2316,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2317,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2318,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2319,10uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2320,100pF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2321,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2322,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2323,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2324,47uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2325,47uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2326,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2327,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2328,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C2329,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3800,10uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3801,10uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3802,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3803,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3804,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3805,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3806,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3807,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3808,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3809,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3810,10uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3811,10uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3812,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3813,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3814,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3815,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3816,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3817,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3818,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3819,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3820,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3821,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3822,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3823,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3824,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3825,10uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3826,10uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3827,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3828,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3829,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3830,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3831,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3832,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3833,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3834,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3835,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3836,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3837,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3838,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3839,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3840,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3841,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3842,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3844,1nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3845,10uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3846,10uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3847,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3848,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3849,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3850,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3851,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3852,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3853,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3854,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3855,10uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3856,10uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3857,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3858,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3859,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3860,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3861,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3862,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3863,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3864,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3865,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3866,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3867,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3868,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3869,22uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3870,10uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3871,10uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3872,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3873,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3874,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3875,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3876,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3877,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3878,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3879,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3880,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3881,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3882,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3883,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3884,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3885,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3886,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C3887,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C4000,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C4001,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C4002,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C4003,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C4004,4.7uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C4005,10pF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C4006,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C4007,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C4008,4.7uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C4009,2.2uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C4300,100nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C4301,1uF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+C9314,1nF,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+D2001,Lite-On LTST-C190KGKT Green 0603 LED,LED_SMD:LED_0603_1608Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/09a244e1-6c7d-47f3-8547-43a33c937a93,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+D2200,B5819WS,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+FB2300,120R-100MHz,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+H1,MountingHole_2.7mm,MountingHole:MountingHole_2.7mm,,1,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+H2,MountingHole_2.7mm,MountingHole:MountingHole_2.7mm,,1,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+H3,MountingHole_2.7mm,MountingHole:MountingHole_2.7mm,,1,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+H4,MountingHole_2.7mm,MountingHole:MountingHole_2.7mm,,1,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+J2001,Amphenol MDT275E02001 M.2 Key-E socket,Rev17_M2_Sockets:Amphenol_MDT275E02001_M2_E,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/bd2dbfba-f5e7-41d5-b1c2-f276decc0450,71,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+J2002,Amphenol MDT420M01001 M.2 Key-M socket,Rev17_M2_Sockets:Amphenol_MDT420M01001_M2_M,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/5488cfea-b577-4031-80b2-ebff524c4877,71,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+J2006,Amphenol MDT420B01411 M.2 Key-B 1A socket - RM520N-GL,Rev15_Connectors:Amphenol_MDT420B01411_M2_B_1A,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/84f6e14e-26cd-4693-b6b9-281c857c3c97,71,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+J2007,"6-pin nano-SIM socket, no hot-plug detect",IMAX95_CAD:Connector_Card__nanoSIM_GCT_SIM8060-6-0-14-00,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/77252682-df16-45b9-a714-2e00a0bc833b,10,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+L2001,TDK VLS201612HBX-2R2M-1 2.2uH,Rev07_Qualified_Candidates:TDK_VLS201612HBX_2R2M_1,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/3d3af32f-f123-4716-9e58-3f6857c6ccf2,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+L2002,Coilcraft XAL7070-332MEC 3.3uH Isat11.5A Irms15.1A,Rev07_Qualified_Candidates:Coilcraft_XAL7070_3R3,/e4ed5510-287c-4930-9e70-87d573880ea2/4104bcad-44cf-44fa-8ff4-aa020de18c3e/159e7713-7e73-43f1-9a44-9aa49ccfbf77,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+L2200,0.47uH,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+L2201,0.22uH,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+L2202,0.47uH,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+L2203,0.22uH,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+L2204,0.47uH,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+L2205,0.22uH,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+L2206,0.47uH,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+L2207,0.22uH,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+L2208,0.47uH,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+L2209,0.47uH,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+L2300,0.22uH,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+L2301,0.22uH,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+L2302,2.2uH,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+L2303,0.22uH,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+NT2001,Kelvin tie MODEM_AGND to GND,NetTie:NetTie-2_SMD_Pad0.5mm,/e4ed5510-287c-4930-9e70-87d573880ea2/4104bcad-44cf-44fa-8ff4-aa020de18c3e/69e45348-56c4-46be-92aa-cbac9fd537e4,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R1100,0R,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R1101,22R,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R1103,510K,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R1104,22R,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R1107,22R,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R1109,100K,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R1110,120K,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R1111,2.2K,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R1112,2.2K,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R1113,2.2K,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R1114,2.2K,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R1115,100K,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R1116,120K,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R1130,2.2K,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R1133,22R,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R1200,240R,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R1201,240R,:,,2,True,22R,Slim_Rev12_Artwork:R_0402_1005Metric__R1201,41202a1b-ec66-4aed-a503-8c16b8f13cad,"{'names': '/132 Slim Pi-style interfaces/', 'tstamps': '/46f2d9f5-5883-4ce0-8348-fae57f4e2945/'}",False,2,0,"[{'pad': '1', 'pcb_net': 'N24141374', 'schematic_net': 'RK_SDMMC_D0', 'net_match': False}, {'pad': '2', 'pcb_net': 'VDDQ_DDR_S0', 'schematic_net': 'SLIM_SD_D0', 'net_match': False}]",HOLD_UNVERIFIED
+R1202,240R,:,,2,True,22R,Rev40_Artwork_Variants:R_0402_1005Metric_Artwork_01,9639ddde-2201-4990-a75e-b3c86f6dcce8,"{'names': '/132 Slim Pi-style interfaces/', 'tstamps': '/46f2d9f5-5883-4ce0-8348-fae57f4e2945/'}",False,2,0,"[{'pad': '1', 'pcb_net': 'N19366700', 'schematic_net': 'RK_SDMMC_D1', 'net_match': False}, {'pad': '2', 'pcb_net': 'VDDQ_DDR_S0', 'schematic_net': 'SLIM_SD_D1', 'net_match': False}]",HOLD_UNVERIFIED
+R1203,240R,:,,2,True,22R,Rev40_Artwork_Variants:R_0402_1005Metric_Artwork_01,33e62f12-3735-40f8-a304-5688f1bf592e,"{'names': '/132 Slim Pi-style interfaces/', 'tstamps': '/46f2d9f5-5883-4ce0-8348-fae57f4e2945/'}",False,2,0,"[{'pad': '1', 'pcb_net': 'N23213062', 'schematic_net': 'RK_SDMMC_D2', 'net_match': False}, {'pad': '2', 'pcb_net': 'VDDQ_DDR_S0', 'schematic_net': 'SLIM_SD_D2', 'net_match': False}]",HOLD_UNVERIFIED
+R1204,0R,:,,2,True,22R,Rev40_Artwork_Variants:R_0402_1005Metric_Artwork_01,801e77a8-dd7c-4e9a-b1f3-8322ed96b5c8,"{'names': '/132 Slim Pi-style interfaces/', 'tstamps': '/46f2d9f5-5883-4ce0-8348-fae57f4e2945/'}",False,2,0,"[{'pad': '1', 'pcb_net': 'VDDQ_DDR_CK_S0', 'schematic_net': 'RK_SDMMC_D3', 'net_match': False}, {'pad': '2', 'pcb_net': 'VDDQ_DDR_S0', 'schematic_net': 'SLIM_SD_D3', 'net_match': False}]",HOLD_UNVERIFIED
+R1205,0R,:,,2,True,22R,Rev40_Artwork_Variants:R_0402_1005Metric_Artwork_01,2aa8794e-c310-4917-a8bd-4404967340ec,"{'names': '/132 Slim Pi-style interfaces/', 'tstamps': '/46f2d9f5-5883-4ce0-8348-fae57f4e2945/'}",False,2,0,"[{'pad': '1', 'pcb_net': 'VDDQ_DDR_CKE_S3', 'schematic_net': 'RK_SDMMC_CMD', 'net_match': False}, {'pad': '2', 'pcb_net': 'VDD2_DDR_S3', 'schematic_net': 'SLIM_SD_CMD', 'net_match': False}]",HOLD_UNVERIFIED
+R1300,0R,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R1301,0R,:,,2,True,100R power-key qualification HOLD,Rev40_Artwork_Variants:R_0402_1005Metric_Artwork_01,cac2a153-f352-4bff-850d-89613c8489d3,"{'names': '/133 Boot_WLAN_Closure/', 'tstamps': '/7001ca68-4557-418e-b371-610d6846194e/'}",False,2,0,"[{'pad': '1', 'pcb_net': 'EMMC_D1/FSPI_D1', 'schematic_net': 'SLIM_PWRKEY', 'net_match': False}, {'pad': '2', 'pcb_net': 'FSPI_D1', 'schematic_net': 'RK_PWR_ON', 'net_match': False}]",HOLD_UNVERIFIED
+R1302,0R,:,,2,True,100R reset qualification HOLD,Rev40_Artwork_Variants:R_0402_1005Metric_Artwork_01,3735f1e3-23a4-4c30-8a2f-9764d75d4d10,"{'names': '/133 Boot_WLAN_Closure/', 'tstamps': '/7001ca68-4557-418e-b371-610d6846194e/'}",False,2,0,"[{'pad': '1', 'pcb_net': 'EMMC_D2/FSPI_D2', 'schematic_net': 'SLIM_RESETKEY', 'net_match': False}, {'pad': '2', 'pcb_net': 'FSPI_D2', 'schematic_net': 'RK_RESETN', 'net_match': False}]",HOLD_UNVERIFIED
+R1303,0R,:,,2,True,10k reset release HOLD,Rev40_Artwork_Variants:R_0402_1005Metric_Artwork_01,b9f0f5e1-feb8-466f-981e-3a12a51f2ab0,"{'names': '/134 Native_Gigabit_Ethernet/', 'tstamps': '/8cf4483c-4cea-4a6b-afc4-d781af49bd88/'}",False,2,0,"[{'pad': '1', 'pcb_net': 'EMMC_D3/FSPI_D3', 'schematic_net': 'RK_PHY_PHYRSTB', 'net_match': False}, {'pad': '2', 'pcb_net': 'FSPI_D3', 'schematic_net': 'SHARED_3V3', 'net_match': False}]",HOLD_UNVERIFIED
+R1304,0R,:,,2,True,4.7k,Rev40_Artwork_Variants:R_0402_1005Metric_Artwork_01,b763405f-1ead-4b56-9eb2-9dd8666e9f12,"{'names': '/134 Native_Gigabit_Ethernet/', 'tstamps': '/8cf4483c-4cea-4a6b-afc4-d781af49bd88/'}",False,2,0,"[{'pad': '1', 'pcb_net': 'EMMC_CMD/FSPI_CLK', 'schematic_net': 'RK_PHY_MDIO', 'net_match': False}, {'pad': '2', 'pcb_net': 'FSPI_CLK', 'schematic_net': 'SHARED_1V8', 'net_match': False}]",HOLD_UNVERIFIED
+R1305,0R,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R1306,0R,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R1307,0R,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R1308,0R,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R1309,0R,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R1310,0R,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R1311,0R,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R1314,0R,:,,2,True,0R qualification HOLD,Rev40_Artwork_Variants:R_0402_1005Metric_Artwork_01,d4a53f1b-4a8c-4848-bb74-0c49fb2f6057,"{'names': '/136 RS485_CANFD/', 'tstamps': '/0b319d75-bb51-4ad5-af40-3b88689afdcb/'}",False,2,0,"[{'pad': '1', 'pcb_net': 'N26065462', 'schematic_net': 'RK_GPIO_RAW_CAN_TX', 'net_match': False}, {'pad': '2', 'pcb_net': 'EMMC_D4', 'schematic_net': 'SLIM_CAN_TX', 'net_match': False}]",HOLD_UNVERIFIED
+R1315,0R,:,,2,True,0R qualification HOLD,Rev40_Artwork_Variants:R_0402_1005Metric_Artwork_01,a97f804d-3ee0-4cfc-ad05-e3489992bc45,"{'names': '/136 RS485_CANFD/', 'tstamps': '/0b319d75-bb51-4ad5-af40-3b88689afdcb/'}",False,2,0,"[{'pad': '1', 'pcb_net': 'N26065494', 'schematic_net': 'RK_GPIO_RAW_CAN_RX', 'net_match': False}, {'pad': '2', 'pcb_net': 'EMMC_D5', 'schematic_net': 'SLIM_CAN_RX', 'net_match': False}]",HOLD_UNVERIFIED
+R1316,0R,:,,2,True,10k standby default,Rev40_Artwork_Variants:R_0402_1005Metric_Artwork_01,a9df3d4e-5242-4f64-9ac4-d49be1956688,"{'names': '/136 RS485_CANFD/', 'tstamps': '/0b319d75-bb51-4ad5-af40-3b88689afdcb/'}",False,2,0,"[{'pad': '1', 'pcb_net': 'N26065519', 'schematic_net': 'SLIM_CAN_STB', 'net_match': False}, {'pad': '2', 'pcb_net': 'EMMC_D7', 'schematic_net': 'SLIM_CAN_VIO', 'net_match': False}]",HOLD_UNVERIFIED
+R1317,0R,:,,2,True,0R normal mode option,Rev40_Artwork_Variants:R_0402_1005Metric_Artwork_01,c1fba8d6-bf56-4fa0-92d9-b05f2d033060,"{'names': '/136 RS485_CANFD/', 'tstamps': '/0b319d75-bb51-4ad5-af40-3b88689afdcb/'}",False,2,0,"[{'pad': '1', 'pcb_net': 'N23230466', 'schematic_net': 'SLIM_CAN_STB', 'net_match': False}, {'pad': '2', 'pcb_net': 'EMMC_CLKOUT', 'schematic_net': 'GND', 'net_match': False}]",HOLD_UNVERIFIED
+R1318,0R,:,,2,True,10k recessive default,Rev40_Artwork_Variants:R_0402_1005Metric_Artwork_01,b517729e-3332-4e51-9729-27b3c9e817ea,"{'names': '/136 RS485_CANFD/', 'tstamps': '/0b319d75-bb51-4ad5-af40-3b88689afdcb/'}",False,2,0,"[{'pad': '1', 'pcb_net': 'N26065546', 'schematic_net': 'SLIM_CAN_TX', 'net_match': False}, {'pad': '2', 'pcb_net': 'EMMC_RSTN', 'schematic_net': 'SLIM_CAN_VIO', 'net_match': False}]",HOLD_UNVERIFIED
+R1400,200R,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R1401,200R,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R1402,8.2K,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R1405,200R,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R1406,200R,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R1410,8.2K,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R1500,10K,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R1508,10K,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R1509,DNP,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R1510,1K,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R1511,100K,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R1708,8.2K,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R1719,8.2K,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R1730,200R,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R1801,200R,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R1807,200R,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R1903,2.2K,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R1904,2.2K,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R2001,12.0k 1% RBIAS,Resistor_SMD:R_0402_1005Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/7ad4286c-3a00-4936-8d9a-e1c10d4b47eb,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R2002,49.9k 1% VBUS_DET upper,Resistor_SMD:R_0402_1005Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/4ce19baf-0176-4dbd-8050-12b799f0869d,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R2003,100k 1% VBUS_DET lower,Resistor_SMD:R_0402_1005Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/4e511b25-a929-464d-953d-4b035c6a9fcd,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R2004,DNP,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R2005,200k CFG_BC_EN pull-down,Resistor_SMD:R_0402_1005Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/ff928673-b3ac-4540-ac91-1e765b3637ec,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R2006,49.9k 1% VOUT-to-FB,Resistor_SMD:R_0402_1005Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/36558446-4469-4ec1-8864-e958dca1dde2,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R2007,100k 1% FB-to-GND,Resistor_SMD:R_0402_1005Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/376de476-815f-4b3a-badd-18c95b3b356e,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R2009,22R SIM RST series,Resistor_SMD:R_0402_1005Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/51d6f34e-1148-437f-9d08-8c7eaeabdd24,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R2010,22R SIM CLK series,Resistor_SMD:R_0402_1005Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/8c1ec56b-bf52-498c-9963-d17c134b2624,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R2011,22R SIM DATA series,Resistor_SMD:R_0402_1005Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/453dfbfa-fa0b-47ed-8b15-ffbe62f0ba1e,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R2012,15k SIM DATA pull-up,Resistor_SMD:R_0402_1005Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/01542289-d043-42f4-b4c8-eb7e51b55a1b,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R2013,10k WAKE_ON_WAN# host pull-up,Resistor_SMD:R_0402_1005Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/9303f7b9-e855-46f4-a064-60222138ab0f,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R2014,100k FULL_CARD_POWER_OFF# pulldown,Resistor_SMD:R_0402_1005Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/02612b51-0e6e-4ea3-93c8-8be2c90dabdc,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R2015,330R WWAN LED current limit,Resistor_SMD:R_0402_1005Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/cceb6bb9-d973-45ec-9d41-7944586bf234,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R2016,20mR 1W current-damping resistor,Resistor_SMD:R_2512_6332Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/4104bcad-44cf-44fa-8ff4-aa020de18c3e/50c62224-b5aa-4ffb-a250-be4d742d7016,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R2017,53.3k 1% FB divider,Resistor_SMD:R_0402_1005Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/4104bcad-44cf-44fa-8ff4-aa020de18c3e/2e2eebff-75cc-49c8-9a7e-0a99beca9d10,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R2018,10k 1% FB divider,Resistor_SMD:R_0402_1005Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/4104bcad-44cf-44fa-8ff4-aa020de18c3e/35a5c352-c1bc-4e9d-8a22-fd0473b86049,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R2019,169k 1% EN divider,Resistor_SMD:R_0402_1005Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/4104bcad-44cf-44fa-8ff4-aa020de18c3e/f98b9a1e-2c0a-45e5-9c01-c90d6b310a8d,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R2020,36.1k 1% EN divider,Resistor_SMD:R_0402_1005Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/4104bcad-44cf-44fa-8ff4-aa020de18c3e/a87c730c-7075-49ac-b02d-6cda90316859,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R2021,10k 1% PG pull-up,Resistor_SMD:R_0402_1005Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/4104bcad-44cf-44fa-8ff4-aa020de18c3e/9e9ae381-90c2-4db9-983e-402cf7635aa8,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R2099,200k CFG_NON_REM pull-down,Resistor_SMD:R_0402_1005Metric,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/be102406-67c9-45ad-8708-5bb110f0c143,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R2200,100R,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R2201,100R,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R2202,120K,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R2203,100R,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R2204,100K,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R2206,100R,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R2207,20K,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R2208,100K,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R2209,100R,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R2210,0R,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R2211,0R,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R2212,100K,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R2213,100K,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R2214,10K,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R2215,10K,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R2216,200K,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R2217,200K,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R2300,100R,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R2301,100R,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R2302,100K,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R2303,120K,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R2304,10K,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R2305,100K,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R2306,100R,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R2307,120K,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R3801,49.9R,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R3802,49.9R,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R3804,49.9R,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R3805,49.9R,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R3806,10K,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R3807,10K,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R3808,0R,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R3809,240R,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R3810,240R,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R3811,0R,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R3812,49.9R,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R3813,49.9R,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R3814,49.9R,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R3815,49.9R,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R3816,10K,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R3817,10K,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R3818,240R,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R3819,240R,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R4000,10K,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R4001,10K,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R4002,10K,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R4003,22R,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R4004,47K,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R4300,10K,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+R4301,10K,:,,2,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+T2001,Taoglas TMU24C01Q 2.5GBASE-T magnetics,Rev16_Taoglas:Taoglas_TMU24C01Q_2P5G_24Pin,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/878d702d-bcbd-4f83-ab63-57fa52d4f521,24,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+T2002,Taoglas TMU24C01Q 2.5GBASE-T magnetics,Rev16_Taoglas:Taoglas_TMU24C01Q_2P5G_24Pin,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/aa67bc68-7f42-47e9-b868-e00a90a4d97e,24,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+U1000,RK3588-Socket,:,,1088,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+U2001,RTL8125BG 2.5GbE Controller A - DATASHEET PIN MAP,Package_DFN_QFN:QFN-48-1EP_6x6mm_P0.4mm_EP4.3x4.3mm,,58,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+U2002,RTL8125BG 2.5GbE Controller B - DATASHEET PIN MAP,Package_DFN_QFN:QFN-48-1EP_6x6mm_P0.4mm_EP4.3x4.3mm,,58,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+U2004,TLV320AIC3106 Audio Codec - RGZ VQFN-48,Package_DFN_QFN:VQFN-48-1EP_7x7mm_P0.5mm_EP5.15x5.15mm_ThermalVias,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/6dac4595-dc84-4273-9035-bbbdf5fc9952,79,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+U2005,TPA2012D2 Class-D Amplifier - RTJ WQFN-20,IMAX95_CAD:Package_DFN_QFN__WQFN-20-1EP_4x4mm_P0.5mm_EP2.7x2.7mm,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/8b46d7f1-815d-4a9f-be36-ecd22e67fe10,25,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+U2006,THVD1450 Half-Duplex RS-485 - PAD MAP HOLD,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/0adf44d0-4284-47ff-ab5f-e14a85b76b13,8,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+U2007,USB5744-I/2GX01 4-port USB 3.2 Gen1 hub - circuit integration,IMAX95_Packages:USB5744_VQFN56_7x7_P0.4_EP4.6,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/f8f7956c-c496-4b95-82f3-fba6bf48dd22,73,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+U2008,"TPS62160-Q1 adjustable 1A buck, VOUT=1.2V",Package_SON:Texas_DSG0008A_WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm_ThermalVias,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/42877782-4368-4321-bfe9-b8087883cae8,14,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+U2009,TPS56637RPAR,Rev07_Qualified_Candidates:TI_RPA0010A_VQFN_HR_3x3,/e4ed5510-287c-4930-9e70-87d573880ea2/c692d399-2a2e-4f20-aacd-b398f0ccb50d/c551c05f-a03f-4072-b088-e7cb47fcdab1,19,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+U2200,RK806-1,:,,69,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+U2300,RK860-2,:,,20,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+U2301,RK860-3,:,,20,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+U2302,ETA3409/SY8089AAC,:,,5,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+U2303,RK860-2,:,,20,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+U3800,LPDDR4_200P,:,,200,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+U3801,LPDDR4_200P,:,,200,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+U4000,EMMC_B153_2L,:,,151,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+U4300,SPI_FLASH_1V8,:,,9,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+Y1100,24MHz,:,,4,False,,,,,False,0,0,[],HOLD_UNVERIFIED
+Y2001,ECS-250-20-30B-AEN-TR 25MHz 20pF,Rev07_Qualified_Candidates:ECS_ECX53B_5x3p2mm,/e4ed5510-287c-4930-9e70-87d573880ea2/bda6cc0e-9f62-44b5-b7c7-4a2d0b2f6d11/784918f0-a642-4901-997b-146b45b181a6,4,False,,,,,False,0,0,[],HOLD_UNVERIFIED

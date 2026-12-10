@@ -1,0 +1,68 @@
+(fp_lib_table (version 7)
+(lib (name "Capacitor_SMD") (type "KiCad") (uri "C:/Program Files/KiCad/10.0/share/kicad/footprints/Capacitor_SMD.pretty") (options "") (descr ""))
+(lib (name "Connector_Coaxial") (type "KiCad") (uri "C:/Program Files/KiCad/10.0/share/kicad/footprints/Connector_Coaxial.pretty") (options "") (descr ""))
+(lib (name "Connector_IDC") (type "KiCad") (uri "C:/Program Files/KiCad/10.0/share/kicad/footprints/Connector_IDC.pretty") (options "") (descr ""))
+(lib (name "Connector_PCBEdge") (type "KiCad") (uri "C:/Program Files/KiCad/10.0/share/kicad/footprints/Connector_PCBEdge.pretty") (options "") (descr ""))
+(lib (name "Connector_PinHeader_1.27mm") (type "KiCad") (uri "C:/Program Files/KiCad/10.0/share/kicad/footprints/Connector_PinHeader_1.27mm.pretty") (options "") (descr ""))
+(lib (name "Connector_USB") (type "KiCad") (uri "C:/Program Files/KiCad/10.0/share/kicad/footprints/Connector_USB.pretty") (options "") (descr ""))
+(lib (name "Connector_Video") (type "KiCad") (uri "C:/Program Files/KiCad/10.0/share/kicad/footprints/Connector_Video.pretty") (options "") (descr ""))
+(lib (name "Crystal") (type "KiCad") (uri "C:/Program Files/KiCad/10.0/share/kicad/footprints/Crystal.pretty") (options "") (descr ""))
+(lib (name "Diode_SMD") (type "KiCad") (uri "C:/Program Files/KiCad/10.0/share/kicad/footprints/Diode_SMD.pretty") (options "") (descr ""))
+(lib (name "FlexSoC_Legacy") (type "KiCad") (uri "${KIPRJMOD}/FlexSoC_Legacy.pretty") (options "") (descr ""))
+(lib (name "IMAX95_Packages") (type "KiCad") (uri "${KIPRJMOD}/IMAX95_Packages.pretty") (options "") (descr ""))
+(lib (name "Inductor_SMD") (type "KiCad") (uri "C:/Program Files/KiCad/10.0/share/kicad/footprints/Inductor_SMD.pretty") (options "") (descr ""))
+(lib (name "Package_BGA") (type "KiCad") (uri "C:/Program Files/KiCad/10.0/share/kicad/footprints/Package_BGA.pretty") (options "") (descr ""))
+(lib (name "Package_DFN_QFN") (type "KiCad") (uri "C:/Program Files/KiCad/10.0/share/kicad/footprints/Package_DFN_QFN.pretty") (options "") (descr ""))
+(lib (name "Package_QFP") (type "KiCad") (uri "C:/Program Files/KiCad/10.0/share/kicad/footprints/Package_QFP.pretty") (options "") (descr ""))
+(lib (name "Package_SO") (type "KiCad") (uri "C:/Program Files/KiCad/10.0/share/kicad/footprints/Package_SO.pretty") (options "") (descr ""))
+(lib (name "Package_SON") (type "KiCad") (uri "C:/Program Files/KiCad/10.0/share/kicad/footprints/Package_SON.pretty") (options "") (descr ""))
+(lib (name "Package_TO_SOT_SMD") (type "KiCad") (uri "C:/Program Files/KiCad/10.0/share/kicad/footprints/Package_TO_SOT_SMD.pretty") (options "") (descr ""))
+(lib (name "RK3588") (type "KiCad") (uri "${KIPRJMOD}/RK3588.pretty") (options "") (descr ""))
+(lib (name "Resistor_SMD") (type "KiCad") (uri "C:/Program Files/KiCad/10.0/share/kicad/footprints/Resistor_SMD.pretty") (options "") (descr ""))
+
+(lib (name "Connector_FFC-FPC") (type "KiCad") (uri "C:/Program Files/KiCad/10.0/share/kicad/footprints/Connector_FFC-FPC.pretty") (options "") (descr "Rev0.7 candidate footprints"))
+
+(lib (name "Rev07_Qualified_Candidates") (type "KiCad") (uri "${KIPRJMOD}/Rev07_Qualified_Candidates.pretty") (options "") (descr "Rev0.7 candidate footprints"))
+
+(lib (name "Rev11_Clock") (type "KiCad") (uri "${KIPRJMOD}/Rev11_Clock.pretty") (options "") (descr "Rev0.11"))
+
+(lib (name "TestPoint") (type "KiCad") (uri "C:/Program Files/KiCad/10.0/share/kicad/footprints/TestPoint.pretty") (options "") (descr "Rev0.11"))
+
+(lib (name "LED_SMD") (type "KiCad") (uri "C:/Program Files/KiCad/10.0/share/kicad/footprints/LED_SMD.pretty") (options "") (descr "Rev13 reference candidates"))
+
+(lib (name "Rev13_Reference_Candidates") (type "KiCad") (uri "${KIPRJMOD}/Rev13_Reference_Candidates.pretty") (options "") (descr "Rev13 reference candidates"))
+
+(lib (name "Connector_Molex") (type "KiCad") (uri "C:/Program Files/KiCad/10.0/share/kicad/footprints/Connector_Molex.pretty") (options "") (descr "Rev14 reference candidates"))
+
+(lib (name "NetTie") (type "KiCad") (uri "C:/Program Files/KiCad/10.0/share/kicad/footprints/NetTie.pretty") (options "") (descr "Rev14 reference candidates"))
+
+(lib (name "Rev14_Packages") (type "KiCad") (uri "${KIPRJMOD}/Rev14_Packages.pretty") (options "") (descr "Rev14 reference candidates"))
+
+(lib (name "Rev15_Connectors") (type "KiCad") (uri "${KIPRJMOD}/Rev15_Connectors.pretty") (options "") (descr "Amphenol drawing based"))
+
+(lib (name "MountingHole") (type "KiCad") (uri "C:/Program Files/KiCad/10.0/share/kicad/footprints/MountingHole.pretty") (options "") (descr ""))
+
+(lib (name "Oscillator") (type "KiCad") (uri "C:/Program Files/KiCad/10.0/share/kicad/footprints/Oscillator.pretty") (options "") (descr ""))
+
+(lib (name "Connector_Card") (type "KiCad") (uri "C:/Program Files/KiCad/10.0/share/kicad/footprints/Connector_Card.pretty") (options "") (descr ""))
+
+(lib (name "Connector_JST") (type "KiCad") (uri "C:/Program Files/KiCad/10.0/share/kicad/footprints/Connector_JST.pretty") (options "") (descr ""))
+
+(lib (name "IMAX95_CAD") (type "KiCad") (uri "${KIPRJMOD}/IMAX95_CAD.pretty") (options "") (descr ""))
+
+(lib (name "Slim_Rev06") (type "KiCad") (uri "${KIPRJMOD}/Slim_Rev06.pretty") (options "") (descr "ECS LPO candidate"))
+
+(lib (name "Slim_Rev08") (type "KiCad") (uri "${KIPRJMOD}/Slim_Rev08.pretty") (options "") (descr ""))
+
+(lib (name "Connector_SATA_SAS") (type "KiCad") (uri "C:/Program Files/KiCad/10.0/share/kicad/footprints/Connector_SATA_SAS.pretty") (options "") (descr ""))
+
+(lib (name "Slim_Rev12_Artwork") (type "KiCad") (uri "${KIPRJMOD}/Slim_Rev12_Artwork.pretty") (options "") (descr "Project-specific silkscreen artwork only"))
+
+(lib (name "Slim_Rev14") (type "KiCad") (uri "${KIPRJMOD}/Slim_Rev14.pretty") (options "") (descr "USB-A mechanical candidate"))
+
+(lib (name "Rev40_Artwork_Variants") (type "KiCad") (uri "${KIPRJMOD}/Rev40_Artwork_Variants.pretty") (options "") (descr "Existing pad-identical artwork variants, assembly qualification pending"))
+(lib (name "RevB4_Artwork") (type "KiCad") (uri "${KIPRJMOD}/RevB4_Artwork.pretty") (options "") (descr "Local silkscreen artwork only"))
+(lib (name "FlexPassport_GPIO") (type "KiCad") (uri "${KIPRJMOD}/FlexPassport_GPIO.pretty") (options "") (descr "Samtec DH drawing based"))
+(lib (name "Connector") (type "KiCad") (uri "C:/Program Files/KiCad/10.0/share/kicad/footprints/Connector.pretty") (options "") (descr ""))
+(lib (name "FlexPassport_IO") (type "KiCad") (uri "${KIPRJMOD}/FlexPassport_IO.pretty") (options "") (descr "Vendor source-derived connector candidates"))
+)

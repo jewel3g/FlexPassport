@@ -1,0 +1,239 @@
+{
+  "protected_count": 7,
+  "all_protected_value_match": true,
+  "all_protected_geometry_match": true,
+  "all_protected_core_endpoints_match": true,
+  "references": [
+    {
+      "reference": "C1201",
+      "board_value": "1uF",
+      "rockchip_value": "1uF",
+      "value_match": true,
+      "pad_count": 2,
+      "reference_pad_count": 2,
+      "pad_numbers_equal": true,
+      "pad_geometry_exact": true,
+      "pads": [
+        {
+          "pad": "1",
+          "board_net": "VDDQ_DDR_S0",
+          "reference_net": "VDDQ_DDR_S0",
+          "net_label_match": true,
+          "full_endpoint_exact": true,
+          "core_endpoint_match": true,
+          "board_only": 0,
+          "reference_only": 0
+        },
+        {
+          "pad": "2",
+          "board_net": "GND",
+          "reference_net": "GND",
+          "net_label_match": true,
+          "full_endpoint_exact": false,
+          "core_endpoint_match": true,
+          "board_only": 77,
+          "reference_only": 57
+        }
+      ],
+      "preservation": "PROTECTED_NO_CHANGES"
+    },
+    {
+      "reference": "C1202",
+      "board_value": "1uF",
+      "rockchip_value": "1uF",
+      "value_match": true,
+      "pad_count": 2,
+      "reference_pad_count": 2,
+      "pad_numbers_equal": true,
+      "pad_geometry_exact": true,
+      "pads": [
+        {
+          "pad": "1",
+          "board_net": "VDDQ_DDR_S0",
+          "reference_net": "VDDQ_DDR_S0",
+          "net_label_match": true,
+          "full_endpoint_exact": true,
+          "core_endpoint_match": true,
+          "board_only": 0,
+          "reference_only": 0
+        },
+        {
+          "pad": "2",
+          "board_net": "GND",
+          "reference_net": "GND",
+          "net_label_match": true,
+          "full_endpoint_exact": false,
+          "core_endpoint_match": true,
+          "board_only": 77,
+          "reference_only": 57
+        }
+      ],
+      "preservation": "PROTECTED_NO_CHANGES"
+    },
+    {
+      "reference": "R1201",
+      "board_value": "240R",
+      "rockchip_value": "240R",
+      "value_match": true,
+      "pad_count": 2,
+      "reference_pad_count": 2,
+      "pad_numbers_equal": true,
+      "pad_geometry_exact": true,
+      "pads": [
+        {
+          "pad": "1",
+          "board_net": "N24141374",
+          "reference_net": "Net-(U1000A-DDR_CH0_ZQ_B)",
+          "net_label_match": false,
+          "full_endpoint_exact": true,
+          "core_endpoint_match": true,
+          "board_only": 0,
+          "reference_only": 0
+        },
+        {
+          "pad": "2",
+          "board_net": "VDDQ_DDR_S0",
+          "reference_net": "VDDQ_DDR_S0",
+          "net_label_match": true,
+          "full_endpoint_exact": true,
+          "core_endpoint_match": true,
+          "board_only": 0,
+          "reference_only": 0
+        }
+      ],
+      "preservation": "PROTECTED_NO_CHANGES"
+    },
+    {
+      "reference": "R1202",
+      "board_value": "240R",
+      "rockchip_value": "240R",
+      "value_match": true,
+      "pad_count": 2,
+      "reference_pad_count": 2,
+      "pad_numbers_equal": true,
+      "pad_geometry_exact": true,
+      "pads": [
+        {
+          "pad": "1",
+          "board_net": "N19366700",
+          "reference_net": "Net-(U1000B-DDR_CH1_ZQ_C)",
+          "net_label_match": false,
+          "full_endpoint_exact": true,
+          "core_endpoint_match": true,
+          "board_only": 0,
+          "reference_only": 0
+        },
+        {
+          "pad": "2",
+          "board_net": "VDDQ_DDR_S0",
+          "reference_net": "VDDQ_DDR_S0",
+          "net_label_match": true,
+          "full_endpoint_exact": true,
+          "core_endpoint_match": true,
+          "board_only": 0,
+          "reference_only": 0
+        }
+      ],
+      "preservation": "PROTECTED_NO_CHANGES"
+    },
+    {
+      "reference": "R1203",
+      "board_value": "240R",
+      "rockchip_value": "240R",
+      "value_match": true,
+      "pad_count": 2,
+      "reference_pad_count": 2,
+      "pad_numbers_equal": true,
+      "pad_geometry_exact": true,
+      "pads": [
+        {
+          "pad": "1",
+          "board_net": "N23213062",
+          "reference_net": "Net-(U1000B-DDR_CH1_ZQ_D)",
+          "net_label_match": false,
+          "full_endpoint_exact": true,
+          "core_endpoint_match": true,
+          "board_only": 0,
+          "reference_only": 0
+        },
+        {
+          "pad": "2",
+          "board_net": "VDDQ_DDR_S0",
+          "reference_net": "VDDQ_DDR_S0",
+          "net_label_match": true,
+          "full_endpoint_exact": true,
+          "core_endpoint_match": true,
+          "board_only": 0,
+          "reference_only": 0
+        }
+      ],
+      "preservation": "PROTECTED_NO_CHANGES"
+    },
+    {
+      "reference": "R1204",
+      "board_value": "0R",
+      "rockchip_value": "0R",
+      "value_match": true,
+      "pad_count": 2,
+      "reference_pad_count": 2,
+      "pad_numbers_equal": true,
+      "pad_geometry_exact": true,
+      "pads": [
+        {
+          "pad": "1",
+          "board_net": "VDDQ_DDR_CK_S0",
+          "reference_net": "VDDQ_DDR_CK_S0",
+          "net_label_match": true,
+          "full_endpoint_exact": true,
+          "core_endpoint_match": true,
+          "board_only": 0,
+          "reference_only": 0
+        },
+        {
+          "pad": "2",
+          "board_net": "VDDQ_DDR_S0",
+          "reference_net": "VDDQ_DDR_S0",
+          "net_label_match": true,
+          "full_endpoint_exact": true,
+          "core_endpoint_match": true,
+          "board_only": 0,
+          "reference_only": 0
+        }
+      ],
+      "preservation": "PROTECTED_NO_CHANGES"
+    },
+    {
+      "reference": "R1205",
+      "board_value": "0R",
+      "rockchip_value": "0R",
+      "value_match": true,
+      "pad_count": 2,
+      "reference_pad_count": 2,
+      "pad_numbers_equal": true,
+      "pad_geometry_exact": true,
+      "pads": [
+        {
+          "pad": "1",
+          "board_net": "VDDQ_DDR_CKE_S3",
+          "reference_net": "VDDQ_DDR_CKE_S3",
+          "net_label_match": true,
+          "full_endpoint_exact": true,
+          "core_endpoint_match": true,
+          "board_only": 0,
+          "reference_only": 0
+        },
+        {
+          "pad": "2",
+          "board_net": "VDD2_DDR_S3",
+          "reference_net": "VDD2_DDR_S3",
+          "net_label_match": true,
+          "full_endpoint_exact": true,
+          "core_endpoint_match": true,
+          "board_only": 0,
+          "reference_only": 0
+        }
+      ],
+      "preservation": "PROTECTED_NO_CHANGES"
+    }
+  ]
+}

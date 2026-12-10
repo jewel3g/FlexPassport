@@ -1,0 +1,14 @@
+{
+  "RevD_RevA02_baseline": {
+    "missing": 199,
+    "extra": 199,
+    "no_additions_or_deletions": true,
+    "hold_count": 398
+  },
+  "Rockchip_reference_candidate": {
+    "missing": 75,
+    "extra": 62,
+    "no_additions_or_deletions": true,
+    "hold_count": 137
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "all_paths_verified": true,
+  "linked_count": 37,
+  "pad_net_and_geometry_unchanged": true,
+  "positions_unchanged": true,
+  "protected_unchanged": true,
+  "tracks_and_vias_unchanged": true,
+  "zones_unchanged": true,
+  "copper_stackup_unchanged": true,
+  "footprint_count_before_after": [
+    597,
+    597
+  ],
+  "pad_count_before_after": [
+    3533,
+    3533
+  ],
+  "track_count_before_after": [
+    5357,
+    5357
+  ],
+  "via_count_before_after": [
+    409,
+    409
+  ],
+  "zone_count_before_after": [
+    192,
+    192
+  ],
+  "sha256_before_after": [
+    "fc33e8a100ecf04f8eda362e7494b9465bb34a5b53d53803eb87450e5302e966",
+    "aec9dfd409cd6688cc9d13cb87f9911cdb60681a631f6e522cc73718db4c00ae"
+  ]
+}

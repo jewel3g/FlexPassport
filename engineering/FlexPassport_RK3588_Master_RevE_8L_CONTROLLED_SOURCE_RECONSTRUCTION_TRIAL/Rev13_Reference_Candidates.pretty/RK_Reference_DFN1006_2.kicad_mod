@@ -1,0 +1,10 @@
+(footprint "RK_Reference_DFN1006_2" (version 20240108) (generator pcbnew) (layer "F.Cu") (attr smd) (descr "Original RK3588 IPC DFN1006-2 land geometry; bidirectional ESD component, check actual MPN")
+(fp_text reference "REF**" (at 0 -1.3) (layer "F.SilkS") (effects (font (size .8 .8) (thickness .12))))
+(fp_text value "RK_Reference_DFN1006_2" (at 0 1.3) (layer "F.Fab") (effects (font (size .8 .8) (thickness .12))))
+(fp_rect (start -0.5 -0.3) (end 0.5 0.3) (stroke (width .1) (type default)) (fill none) (layer "F.Fab"))
+(fp_circle (center -0.8 -0.6) (end -0.7 -0.6) (stroke (width .12) (type default)) (fill solid) (layer "F.SilkS"))
+(fp_rect (start -0.9002 -0.5500) (end 0.9002 0.5500) (stroke (width .05) (type default)) (fill none) (layer "F.CrtYd"))
+(pad "1" smd rect (at -0.4254 0.0000) (size 0.4496 0.5512) (layers "F.Cu" "F.Paste" "F.Mask"))
+(pad "2" smd rect (at 0.4254 0.0000) (size 0.4496 0.5512) (layers "F.Cu" "F.Paste" "F.Mask"))
+
+)

@@ -1,0 +1,15 @@
+(sym_lib_table (version 7) (lib (name "Cluster_Rev05") (type "KiCad") (uri "${KIPRJMOD}/Cluster_Rev05.kicad_sym") (options "") (descr "Revision 0.7 local symbols"))
+(lib (name "Slim_IO") (type "KiCad") (uri "${KIPRJMOD}/Slim_IO.kicad_sym") (options "") (descr "Slim IO candidate symbols"))
+
+(lib (name "Slim_Rev05") (type "KiCad") (uri "${KIPRJMOD}/Slim_Rev05.kicad_sym") (options "") (descr "Review-only exact-source pin maps"))
+
+(lib (name "power") (type "KiCad") (uri "C:/Program Files/KiCad/10.0/share/kicad/symbols/power.kicad_sym") (options "") (descr ""))
+(lib (name "FlexPassport_GPIO") (type "KiCad") (uri "${KIPRJMOD}/FlexPassport_GPIO.kicad_sym") (options "") (descr "Samtec GPIO connector"))
+(lib (name "FlexPassport_Service") (type "KiCad") (uri "${KIPRJMOD}/FlexPassport_Service.kicad_sym") (options "") (descr "Service circuit review"))
+(lib (name "FlexPassport_Monitor") (type "KiCad") (uri "${KIPRJMOD}/FlexPassport_Monitor.kicad_sym") (options "") (descr "Monitoring circuit review"))
+(lib (name "FlexPassport_HDMI_RX") (type "KiCad") (uri "${KIPRJMOD}/FlexPassport_HDMI_RX.kicad_sym") (options "") (descr "HDMI RX review"))
+(lib (name "FlexPassport_Boot_Service") (type "KiCad") (uri "${KIPRJMOD}/FlexPassport_Boot_Service.kicad_sym") (options "") (descr "Optional boot and power testpoints"))
+(lib (name "FlexPassport_PCIe") (type "KiCad") (uri "${KIPRJMOD}/FlexPassport_PCIe.kicad_sym") (options "") (descr "PCIe expansion candidate"))
+(lib (name "FlexPassport_RGB") (type "KiCad") (uri "${KIPRJMOD}/FlexPassport_RGB.kicad_sym") (options "") (descr "Single RGB status"))
+(lib (name "FlexPassport_Power_LED") (type "KiCad") (uri "${KIPRJMOD}/FlexPassport_Power_LED.kicad_sym") (options "") (descr "Power good LED"))
+)

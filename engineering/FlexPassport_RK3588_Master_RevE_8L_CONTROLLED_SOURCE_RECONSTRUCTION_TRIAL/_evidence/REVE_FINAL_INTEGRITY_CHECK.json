@@ -1,0 +1,73 @@
+﻿{
+    "Root":  "E:\\PCB_DESIGN\\FlexPassport_RK3588_Master_RevE_8L_CONTROLLED_SOURCE_RECONSTRUCTION_TRIAL",
+    "SourceFiles":  [
+                        {
+                            "File":  "PCB",
+                            "SourceHash":  "FC33E8A100ECF04F8EDA362E7494B9465BB34A5B53D53803EB87450E5302E966",
+                            "RevEHash":  "FC33E8A100ECF04F8EDA362E7494B9465BB34A5B53D53803EB87450E5302E966",
+                            "Identical":  true
+                        },
+                        {
+                            "File":  "Schematic",
+                            "SourceHash":  "38503C78D3D6BBC9BC8FDBDBDECDE708968D1B26F598EF6B4C1363D503250A3B",
+                            "RevEHash":  "38503C78D3D6BBC9BC8FDBDBDECDE708968D1B26F598EF6B4C1363D503250A3B",
+                            "Identical":  true
+                        },
+                        {
+                            "File":  "Project",
+                            "SourceHash":  "4055A84B33AA877C5F0DD4A53CF7160DC27D2467DB57D9DF065839B5C1DDE82C",
+                            "RevEHash":  "4055A84B33AA877C5F0DD4A53CF7160DC27D2467DB57D9DF065839B5C1DDE82C",
+                            "Identical":  true
+                        }
+                    ],
+    "AllSourceFilesIdentical":  true,
+    "FileCount":  612,
+    "TotalBytes":  178012248,
+    "LargestFiles":  [
+                         {
+                             "Name":  "RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230.kicad_pcb",
+                             "Length":  19453398
+                         },
+                         {
+                             "Name":  "Rockchip_RK3588_Hardware_Design_Guide_V1.0.pdf",
+                             "Length":  18381163
+                         },
+                         {
+                             "Name":  "FlexPassport_RK3588_Master_RevE_RK3588_REFERENCE_CORE_PARITY_TRIAL.kicad_pcb",
+                             "Length":  12908625
+                         },
+                         {
+                             "Name":  "FlexPassport_RK3588_Master_RevE_RK3588_REFERENCE_CORE_PARITY_TRIAL.kicad_pcb",
+                             "Length":  12905406
+                         },
+                         {
+                             "Name":  "FlexPassport_RK3588_Master_RevE_8L_CONTROLLED_SOURCE_RECONSTRUCTION_TRIAL.kicad_pcb",
+                             "Length":  12905406
+                         },
+                         {
+                             "Name":  "Rockchip_RK806_Datasheet_V1.2.pdf",
+                             "Length":  5355333
+                         },
+                         {
+                             "Name":  "020_03_RK3588_Core_devices_1.kicad_sch",
+                             "Length":  3466364
+                         },
+                         {
+                             "Name":  "Samsung_K4UBE3D4AA-MGCL_LPDDR4X_Datasheet_Rev1.1.pdf",
+                             "Length":  3287801
+                         },
+                         {
+                             "Name":  "Rockchip_Reference_Template_Netlist_KICAD_NATIVE.net",
+                             "Length":  3188843
+                         },
+                         {
+                             "Name":  "REVE_UUID_LINKED_PARITY_DRC.json",
+                             "Length":  2509533
+                         }
+                     ],
+    "FilesOver100MB":  [
+
+                       ],
+    "KicadPrlCount":  0,
+    "LockFileCount":  0
+}

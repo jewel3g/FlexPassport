@@ -1,0 +1,7 @@
+Candidate,Schematic components,Common board refs,Same-value refs (all common),Common pad pairs (all common),Same-net pad pairs (all common),Remaining conflict refs common,Remaining conflict value matches,Remaining conflict pad pairs,Remaining conflict net matches,Unique remaps approved,Disposition
+Rev A candidate,1082,40,2,80,20,33,2,66,18,0,REJECT AS IDENTITY SOURCE
+Rev B candidate,1082,40,2,80,20,33,2,66,18,0,REJECT AS IDENTITY SOURCE
+Rev C engineering,1135,91,42,642,169,33,2,66,18,0,REJECT AS IDENTITY SOURCE
+Rev A BE200 integration,1164,120,82,721,286,33,2,66,18,0,REJECT AS IDENTITY SOURCE
+Current Rev A.02 review,1125,40,2,80,20,33,2,66,18,0,REJECT AS IDENTITY SOURCE
+Rev B master BOM,1074,40,,,,33,2,,,0,NOT A TRIAL 6 BOM

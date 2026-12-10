@@ -1,0 +1,211 @@
+{
+  "footprints": [
+    {
+      "board_ref": "U1000",
+      "schematic_ref": "U28",
+      "board_value": "RK3588-Socket",
+      "schematic_footprint": "BGA1088C65P34X34_2300X2300X204N__U28",
+      "board_rotation_deg": 180.0,
+      "board_pad_count": 1088,
+      "library_pad_count": 1088,
+      "common_pad_numbers": 1088,
+      "board_only_pad_numbers": [],
+      "library_only_pad_numbers": [],
+      "xy_match": 1088,
+      "rotation_deg": 180,
+      "mirrored_x": false,
+      "pad_size_exact_count": 0,
+      "mask_margin_exact_count": 0,
+      "board_pad_sizes": [
+        [
+          0.29997,
+          0.29997
+        ]
+      ],
+      "library_pad_sizes": [
+        [
+          0.34,
+          0.34
+        ]
+      ],
+      "board_mask_margins": [
+        null
+      ],
+      "library_mask_margins": [
+        0.102
+      ]
+    },
+    {
+      "board_ref": "U3800",
+      "schematic_ref": "U29",
+      "board_value": "LPDDR4_200P",
+      "schematic_footprint": "Samsung_K4UBE3D4AA_FBGA200_10x15_P0.80x0.65",
+      "board_rotation_deg": 0.0,
+      "board_pad_count": 200,
+      "library_pad_count": 200,
+      "common_pad_numbers": 200,
+      "board_only_pad_numbers": [],
+      "library_only_pad_numbers": [],
+      "xy_match": 200,
+      "rotation_deg": 0,
+      "mirrored_x": false,
+      "pad_size_exact_count": 200,
+      "mask_margin_exact_count": 200,
+      "board_pad_sizes": [
+        [
+          0.29997,
+          0.29997
+        ]
+      ],
+      "library_pad_sizes": [
+        [
+          0.3,
+          0.3
+        ]
+      ],
+      "board_mask_margins": [
+        null
+      ],
+      "library_mask_margins": [
+        null
+      ]
+    },
+    {
+      "board_ref": "U3801",
+      "schematic_ref": "U30",
+      "board_value": "LPDDR4_200P",
+      "schematic_footprint": "Samsung_K4UBE3D4AA_FBGA200_10x15_P0.80x0.65",
+      "board_rotation_deg": -90.0,
+      "board_pad_count": 200,
+      "library_pad_count": 200,
+      "common_pad_numbers": 200,
+      "board_only_pad_numbers": [],
+      "library_only_pad_numbers": [],
+      "xy_match": 200,
+      "rotation_deg": 270,
+      "mirrored_x": false,
+      "pad_size_exact_count": 200,
+      "mask_margin_exact_count": 200,
+      "board_pad_sizes": [
+        [
+          0.29997,
+          0.29997
+        ]
+      ],
+      "library_pad_sizes": [
+        [
+          0.3,
+          0.3
+        ]
+      ],
+      "board_mask_margins": [
+        null
+      ],
+      "library_mask_margins": [
+        null
+      ]
+    },
+    {
+      "board_ref": "U2200",
+      "schematic_ref": "U27",
+      "board_value": "RK806-1",
+      "schematic_footprint": "ArtInChip_QFN-68-1EP_7x7mm_P0.35mm_EP5.49x5.49mm",
+      "board_rotation_deg": 180.0,
+      "board_pad_count": 69,
+      "library_pad_count": 70,
+      "common_pad_numbers": 69,
+      "board_only_pad_numbers": [],
+      "library_only_pad_numbers": [
+        ""
+      ],
+      "xy_match": 1,
+      "rotation_deg": 0,
+      "mirrored_x": false,
+      "pad_size_exact_count": 0,
+      "mask_margin_exact_count": 69,
+      "board_pad_sizes": [
+        [
+          0.1999,
+          0.8001
+        ],
+        [
+          0.8001,
+          0.1999
+        ],
+        [
+          5.59994,
+          5.59994
+        ]
+      ],
+      "library_pad_sizes": [
+        [
+          0.25,
+          0.55
+        ],
+        [
+          0.55,
+          0.25
+        ],
+        [
+          1.48,
+          1.48
+        ],
+        [
+          5.49,
+          5.49
+        ]
+      ],
+      "board_mask_margins": [
+        null
+      ],
+      "library_mask_margins": [
+        null
+      ]
+    }
+  ],
+  "board_geometry": {
+    "outline_bbox_with_stroke_mm": [
+      -0.025,
+      -0.025,
+      80.025,
+      120.025
+    ],
+    "outline_centerline_mm": [
+      0,
+      0,
+      80,
+      120
+    ],
+    "U1000_xy_mm": [
+      28.0,
+      63.0
+    ],
+    "SoC_body_size_mm": [
+      23,
+      23
+    ],
+    "SoC_body_edges_mm": [
+      16.5,
+      51.5,
+      39.5,
+      74.5
+    ],
+    "edge_margins_mm": {
+      "left": 16.5,
+      "right": 40.5,
+      "top": 51.5,
+      "bottom": 45.5
+    },
+    "left_outline_extension_needed_for_20mm": 3.5,
+    "copper_layers": [
+      "F.Cu",
+      "B.Cu",
+      "In1.Cu",
+      "In2.Cu",
+      "In3.Cu",
+      "In4.Cu",
+      "In5.Cu",
+      "In6.Cu"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "remaining_conflict_references": 33,
+  "conflict_refs_verified": 33,
+  "core_ic_identities_verified": 4,
+  "protected_refs": 7,
+  "protected_unchanged": true,
+  "uuid_paths_restored_in_candidate": 37,
+  "uuid_paths_all_verified": true,
+  "core_ddr_signal_groups_exact": 129,
+  "core_ddr_signal_groups_total": 129,
+  "core_ddr_power_groups_exact": 1
+}

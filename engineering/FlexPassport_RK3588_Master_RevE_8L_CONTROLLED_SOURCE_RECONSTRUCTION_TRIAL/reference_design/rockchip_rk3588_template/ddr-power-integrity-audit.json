@@ -1,0 +1,3030 @@
+[
+  {
+    "board": "E:\\PCB_DESIGN\\FlexPassport_Master_Engineering_Rev02_Core_Recovery_TRIAL\\reference-first-geometry\\RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230.kicad_pcb",
+    "sha256": "207f20222f50dddc2e6ebf76b75033c1b1343ba9acc542b1f03a9adb1a931ed4",
+    "thickness_mm": 1.6,
+    "has_embedded_stackup": false,
+    "copper_layers": 8,
+    "positions": {
+      "U3801": [
+        "(4730496, 23424896)",
+        -90.0
+      ],
+      "U1000": [
+        "(0, 0)",
+        180.0
+      ],
+      "U3800": [
+        "(23424896, 2749296)",
+        0.0
+      ]
+    },
+    "signal_geometry_count": 4435,
+    "signal_geometry_sha256": "88f4dc743f26db8ef36681c5f131465d5bf8049ae05fcd67bbf5601091e46b9a",
+    "signal_complete": 129,
+    "signal_groups": {
+      "DDR_CH0_A0_A": [
+        [
+          "U1000.T7",
+          "U3800.H2"
+        ]
+      ],
+      "DDR_CH0_A0_B": [
+        [
+          "U1000.M8",
+          "U3800.R2"
+        ]
+      ],
+      "DDR_CH0_A1_A": [
+        [
+          "U1000.T8",
+          "U3800.J2"
+        ]
+      ],
+      "DDR_CH0_A1_B": [
+        [
+          "U1000.M5",
+          "U3800.P2"
+        ]
+      ],
+      "DDR_CH0_A2_A": [
+        [
+          "U1000.P4",
+          "U3800.H9"
+        ]
+      ],
+      "DDR_CH0_A2_B": [
+        [
+          "U1000.N5",
+          "U3800.R9"
+        ]
+      ],
+      "DDR_CH0_A3_A": [
+        [
+          "U1000.P5",
+          "U3800.H10"
+        ]
+      ],
+      "DDR_CH0_A3_B": [
+        [
+          "U1000.N4",
+          "U3800.R10"
+        ]
+      ],
+      "DDR_CH0_A4_A": [
+        [
+          "U1000.R1",
+          "U3800.H11"
+        ]
+      ],
+      "DDR_CH0_A4_B": [
+        [
+          "U1000.K1",
+          "U3800.R11"
+        ]
+      ],
+      "DDR_CH0_A5_A": [
+        [
+          "U1000.P2",
+          "U3800.J11"
+        ]
+      ],
+      "DDR_CH0_A5_B": [
+        [
+          "U1000.L2",
+          "U3800.P11"
+        ]
+      ],
+      "DDR_CH0_CLKN_A": [
+        [
+          "U1000.N1",
+          "U3800.J9"
+        ]
+      ],
+      "DDR_CH0_CLKN_B": [
+        [
+          "U1000.M1",
+          "U3800.P9"
+        ]
+      ],
+      "DDR_CH0_CLKP_A": [
+        [
+          "U1000.N2",
+          "U3800.J8"
+        ]
+      ],
+      "DDR_CH0_CLKP_B": [
+        [
+          "U1000.M2",
+          "U3800.P8"
+        ]
+      ],
+      "DDR_CH0_DM0_A": [
+        [
+          "U1000.Y4",
+          "U3800.C3"
+        ]
+      ],
+      "DDR_CH0_DM0_B": [
+        [
+          "U1000.G4",
+          "U3800.Y3"
+        ]
+      ],
+      "DDR_CH0_DM1_A": [
+        [
+          "U1000.AB4",
+          "U3800.C10"
+        ]
+      ],
+      "DDR_CH0_DM1_B": [
+        [
+          "U1000.E4",
+          "U3800.Y10"
+        ]
+      ],
+      "DDR_CH0_DQ0_A": [
+        [
+          "U1000.U1",
+          "U3800.B2"
+        ]
+      ],
+      "DDR_CH0_DQ0_B": [
+        [
+          "U1000.H1",
+          "U3800.AA2"
+        ]
+      ],
+      "DDR_CH0_DQ10_A": [
+        [
+          "U1000.AC1",
+          "U3800.E11"
+        ]
+      ],
+      "DDR_CH0_DQ10_B": [
+        [
+          "U1000.C2",
+          "U3800.V11"
+        ]
+      ],
+      "DDR_CH0_DQ11_A": [
+        [
+          "U1000.AC2",
+          "U3800.F11"
+        ]
+      ],
+      "DDR_CH0_DQ11_B": [
+        [
+          "U1000.B1",
+          "U3800.U11"
+        ]
+      ],
+      "DDR_CH0_DQ12_A": [
+        [
+          "U1000.Y1",
+          "U3800.F9"
+        ]
+      ],
+      "DDR_CH0_DQ12_B": [
+        [
+          "U1000.F2",
+          "U3800.U9"
+        ]
+      ],
+      "DDR_CH0_DQ13_A": [
+        [
+          "U1000.Y2",
+          "U3800.E9"
+        ]
+      ],
+      "DDR_CH0_DQ13_B": [
+        [
+          "U1000.E1",
+          "U3800.V9"
+        ]
+      ],
+      "DDR_CH0_DQ14_A": [
+        [
+          "U1000.AA1",
+          "U3800.C9"
+        ]
+      ],
+      "DDR_CH0_DQ14_B": [
+        [
+          "U1000.E2",
+          "U3800.Y9"
+        ]
+      ],
+      "DDR_CH0_DQ15_A": [
+        [
+          "U1000.AA2",
+          "U3800.B9"
+        ]
+      ],
+      "DDR_CH0_DQ15_B": [
+        [
+          "U1000.D1",
+          "U3800.AA9"
+        ]
+      ],
+      "DDR_CH0_DQ1_A": [
+        [
+          "U1000.T2",
+          "U3800.C2"
+        ]
+      ],
+      "DDR_CH0_DQ1_B": [
+        [
+          "U1000.J2",
+          "U3800.Y2"
+        ]
+      ],
+      "DDR_CH0_DQ2_A": [
+        [
+          "U1000.T1",
+          "U3800.E2"
+        ]
+      ],
+      "DDR_CH0_DQ2_B": [
+        [
+          "U1000.J1",
+          "U3800.V2"
+        ]
+      ],
+      "DDR_CH0_DQ3_A": [
+        [
+          "U1000.R2",
+          "U3800.F2"
+        ]
+      ],
+      "DDR_CH0_DQ3_B": [
+        [
+          "U1000.K2",
+          "U3800.U2"
+        ]
+      ],
+      "DDR_CH0_DQ4_A": [
+        [
+          "U1000.W1",
+          "U3800.F4"
+        ]
+      ],
+      "DDR_CH0_DQ4_B": [
+        [
+          "U1000.F1",
+          "U3800.U4"
+        ]
+      ],
+      "DDR_CH0_DQ5_A": [
+        [
+          "U1000.V2",
+          "U3800.E4"
+        ]
+      ],
+      "DDR_CH0_DQ5_B": [
+        [
+          "U1000.G2",
+          "U3800.V4"
+        ]
+      ],
+      "DDR_CH0_DQ6_A": [
+        [
+          "U1000.V1",
+          "U3800.C4"
+        ]
+      ],
+      "DDR_CH0_DQ6_B": [
+        [
+          "U1000.G1",
+          "U3800.Y4"
+        ]
+      ],
+      "DDR_CH0_DQ7_A": [
+        [
+          "U1000.U2",
+          "U3800.B4"
+        ]
+      ],
+      "DDR_CH0_DQ7_B": [
+        [
+          "U1000.H2",
+          "U3800.AA4"
+        ]
+      ],
+      "DDR_CH0_DQ8_A": [
+        [
+          "U1000.AB2",
+          "U3800.B11"
+        ]
+      ],
+      "DDR_CH0_DQ8_B": [
+        [
+          "U1000.D2",
+          "U3800.AA11"
+        ]
+      ],
+      "DDR_CH0_DQ9_A": [
+        [
+          "U1000.AB1",
+          "U3800.C11"
+        ]
+      ],
+      "DDR_CH0_DQ9_B": [
+        [
+          "U1000.C1",
+          "U3800.Y11"
+        ]
+      ],
+      "DDR_CH0_DQS0N_A": [
+        [
+          "U1000.U4",
+          "U3800.E3"
+        ]
+      ],
+      "DDR_CH0_DQS0N_B": [
+        [
+          "U1000.J7",
+          "U3800.V3"
+        ]
+      ],
+      "DDR_CH0_DQS0P_A": [
+        [
+          "U1000.U5",
+          "U3800.D3"
+        ]
+      ],
+      "DDR_CH0_DQS0P_B": [
+        [
+          "U1000.J8",
+          "U3800.W3"
+        ]
+      ],
+      "DDR_CH0_DQS1N_A": [
+        [
+          "U1000.AA4",
+          "U3800.E10"
+        ]
+      ],
+      "DDR_CH0_DQS1N_B": [
+        [
+          "U1000.F4",
+          "U3800.V10"
+        ]
+      ],
+      "DDR_CH0_DQS1P_A": [
+        [
+          "U1000.AA5",
+          "U3800.D10"
+        ]
+      ],
+      "DDR_CH0_DQS1P_B": [
+        [
+          "U1000.F5",
+          "U3800.W10"
+        ]
+      ],
+      "DDR_CH0_LP4/4X_CS0_A": [
+        [
+          "U1000.R6",
+          "U3800.H4"
+        ]
+      ],
+      "DDR_CH0_LP4/4X_CS0_B": [
+        [
+          "U1000.L7",
+          "U3800.R4"
+        ]
+      ],
+      "DDR_CH0_LP4/4X_CS1_A": [
+        [
+          "U1000.R7",
+          "U3800.H3"
+        ]
+      ],
+      "DDR_CH0_LP4/4X_CS1_B": [
+        [
+          "U1000.L8",
+          "U3800.R3"
+        ]
+      ],
+      "DDR_CH1_A0_C": [
+        [
+          "U1000.G12",
+          "U3801.H2"
+        ]
+      ],
+      "DDR_CH1_A0_D": [
+        [
+          "U1000.H15",
+          "U3801.R2"
+        ]
+      ],
+      "DDR_CH1_A1_C": [
+        [
+          "U1000.F12",
+          "U3801.J2"
+        ]
+      ],
+      "DDR_CH1_A1_D": [
+        [
+          "U1000.G14",
+          "U3801.P2"
+        ]
+      ],
+      "DDR_CH1_A2_C": [
+        [
+          "U1000.E13",
+          "U3801.H9"
+        ]
+      ],
+      "DDR_CH1_A2_D": [
+        [
+          "U1000.G13",
+          "U3801.R9"
+        ]
+      ],
+      "DDR_CH1_A3_C": [
+        [
+          "U1000.D13",
+          "U3801.H10"
+        ]
+      ],
+      "DDR_CH1_A3_D": [
+        [
+          "U1000.E14",
+          "U3801.R10"
+        ]
+      ],
+      "DDR_CH1_A4_C": [
+        [
+          "U1000.A10",
+          "U3801.H11"
+        ]
+      ],
+      "DDR_CH1_A4_D": [
+        [
+          "U1000.A15",
+          "U3801.R11"
+        ]
+      ],
+      "DDR_CH1_A5_C": [
+        [
+          "U1000.B11",
+          "U3801.J11"
+        ]
+      ],
+      "DDR_CH1_A5_D": [
+        [
+          "U1000.B14",
+          "U3801.P11"
+        ]
+      ],
+      "DDR_CH1_CLKN_C": [
+        [
+          "U1000.A12",
+          "U3801.J9"
+        ]
+      ],
+      "DDR_CH1_CLKN_D": [
+        [
+          "U1000.A13",
+          "U3801.P9"
+        ]
+      ],
+      "DDR_CH1_CLKP_C": [
+        [
+          "U1000.B12",
+          "U3801.J8"
+        ]
+      ],
+      "DDR_CH1_CLKP_D": [
+        [
+          "U1000.B13",
+          "U3801.P8"
+        ]
+      ],
+      "DDR_CH1_DM0_C": [
+        [
+          "U1000.F8",
+          "U3801.C3"
+        ]
+      ],
+      "DDR_CH1_DM0_D": [
+        [
+          "U1000.D20",
+          "U3801.Y3"
+        ]
+      ],
+      "DDR_CH1_DM1_C": [
+        [
+          "U1000.D4",
+          "U3801.C10"
+        ]
+      ],
+      "DDR_CH1_DM1_D": [
+        [
+          "U1000.D22",
+          "U3801.Y10"
+        ]
+      ],
+      "DDR_CH1_DQ0_C": [
+        [
+          "U1000.A8",
+          "U3801.B2"
+        ]
+      ],
+      "DDR_CH1_DQ0_D": [
+        [
+          "U1000.A17",
+          "U3801.AA2"
+        ]
+      ],
+      "DDR_CH1_DQ10_C": [
+        [
+          "U1000.A2",
+          "U3801.E11"
+        ]
+      ],
+      "DDR_CH1_DQ10_D": [
+        [
+          "U1000.A23",
+          "U3801.V11"
+        ]
+      ],
+      "DDR_CH1_DQ11_C": [
+        [
+          "U1000.B2",
+          "U3801.F11"
+        ]
+      ],
+      "DDR_CH1_DQ11_D": [
+        [
+          "U1000.B23",
+          "U3801.U11"
+        ]
+      ],
+      "DDR_CH1_DQ12_C": [
+        [
+          "U1000.A5",
+          "U3801.F9"
+        ]
+      ],
+      "DDR_CH1_DQ12_D": [
+        [
+          "U1000.A20",
+          "U3801.U9"
+        ]
+      ],
+      "DDR_CH1_DQ13_C": [
+        [
+          "U1000.B5",
+          "U3801.E9"
+        ]
+      ],
+      "DDR_CH1_DQ13_D": [
+        [
+          "U1000.B20",
+          "U3801.V9"
+        ]
+      ],
+      "DDR_CH1_DQ14_C": [
+        [
+          "U1000.A4",
+          "U3801.C9"
+        ]
+      ],
+      "DDR_CH1_DQ14_D": [
+        [
+          "U1000.A21",
+          "U3801.Y9"
+        ]
+      ],
+      "DDR_CH1_DQ15_C": [
+        [
+          "U1000.B4",
+          "U3801.B9"
+        ]
+      ],
+      "DDR_CH1_DQ15_D": [
+        [
+          "U1000.B21",
+          "U3801.AA9"
+        ]
+      ],
+      "DDR_CH1_DQ1_C": [
+        [
+          "U1000.B9",
+          "U3801.C2"
+        ]
+      ],
+      "DDR_CH1_DQ1_D": [
+        [
+          "U1000.B16",
+          "U3801.Y2"
+        ]
+      ],
+      "DDR_CH1_DQ2_C": [
+        [
+          "U1000.A9",
+          "U3801.E2"
+        ]
+      ],
+      "DDR_CH1_DQ2_D": [
+        [
+          "U1000.A16",
+          "U3801.V2"
+        ]
+      ],
+      "DDR_CH1_DQ3_C": [
+        [
+          "U1000.B10",
+          "U3801.F2"
+        ]
+      ],
+      "DDR_CH1_DQ3_D": [
+        [
+          "U1000.B15",
+          "U3801.U2"
+        ]
+      ],
+      "DDR_CH1_DQ4_C": [
+        [
+          "U1000.A6",
+          "U3801.F4"
+        ]
+      ],
+      "DDR_CH1_DQ4_D": [
+        [
+          "U1000.A19",
+          "U3801.U4"
+        ]
+      ],
+      "DDR_CH1_DQ5_C": [
+        [
+          "U1000.B7",
+          "U3801.E4"
+        ]
+      ],
+      "DDR_CH1_DQ5_D": [
+        [
+          "U1000.B18",
+          "U3801.V4"
+        ]
+      ],
+      "DDR_CH1_DQ6_C": [
+        [
+          "U1000.A7",
+          "U3801.C4"
+        ]
+      ],
+      "DDR_CH1_DQ6_D": [
+        [
+          "U1000.A18",
+          "U3801.Y4"
+        ]
+      ],
+      "DDR_CH1_DQ7_C": [
+        [
+          "U1000.B8",
+          "U3801.B4"
+        ]
+      ],
+      "DDR_CH1_DQ7_D": [
+        [
+          "U1000.B17",
+          "U3801.AA4"
+        ]
+      ],
+      "DDR_CH1_DQ8_C": [
+        [
+          "U1000.A3",
+          "U3801.B11"
+        ]
+      ],
+      "DDR_CH1_DQ8_D": [
+        [
+          "U1000.A22",
+          "U3801.AA11"
+        ]
+      ],
+      "DDR_CH1_DQ9_C": [
+        [
+          "U1000.B3",
+          "U3801.C11"
+        ]
+      ],
+      "DDR_CH1_DQ9_D": [
+        [
+          "U1000.B22",
+          "U3801.Y11"
+        ]
+      ],
+      "DDR_CH1_DQS0N_C": [
+        [
+          "U1000.D9",
+          "U3801.E3"
+        ]
+      ],
+      "DDR_CH1_DQS0N_D": [
+        [
+          "U1000.G16",
+          "U3801.V3"
+        ]
+      ],
+      "DDR_CH1_DQS0P_C": [
+        [
+          "U1000.E9",
+          "U3801.D3"
+        ]
+      ],
+      "DDR_CH1_DQS0P_D": [
+        [
+          "U1000.H16",
+          "U3801.W3"
+        ]
+      ],
+      "DDR_CH1_DQS1N_C": [
+        [
+          "U1000.D5",
+          "U3801.E10"
+        ]
+      ],
+      "DDR_CH1_DQS1N_D": [
+        [
+          "U1000.E21",
+          "U3801.V10"
+        ]
+      ],
+      "DDR_CH1_DQS1P_C": [
+        [
+          "U1000.E5",
+          "U3801.D10"
+        ]
+      ],
+      "DDR_CH1_DQS1P_D": [
+        [
+          "U1000.D21",
+          "U3801.W10"
+        ]
+      ],
+      "DDR_CH1_LP4/4X_CS0_C": [
+        [
+          "U1000.G11",
+          "U3801.H4"
+        ]
+      ],
+      "DDR_CH1_LP4/4X_CS0_D": [
+        [
+          "U1000.E19",
+          "U3801.R4"
+        ]
+      ],
+      "DDR_CH1_LP4/4X_CS1_C": [
+        [
+          "U1000.H11",
+          "U3801.H3"
+        ]
+      ],
+      "DDR_CH1_LP4/4X_CS1_D": [
+        [
+          "U1000.D19",
+          "U3801.R3"
+        ]
+      ],
+      "DDR_RESET": [
+        [
+          "U1000.T4",
+          "U3800.T11",
+          "U3801.T11"
+        ]
+      ]
+    },
+    "rails": {
+      "(0.75-0.85V)": {
+        "scoped_pads": 0,
+        "schematic_scoped_pads": 2,
+        "scoped_not_found": [
+          "U1000.L15",
+          "U1000.N12"
+        ],
+        "scoped_sizes": [],
+        "physical_groups": []
+      },
+      "FLEX_STAGE_RK_1V8_PMU_DDR_S3": {
+        "scoped_pads": 0,
+        "schematic_scoped_pads": 0,
+        "scoped_not_found": [],
+        "scoped_sizes": [],
+        "physical_groups": [
+          1,
+          1
+        ]
+      },
+      "FLEX_STAGE_RK_VDD2_DDR_S3": {
+        "scoped_pads": 0,
+        "schematic_scoped_pads": 0,
+        "scoped_not_found": [],
+        "scoped_sizes": [],
+        "physical_groups": [
+          1
+        ]
+      },
+      "FLEX_STAGE_RK_VDDQ_DDR": {
+        "scoped_pads": 0,
+        "schematic_scoped_pads": 0,
+        "scoped_not_found": [],
+        "scoped_sizes": [],
+        "physical_groups": [
+          1
+        ]
+      },
+      "FLEX_STAGE_RK_VDD_DDR_S0": {
+        "scoped_pads": 0,
+        "schematic_scoped_pads": 0,
+        "scoped_not_found": [],
+        "scoped_sizes": [],
+        "physical_groups": [
+          1
+        ]
+      },
+      "GND": {
+        "scoped_pads": 538,
+        "schematic_scoped_pads": 538,
+        "scoped_not_found": [],
+        "scoped_sizes": [
+          538
+        ],
+        "physical_groups": [
+          967
+        ]
+      },
+      "VCC1V8_PMU_DDR_S3": {
+        "scoped_pads": 18,
+        "schematic_scoped_pads": 18,
+        "scoped_not_found": [],
+        "scoped_sizes": [
+          16,
+          2
+        ],
+        "physical_groups": [
+          [
+            "C3800.1",
+            "C3801.1",
+            "C3802.1",
+            "C3803.1",
+            "C3804.1",
+            "C3805.1",
+            "C3806.1",
+            "C3807.1",
+            "C3808.1",
+            "C3845.1",
+            "C3846.1",
+            "C3847.1",
+            "C3848.1",
+            "C3849.1",
+            "C3850.1",
+            "C3851.1",
+            "C3852.1",
+            "C3853.1",
+            "R2210.1",
+            "R2211.1",
+            "U3800.F1",
+            "U3800.F12",
+            "U3800.G4",
+            "U3800.G9",
+            "U3800.T4",
+            "U3800.T9",
+            "U3800.U1",
+            "U3800.U12",
+            "U3801.F1",
+            "U3801.F12",
+            "U3801.G4",
+            "U3801.G9",
+            "U3801.T4",
+            "U3801.T9",
+            "U3801.U1",
+            "U3801.U12"
+          ],
+          [
+            "C1107.1",
+            "C1112.1",
+            "U1000.N28",
+            "U1000.R27"
+          ]
+        ]
+      },
+      "VCCA_1V8_S0": {
+        "scoped_pads": 13,
+        "schematic_scoped_pads": 13,
+        "scoped_not_found": [],
+        "scoped_sizes": [
+          13
+        ],
+        "physical_groups": [
+          33,
+          1,
+          1,
+          1
+        ]
+      },
+      "VCCA_3V3_S0": {
+        "scoped_pads": 3,
+        "schematic_scoped_pads": 3,
+        "scoped_not_found": [],
+        "scoped_sizes": [
+          2,
+          1
+        ],
+        "physical_groups": [
+          4,
+          2,
+          2
+        ]
+      },
+      "VCCIO_SD_S0": {
+        "scoped_pads": 1,
+        "schematic_scoped_pads": 1,
+        "scoped_not_found": [],
+        "scoped_sizes": [
+          1
+        ],
+        "physical_groups": [
+          4
+        ]
+      },
+      "VCC_1V8_S0": {
+        "scoped_pads": 15,
+        "schematic_scoped_pads": 15,
+        "scoped_not_found": [],
+        "scoped_sizes": [
+          8,
+          7
+        ],
+        "physical_groups": [
+          18,
+          17
+        ]
+      },
+      "VCC_1V8_S3": {
+        "scoped_pads": 1,
+        "schematic_scoped_pads": 1,
+        "scoped_not_found": [],
+        "scoped_sizes": [
+          1
+        ],
+        "physical_groups": [
+          [
+            "C4000.1",
+            "C4001.1",
+            "C4002.1",
+            "C4003.1",
+            "C4004.1",
+            "C4300.1",
+            "C4301.1",
+            "R4000.1",
+            "R4001.1",
+            "R4002.1",
+            "R4301.1",
+            "U4000.C6",
+            "U4000.M4",
+            "U4000.N4",
+            "U4000.P3",
+            "U4000.P5",
+            "U4300.8"
+          ],
+          [
+            "C2246.1",
+            "C2247.1",
+            "L2208.1",
+            "R2211.2",
+            "U2200.25"
+          ],
+          [
+            "C1300.1",
+            "U1000.V26"
+          ],
+          [
+            "R2214.1"
+          ],
+          [
+            "R2215.1"
+          ],
+          [
+            "R4300.1"
+          ]
+        ]
+      },
+      "VCC_1V8_S3_PLDO6": {
+        "scoped_pads": 0,
+        "schematic_scoped_pads": 0,
+        "scoped_not_found": [],
+        "scoped_sizes": [],
+        "physical_groups": [
+          [
+            "C2256.1",
+            "R2210.2",
+            "U2200.20"
+          ]
+        ]
+      },
+      "VCC_3V3_S0": {
+        "scoped_pads": 2,
+        "schematic_scoped_pads": 2,
+        "scoped_not_found": [],
+        "scoped_sizes": [
+          1,
+          1
+        ],
+        "physical_groups": [
+          2,
+          2
+        ]
+      },
+      "VDD2_DDR_S3": {
+        "scoped_pads": 48,
+        "schematic_scoped_pads": 48,
+        "scoped_not_found": [],
+        "scoped_sizes": [
+          48
+        ],
+        "physical_groups": [
+          [
+            "C2213.1",
+            "C2214.1",
+            "C2215.1",
+            "C2216.1",
+            "C3809.1",
+            "C3810.1",
+            "C3811.1",
+            "C3812.1",
+            "C3813.1",
+            "C3814.1",
+            "C3815.1",
+            "C3816.1",
+            "C3817.1",
+            "C3818.1",
+            "C3819.1",
+            "C3820.1",
+            "C3821.1",
+            "C3822.1",
+            "C3823.1",
+            "C3854.1",
+            "C3855.1",
+            "C3856.1",
+            "C3857.1",
+            "C3858.1",
+            "C3859.1",
+            "C3860.1",
+            "C3861.1",
+            "C3862.1",
+            "C3863.1",
+            "C3864.1",
+            "C3865.1",
+            "C3866.1",
+            "C3867.1",
+            "C3868.1",
+            "L2202.1",
+            "R1205.2",
+            "R2202.1",
+            "R3806.1",
+            "R3807.2",
+            "R3811.2",
+            "R3816.1",
+            "R3817.2",
+            "U2200.30",
+            "U3800.A4",
+            "U3800.A9",
+            "U3800.AB4",
+            "U3800.AB9",
+            "U3800.F5",
+            "U3800.F8",
+            "U3800.H1",
+            "U3800.H12",
+            "U3800.H5",
+            "U3800.H8",
+            "U3800.K1",
+            "U3800.K10",
+            "U3800.K12",
+            "U3800.K3",
+            "U3800.N1",
+            "U3800.N10",
+            "U3800.N12",
+            "U3800.N3",
+            "U3800.R1",
+            "U3800.R12",
+            "U3800.R5",
+            "U3800.R8",
+            "U3800.U5",
+            "U3800.U8",
+            "U3801.A4",
+            "U3801.A9",
+            "U3801.AB4",
+            "U3801.AB9",
+            "U3801.F5",
+            "U3801.F8",
+            "U3801.H1",
+            "U3801.H12",
+            "U3801.H5",
+            "U3801.H8",
+            "U3801.K1",
+            "U3801.K10",
+            "U3801.K12",
+            "U3801.K3",
+            "U3801.N1",
+            "U3801.N10",
+            "U3801.N12",
+            "U3801.N3",
+            "U3801.R1",
+            "U3801.R12",
+            "U3801.R5",
+            "U3801.R8",
+            "U3801.U5",
+            "U3801.U8"
+          ]
+        ]
+      },
+      "VDDA_0V75_S0": {
+        "scoped_pads": 6,
+        "schematic_scoped_pads": 6,
+        "scoped_not_found": [],
+        "scoped_sizes": [
+          6
+        ],
+        "physical_groups": [
+          15
+        ]
+      },
+      "VDDA_0V85_S0": {
+        "scoped_pads": 7,
+        "schematic_scoped_pads": 7,
+        "scoped_not_found": [],
+        "scoped_sizes": [
+          4,
+          3
+        ],
+        "physical_groups": [
+          10,
+          6
+        ]
+      },
+      "VDDA_1V2_S0": {
+        "scoped_pads": 2,
+        "schematic_scoped_pads": 2,
+        "scoped_not_found": [],
+        "scoped_sizes": [
+          2
+        ],
+        "physical_groups": [
+          6
+        ]
+      },
+      "VDDQ_DDR": {
+        "scoped_pads": 40,
+        "schematic_scoped_pads": 40,
+        "scoped_not_found": [],
+        "scoped_sizes": [
+          40
+        ],
+        "physical_groups": [
+          [
+            "C3824.1",
+            "C3825.1",
+            "C3826.1",
+            "C3827.1",
+            "C3828.1",
+            "C3829.1",
+            "C3830.1",
+            "C3831.1",
+            "C3832.1",
+            "C3833.1",
+            "C3834.1",
+            "C3835.1",
+            "C3836.1",
+            "C3837.1",
+            "C3838.1",
+            "C3839.1",
+            "C3840.1",
+            "C3841.1",
+            "C3842.1",
+            "C3869.1",
+            "C3870.1",
+            "C3871.1",
+            "C3872.1",
+            "C3873.1",
+            "C3874.1",
+            "C3875.1",
+            "C3876.1",
+            "C3877.1",
+            "C3878.1",
+            "C3879.1",
+            "C3880.1",
+            "C3881.1",
+            "C3882.1",
+            "C3884.1",
+            "C3885.1",
+            "C3886.1",
+            "C3887.1",
+            "R3808.1",
+            "R3809.1",
+            "R3810.1",
+            "R3811.1",
+            "R3818.1",
+            "R3819.1",
+            "U3800.AA10",
+            "U3800.AA3",
+            "U3800.AA5",
+            "U3800.AA8",
+            "U3800.B10",
+            "U3800.B3",
+            "U3800.B5",
+            "U3800.B8",
+            "U3800.D1",
+            "U3800.D12",
+            "U3800.D5",
+            "U3800.D8",
+            "U3800.F10",
+            "U3800.F3",
+            "U3800.U10",
+            "U3800.U3",
+            "U3800.W1",
+            "U3800.W12",
+            "U3800.W5",
+            "U3800.W8",
+            "U3801.AA10",
+            "U3801.AA3",
+            "U3801.AA5",
+            "U3801.AA8",
+            "U3801.B10",
+            "U3801.B3",
+            "U3801.B5",
+            "U3801.B8",
+            "U3801.D1",
+            "U3801.D12",
+            "U3801.D5",
+            "U3801.D8",
+            "U3801.F10",
+            "U3801.F3",
+            "U3801.U10",
+            "U3801.U3",
+            "U3801.W1",
+            "U3801.W12",
+            "U3801.W5",
+            "U3801.W8"
+          ],
+          [
+            "C3883.1"
+          ]
+        ]
+      },
+      "VDDQ_DDR_CKE_S3": {
+        "scoped_pads": 2,
+        "schematic_scoped_pads": 2,
+        "scoped_not_found": [],
+        "scoped_sizes": [
+          2
+        ],
+        "physical_groups": [
+          5
+        ]
+      },
+      "VDDQ_DDR_CK_S0": {
+        "scoped_pads": 2,
+        "schematic_scoped_pads": 2,
+        "scoped_not_found": [],
+        "scoped_sizes": [
+          2
+        ],
+        "physical_groups": [
+          5,
+          1
+        ]
+      },
+      "VDDQ_DDR_S0": {
+        "scoped_pads": 10,
+        "schematic_scoped_pads": 10,
+        "scoped_not_found": [],
+        "scoped_sizes": [
+          10
+        ],
+        "physical_groups": [
+          [
+            "C1200.1",
+            "C1201.1",
+            "C1202.1",
+            "C1203.1",
+            "C1204.1",
+            "C1205.1",
+            "C1207.1",
+            "C1208.1",
+            "C1209.1",
+            "C1210.1",
+            "C1211.1",
+            "C1212.1",
+            "C2224.1",
+            "C2225.1",
+            "C2226.1",
+            "C2233.1",
+            "L2204.1",
+            "R1200.2",
+            "R1201.2",
+            "R1202.2",
+            "R1203.2",
+            "R1204.2",
+            "R2207.1",
+            "R3808.2",
+            "U1000.K11",
+            "U1000.K12",
+            "U1000.K13",
+            "U1000.K14",
+            "U1000.K15",
+            "U1000.M10",
+            "U1000.N10",
+            "U1000.P10",
+            "U1000.R10",
+            "U1000.T10",
+            "U2200.67"
+          ]
+        ]
+      },
+      "VDD_0V75_S0": {
+        "scoped_pads": 8,
+        "schematic_scoped_pads": 8,
+        "scoped_not_found": [],
+        "scoped_sizes": [
+          5,
+          3
+        ],
+        "physical_groups": [
+          12,
+          11
+        ]
+      },
+      "VDD_CPU_BIG0_S0": {
+        "scoped_pads": 12,
+        "schematic_scoped_pads": 12,
+        "scoped_not_found": [],
+        "scoped_sizes": [
+          12
+        ],
+        "physical_groups": [
+          31,
+          1,
+          1,
+          1
+        ]
+      },
+      "VDD_CPU_BIG1_MEM_S0": {
+        "scoped_pads": 2,
+        "schematic_scoped_pads": 2,
+        "scoped_not_found": [],
+        "scoped_sizes": [
+          2
+        ],
+        "physical_groups": [
+          6
+        ]
+      },
+      "VDD_CPU_BIG1_S0": {
+        "scoped_pads": 10,
+        "schematic_scoped_pads": 10,
+        "scoped_not_found": [],
+        "scoped_sizes": [
+          10
+        ],
+        "physical_groups": [
+          29,
+          1,
+          1,
+          1
+        ]
+      },
+      "VDD_CPU_LIT_S0": {
+        "scoped_pads": 10,
+        "schematic_scoped_pads": 10,
+        "scoped_not_found": [],
+        "scoped_sizes": [
+          10
+        ],
+        "physical_groups": [
+          26,
+          1,
+          1,
+          1
+        ]
+      },
+      "VDD_DDR_S0": {
+        "scoped_pads": 12,
+        "schematic_scoped_pads": 12,
+        "scoped_not_found": [],
+        "scoped_sizes": [
+          12
+        ],
+        "physical_groups": [
+          [
+            "C1220.1",
+            "C1221.1",
+            "C1223.1",
+            "C1224.1",
+            "C1225.1",
+            "C1226.1",
+            "C1227.1",
+            "C1228.1",
+            "C1229.1",
+            "C1231.1",
+            "C2202.1",
+            "C2203.1",
+            "C2204.1",
+            "C2205.1",
+            "C2205.2",
+            "L2200.1",
+            "R2200.1",
+            "R2200.2",
+            "U1000.L11",
+            "U1000.L12",
+            "U1000.L13",
+            "U1000.L14",
+            "U1000.L17",
+            "U1000.L18",
+            "U1000.N13",
+            "U1000.P12",
+            "U1000.P13",
+            "U1000.R12",
+            "U1000.T12",
+            "U1000.U11",
+            "U2200.46"
+          ]
+        ]
+      },
+      "VDD_GPU_S0": {
+        "scoped_pads": 14,
+        "schematic_scoped_pads": 14,
+        "scoped_not_found": [],
+        "scoped_sizes": [
+          14
+        ],
+        "physical_groups": [
+          31,
+          1,
+          1,
+          1
+        ]
+      },
+      "VDD_LOG_S0": {
+        "scoped_pads": 10,
+        "schematic_scoped_pads": 10,
+        "scoped_not_found": [],
+        "scoped_sizes": [
+          10
+        ],
+        "physical_groups": [
+          24,
+          3,
+          1,
+          1
+        ]
+      },
+      "VDD_NPU_S0": {
+        "scoped_pads": 9,
+        "schematic_scoped_pads": 9,
+        "scoped_not_found": [],
+        "scoped_sizes": [
+          9
+        ],
+        "physical_groups": [
+          25,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "VDD_VDENC_S0": {
+        "scoped_pads": 8,
+        "schematic_scoped_pads": 8,
+        "scoped_not_found": [],
+        "scoped_sizes": [
+          8
+        ],
+        "physical_groups": [
+          24,
+          1,
+          1
+        ]
+      }
+    }
+  },
+  {
+    "board": "E:\\PCB_DESIGN\\FlexPassport_Master_Engineering_Rev02_Core_Recovery_TRIAL\\reference-first-geometry\\ddr-power-refill-trial\\RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230.kicad_pcb",
+    "sha256": "207f20222f50dddc2e6ebf76b75033c1b1343ba9acc542b1f03a9adb1a931ed4",
+    "thickness_mm": 1.6,
+    "has_embedded_stackup": false,
+    "copper_layers": 8,
+    "positions": {
+      "U3801": [
+        "(4730496, 23424896)",
+        -90.0
+      ],
+      "U1000": [
+        "(0, 0)",
+        180.0
+      ],
+      "U3800": [
+        "(23424896, 2749296)",
+        0.0
+      ]
+    },
+    "signal_geometry_count": 4435,
+    "signal_geometry_sha256": "88f4dc743f26db8ef36681c5f131465d5bf8049ae05fcd67bbf5601091e46b9a",
+    "signal_complete": 129,
+    "signal_groups": {
+      "DDR_CH0_A0_A": [
+        [
+          "U1000.T7",
+          "U3800.H2"
+        ]
+      ],
+      "DDR_CH0_A0_B": [
+        [
+          "U1000.M8",
+          "U3800.R2"
+        ]
+      ],
+      "DDR_CH0_A1_A": [
+        [
+          "U1000.T8",
+          "U3800.J2"
+        ]
+      ],
+      "DDR_CH0_A1_B": [
+        [
+          "U1000.M5",
+          "U3800.P2"
+        ]
+      ],
+      "DDR_CH0_A2_A": [
+        [
+          "U1000.P4",
+          "U3800.H9"
+        ]
+      ],
+      "DDR_CH0_A2_B": [
+        [
+          "U1000.N5",
+          "U3800.R9"
+        ]
+      ],
+      "DDR_CH0_A3_A": [
+        [
+          "U1000.P5",
+          "U3800.H10"
+        ]
+      ],
+      "DDR_CH0_A3_B": [
+        [
+          "U1000.N4",
+          "U3800.R10"
+        ]
+      ],
+      "DDR_CH0_A4_A": [
+        [
+          "U1000.R1",
+          "U3800.H11"
+        ]
+      ],
+      "DDR_CH0_A4_B": [
+        [
+          "U1000.K1",
+          "U3800.R11"
+        ]
+      ],
+      "DDR_CH0_A5_A": [
+        [
+          "U1000.P2",
+          "U3800.J11"
+        ]
+      ],
+      "DDR_CH0_A5_B": [
+        [
+          "U1000.L2",
+          "U3800.P11"
+        ]
+      ],
+      "DDR_CH0_CLKN_A": [
+        [
+          "U1000.N1",
+          "U3800.J9"
+        ]
+      ],
+      "DDR_CH0_CLKN_B": [
+        [
+          "U1000.M1",
+          "U3800.P9"
+        ]
+      ],
+      "DDR_CH0_CLKP_A": [
+        [
+          "U1000.N2",
+          "U3800.J8"
+        ]
+      ],
+      "DDR_CH0_CLKP_B": [
+        [
+          "U1000.M2",
+          "U3800.P8"
+        ]
+      ],
+      "DDR_CH0_DM0_A": [
+        [
+          "U1000.Y4",
+          "U3800.C3"
+        ]
+      ],
+      "DDR_CH0_DM0_B": [
+        [
+          "U1000.G4",
+          "U3800.Y3"
+        ]
+      ],
+      "DDR_CH0_DM1_A": [
+        [
+          "U1000.AB4",
+          "U3800.C10"
+        ]
+      ],
+      "DDR_CH0_DM1_B": [
+        [
+          "U1000.E4",
+          "U3800.Y10"
+        ]
+      ],
+      "DDR_CH0_DQ0_A": [
+        [
+          "U1000.U1",
+          "U3800.B2"
+        ]
+      ],
+      "DDR_CH0_DQ0_B": [
+        [
+          "U1000.H1",
+          "U3800.AA2"
+        ]
+      ],
+      "DDR_CH0_DQ10_A": [
+        [
+          "U1000.AC1",
+          "U3800.E11"
+        ]
+      ],
+      "DDR_CH0_DQ10_B": [
+        [
+          "U1000.C2",
+          "U3800.V11"
+        ]
+      ],
+      "DDR_CH0_DQ11_A": [
+        [
+          "U1000.AC2",
+          "U3800.F11"
+        ]
+      ],
+      "DDR_CH0_DQ11_B": [
+        [
+          "U1000.B1",
+          "U3800.U11"
+        ]
+      ],
+      "DDR_CH0_DQ12_A": [
+        [
+          "U1000.Y1",
+          "U3800.F9"
+        ]
+      ],
+      "DDR_CH0_DQ12_B": [
+        [
+          "U1000.F2",
+          "U3800.U9"
+        ]
+      ],
+      "DDR_CH0_DQ13_A": [
+        [
+          "U1000.Y2",
+          "U3800.E9"
+        ]
+      ],
+      "DDR_CH0_DQ13_B": [
+        [
+          "U1000.E1",
+          "U3800.V9"
+        ]
+      ],
+      "DDR_CH0_DQ14_A": [
+        [
+          "U1000.AA1",
+          "U3800.C9"
+        ]
+      ],
+      "DDR_CH0_DQ14_B": [
+        [
+          "U1000.E2",
+          "U3800.Y9"
+        ]
+      ],
+      "DDR_CH0_DQ15_A": [
+        [
+          "U1000.AA2",
+          "U3800.B9"
+        ]
+      ],
+      "DDR_CH0_DQ15_B": [
+        [
+          "U1000.D1",
+          "U3800.AA9"
+        ]
+      ],
+      "DDR_CH0_DQ1_A": [
+        [
+          "U1000.T2",
+          "U3800.C2"
+        ]
+      ],
+      "DDR_CH0_DQ1_B": [
+        [
+          "U1000.J2",
+          "U3800.Y2"
+        ]
+      ],
+      "DDR_CH0_DQ2_A": [
+        [
+          "U1000.T1",
+          "U3800.E2"
+        ]
+      ],
+      "DDR_CH0_DQ2_B": [
+        [
+          "U1000.J1",
+          "U3800.V2"
+        ]
+      ],
+      "DDR_CH0_DQ3_A": [
+        [
+          "U1000.R2",
+          "U3800.F2"
+        ]
+      ],
+      "DDR_CH0_DQ3_B": [
+        [
+          "U1000.K2",
+          "U3800.U2"
+        ]
+      ],
+      "DDR_CH0_DQ4_A": [
+        [
+          "U1000.W1",
+          "U3800.F4"
+        ]
+      ],
+      "DDR_CH0_DQ4_B": [
+        [
+          "U1000.F1",
+          "U3800.U4"
+        ]
+      ],
+      "DDR_CH0_DQ5_A": [
+        [
+          "U1000.V2",
+          "U3800.E4"
+        ]
+      ],
+      "DDR_CH0_DQ5_B": [
+        [
+          "U1000.G2",
+          "U3800.V4"
+        ]
+      ],
+      "DDR_CH0_DQ6_A": [
+        [
+          "U1000.V1",
+          "U3800.C4"
+        ]
+      ],
+      "DDR_CH0_DQ6_B": [
+        [
+          "U1000.G1",
+          "U3800.Y4"
+        ]
+      ],
+      "DDR_CH0_DQ7_A": [
+        [
+          "U1000.U2",
+          "U3800.B4"
+        ]
+      ],
+      "DDR_CH0_DQ7_B": [
+        [
+          "U1000.H2",
+          "U3800.AA4"
+        ]
+      ],
+      "DDR_CH0_DQ8_A": [
+        [
+          "U1000.AB2",
+          "U3800.B11"
+        ]
+      ],
+      "DDR_CH0_DQ8_B": [
+        [
+          "U1000.D2",
+          "U3800.AA11"
+        ]
+      ],
+      "DDR_CH0_DQ9_A": [
+        [
+          "U1000.AB1",
+          "U3800.C11"
+        ]
+      ],
+      "DDR_CH0_DQ9_B": [
+        [
+          "U1000.C1",
+          "U3800.Y11"
+        ]
+      ],
+      "DDR_CH0_DQS0N_A": [
+        [
+          "U1000.U4",
+          "U3800.E3"
+        ]
+      ],
+      "DDR_CH0_DQS0N_B": [
+        [
+          "U1000.J7",
+          "U3800.V3"
+        ]
+      ],
+      "DDR_CH0_DQS0P_A": [
+        [
+          "U1000.U5",
+          "U3800.D3"
+        ]
+      ],
+      "DDR_CH0_DQS0P_B": [
+        [
+          "U1000.J8",
+          "U3800.W3"
+        ]
+      ],
+      "DDR_CH0_DQS1N_A": [
+        [
+          "U1000.AA4",
+          "U3800.E10"
+        ]
+      ],
+      "DDR_CH0_DQS1N_B": [
+        [
+          "U1000.F4",
+          "U3800.V10"
+        ]
+      ],
+      "DDR_CH0_DQS1P_A": [
+        [
+          "U1000.AA5",
+          "U3800.D10"
+        ]
+      ],
+      "DDR_CH0_DQS1P_B": [
+        [
+          "U1000.F5",
+          "U3800.W10"
+        ]
+      ],
+      "DDR_CH0_LP4/4X_CS0_A": [
+        [
+          "U1000.R6",
+          "U3800.H4"
+        ]
+      ],
+      "DDR_CH0_LP4/4X_CS0_B": [
+        [
+          "U1000.L7",
+          "U3800.R4"
+        ]
+      ],
+      "DDR_CH0_LP4/4X_CS1_A": [
+        [
+          "U1000.R7",
+          "U3800.H3"
+        ]
+      ],
+      "DDR_CH0_LP4/4X_CS1_B": [
+        [
+          "U1000.L8",
+          "U3800.R3"
+        ]
+      ],
+      "DDR_CH1_A0_C": [
+        [
+          "U1000.G12",
+          "U3801.H2"
+        ]
+      ],
+      "DDR_CH1_A0_D": [
+        [
+          "U1000.H15",
+          "U3801.R2"
+        ]
+      ],
+      "DDR_CH1_A1_C": [
+        [
+          "U1000.F12",
+          "U3801.J2"
+        ]
+      ],
+      "DDR_CH1_A1_D": [
+        [
+          "U1000.G14",
+          "U3801.P2"
+        ]
+      ],
+      "DDR_CH1_A2_C": [
+        [
+          "U1000.E13",
+          "U3801.H9"
+        ]
+      ],
+      "DDR_CH1_A2_D": [
+        [
+          "U1000.G13",
+          "U3801.R9"
+        ]
+      ],
+      "DDR_CH1_A3_C": [
+        [
+          "U1000.D13",
+          "U3801.H10"
+        ]
+      ],
+      "DDR_CH1_A3_D": [
+        [
+          "U1000.E14",
+          "U3801.R10"
+        ]
+      ],
+      "DDR_CH1_A4_C": [
+        [
+          "U1000.A10",
+          "U3801.H11"
+        ]
+      ],
+      "DDR_CH1_A4_D": [
+        [
+          "U1000.A15",
+          "U3801.R11"
+        ]
+      ],
+      "DDR_CH1_A5_C": [
+        [
+          "U1000.B11",
+          "U3801.J11"
+        ]
+      ],
+      "DDR_CH1_A5_D": [
+        [
+          "U1000.B14",
+          "U3801.P11"
+        ]
+      ],
+      "DDR_CH1_CLKN_C": [
+        [
+          "U1000.A12",
+          "U3801.J9"
+        ]
+      ],
+      "DDR_CH1_CLKN_D": [
+        [
+          "U1000.A13",
+          "U3801.P9"
+        ]
+      ],
+      "DDR_CH1_CLKP_C": [
+        [
+          "U1000.B12",
+          "U3801.J8"
+        ]
+      ],
+      "DDR_CH1_CLKP_D": [
+        [
+          "U1000.B13",
+          "U3801.P8"
+        ]
+      ],
+      "DDR_CH1_DM0_C": [
+        [
+          "U1000.F8",
+          "U3801.C3"
+        ]
+      ],
+      "DDR_CH1_DM0_D": [
+        [
+          "U1000.D20",
+          "U3801.Y3"
+        ]
+      ],
+      "DDR_CH1_DM1_C": [
+        [
+          "U1000.D4",
+          "U3801.C10"
+        ]
+      ],
+      "DDR_CH1_DM1_D": [
+        [
+          "U1000.D22",
+          "U3801.Y10"
+        ]
+      ],
+      "DDR_CH1_DQ0_C": [
+        [
+          "U1000.A8",
+          "U3801.B2"
+        ]
+      ],
+      "DDR_CH1_DQ0_D": [
+        [
+          "U1000.A17",
+          "U3801.AA2"
+        ]
+      ],
+      "DDR_CH1_DQ10_C": [
+        [
+          "U1000.A2",
+          "U3801.E11"
+        ]
+      ],
+      "DDR_CH1_DQ10_D": [
+        [
+          "U1000.A23",
+          "U3801.V11"
+        ]
+      ],
+      "DDR_CH1_DQ11_C": [
+        [
+          "U1000.B2",
+          "U3801.F11"
+        ]
+      ],
+      "DDR_CH1_DQ11_D": [
+        [
+          "U1000.B23",
+          "U3801.U11"
+        ]
+      ],
+      "DDR_CH1_DQ12_C": [
+        [
+          "U1000.A5",
+          "U3801.F9"
+        ]
+      ],
+      "DDR_CH1_DQ12_D": [
+        [
+          "U1000.A20",
+          "U3801.U9"
+        ]
+      ],
+      "DDR_CH1_DQ13_C": [
+        [
+          "U1000.B5",
+          "U3801.E9"
+        ]
+      ],
+      "DDR_CH1_DQ13_D": [
+        [
+          "U1000.B20",
+          "U3801.V9"
+        ]
+      ],
+      "DDR_CH1_DQ14_C": [
+        [
+          "U1000.A4",
+          "U3801.C9"
+        ]
+      ],
+      "DDR_CH1_DQ14_D": [
+        [
+          "U1000.A21",
+          "U3801.Y9"
+        ]
+      ],
+      "DDR_CH1_DQ15_C": [
+        [
+          "U1000.B4",
+          "U3801.B9"
+        ]
+      ],
+      "DDR_CH1_DQ15_D": [
+        [
+          "U1000.B21",
+          "U3801.AA9"
+        ]
+      ],
+      "DDR_CH1_DQ1_C": [
+        [
+          "U1000.B9",
+          "U3801.C2"
+        ]
+      ],
+      "DDR_CH1_DQ1_D": [
+        [
+          "U1000.B16",
+          "U3801.Y2"
+        ]
+      ],
+      "DDR_CH1_DQ2_C": [
+        [
+          "U1000.A9",
+          "U3801.E2"
+        ]
+      ],
+      "DDR_CH1_DQ2_D": [
+        [
+          "U1000.A16",
+          "U3801.V2"
+        ]
+      ],
+      "DDR_CH1_DQ3_C": [
+        [
+          "U1000.B10",
+          "U3801.F2"
+        ]
+      ],
+      "DDR_CH1_DQ3_D": [
+        [
+          "U1000.B15",
+          "U3801.U2"
+        ]
+      ],
+      "DDR_CH1_DQ4_C": [
+        [
+          "U1000.A6",
+          "U3801.F4"
+        ]
+      ],
+      "DDR_CH1_DQ4_D": [
+        [
+          "U1000.A19",
+          "U3801.U4"
+        ]
+      ],
+      "DDR_CH1_DQ5_C": [
+        [
+          "U1000.B7",
+          "U3801.E4"
+        ]
+      ],
+      "DDR_CH1_DQ5_D": [
+        [
+          "U1000.B18",
+          "U3801.V4"
+        ]
+      ],
+      "DDR_CH1_DQ6_C": [
+        [
+          "U1000.A7",
+          "U3801.C4"
+        ]
+      ],
+      "DDR_CH1_DQ6_D": [
+        [
+          "U1000.A18",
+          "U3801.Y4"
+        ]
+      ],
+      "DDR_CH1_DQ7_C": [
+        [
+          "U1000.B8",
+          "U3801.B4"
+        ]
+      ],
+      "DDR_CH1_DQ7_D": [
+        [
+          "U1000.B17",
+          "U3801.AA4"
+        ]
+      ],
+      "DDR_CH1_DQ8_C": [
+        [
+          "U1000.A3",
+          "U3801.B11"
+        ]
+      ],
+      "DDR_CH1_DQ8_D": [
+        [
+          "U1000.A22",
+          "U3801.AA11"
+        ]
+      ],
+      "DDR_CH1_DQ9_C": [
+        [
+          "U1000.B3",
+          "U3801.C11"
+        ]
+      ],
+      "DDR_CH1_DQ9_D": [
+        [
+          "U1000.B22",
+          "U3801.Y11"
+        ]
+      ],
+      "DDR_CH1_DQS0N_C": [
+        [
+          "U1000.D9",
+          "U3801.E3"
+        ]
+      ],
+      "DDR_CH1_DQS0N_D": [
+        [
+          "U1000.G16",
+          "U3801.V3"
+        ]
+      ],
+      "DDR_CH1_DQS0P_C": [
+        [
+          "U1000.E9",
+          "U3801.D3"
+        ]
+      ],
+      "DDR_CH1_DQS0P_D": [
+        [
+          "U1000.H16",
+          "U3801.W3"
+        ]
+      ],
+      "DDR_CH1_DQS1N_C": [
+        [
+          "U1000.D5",
+          "U3801.E10"
+        ]
+      ],
+      "DDR_CH1_DQS1N_D": [
+        [
+          "U1000.E21",
+          "U3801.V10"
+        ]
+      ],
+      "DDR_CH1_DQS1P_C": [
+        [
+          "U1000.E5",
+          "U3801.D10"
+        ]
+      ],
+      "DDR_CH1_DQS1P_D": [
+        [
+          "U1000.D21",
+          "U3801.W10"
+        ]
+      ],
+      "DDR_CH1_LP4/4X_CS0_C": [
+        [
+          "U1000.G11",
+          "U3801.H4"
+        ]
+      ],
+      "DDR_CH1_LP4/4X_CS0_D": [
+        [
+          "U1000.E19",
+          "U3801.R4"
+        ]
+      ],
+      "DDR_CH1_LP4/4X_CS1_C": [
+        [
+          "U1000.H11",
+          "U3801.H3"
+        ]
+      ],
+      "DDR_CH1_LP4/4X_CS1_D": [
+        [
+          "U1000.D19",
+          "U3801.R3"
+        ]
+      ],
+      "DDR_RESET": [
+        [
+          "U1000.T4",
+          "U3800.T11",
+          "U3801.T11"
+        ]
+      ]
+    },
+    "rails": {
+      "(0.75-0.85V)": {
+        "scoped_pads": 0,
+        "schematic_scoped_pads": 2,
+        "scoped_not_found": [
+          "U1000.L15",
+          "U1000.N12"
+        ],
+        "scoped_sizes": [],
+        "physical_groups": []
+      },
+      "FLEX_STAGE_RK_1V8_PMU_DDR_S3": {
+        "scoped_pads": 0,
+        "schematic_scoped_pads": 0,
+        "scoped_not_found": [],
+        "scoped_sizes": [],
+        "physical_groups": [
+          1,
+          1
+        ]
+      },
+      "FLEX_STAGE_RK_VDD2_DDR_S3": {
+        "scoped_pads": 0,
+        "schematic_scoped_pads": 0,
+        "scoped_not_found": [],
+        "scoped_sizes": [],
+        "physical_groups": [
+          1
+        ]
+      },
+      "FLEX_STAGE_RK_VDDQ_DDR": {
+        "scoped_pads": 0,
+        "schematic_scoped_pads": 0,
+        "scoped_not_found": [],
+        "scoped_sizes": [],
+        "physical_groups": [
+          1
+        ]
+      },
+      "FLEX_STAGE_RK_VDD_DDR_S0": {
+        "scoped_pads": 0,
+        "schematic_scoped_pads": 0,
+        "scoped_not_found": [],
+        "scoped_sizes": [],
+        "physical_groups": [
+          1
+        ]
+      },
+      "GND": {
+        "scoped_pads": 538,
+        "schematic_scoped_pads": 538,
+        "scoped_not_found": [],
+        "scoped_sizes": [
+          538
+        ],
+        "physical_groups": [
+          967
+        ]
+      },
+      "VCC1V8_PMU_DDR_S3": {
+        "scoped_pads": 18,
+        "schematic_scoped_pads": 18,
+        "scoped_not_found": [],
+        "scoped_sizes": [
+          16,
+          2
+        ],
+        "physical_groups": [
+          [
+            "C3800.1",
+            "C3801.1",
+            "C3802.1",
+            "C3803.1",
+            "C3804.1",
+            "C3805.1",
+            "C3806.1",
+            "C3807.1",
+            "C3808.1",
+            "C3845.1",
+            "C3846.1",
+            "C3847.1",
+            "C3848.1",
+            "C3849.1",
+            "C3850.1",
+            "C3851.1",
+            "C3852.1",
+            "C3853.1",
+            "R2210.1",
+            "R2211.1",
+            "U3800.F1",
+            "U3800.F12",
+            "U3800.G4",
+            "U3800.G9",
+            "U3800.T4",
+            "U3800.T9",
+            "U3800.U1",
+            "U3800.U12",
+            "U3801.F1",
+            "U3801.F12",
+            "U3801.G4",
+            "U3801.G9",
+            "U3801.T4",
+            "U3801.T9",
+            "U3801.U1",
+            "U3801.U12"
+          ],
+          [
+            "C1107.1",
+            "C1112.1",
+            "U1000.N28",
+            "U1000.R27"
+          ]
+        ]
+      },
+      "VCCA_1V8_S0": {
+        "scoped_pads": 13,
+        "schematic_scoped_pads": 13,
+        "scoped_not_found": [],
+        "scoped_sizes": [
+          13
+        ],
+        "physical_groups": [
+          33,
+          1,
+          1,
+          1
+        ]
+      },
+      "VCCA_3V3_S0": {
+        "scoped_pads": 3,
+        "schematic_scoped_pads": 3,
+        "scoped_not_found": [],
+        "scoped_sizes": [
+          2,
+          1
+        ],
+        "physical_groups": [
+          4,
+          2,
+          2
+        ]
+      },
+      "VCCIO_SD_S0": {
+        "scoped_pads": 1,
+        "schematic_scoped_pads": 1,
+        "scoped_not_found": [],
+        "scoped_sizes": [
+          1
+        ],
+        "physical_groups": [
+          4
+        ]
+      },
+      "VCC_1V8_S0": {
+        "scoped_pads": 15,
+        "schematic_scoped_pads": 15,
+        "scoped_not_found": [],
+        "scoped_sizes": [
+          8,
+          7
+        ],
+        "physical_groups": [
+          18,
+          17
+        ]
+      },
+      "VCC_1V8_S3": {
+        "scoped_pads": 1,
+        "schematic_scoped_pads": 1,
+        "scoped_not_found": [],
+        "scoped_sizes": [
+          1
+        ],
+        "physical_groups": [
+          [
+            "C4000.1",
+            "C4001.1",
+            "C4002.1",
+            "C4003.1",
+            "C4004.1",
+            "C4300.1",
+            "C4301.1",
+            "R4000.1",
+            "R4001.1",
+            "R4002.1",
+            "R4301.1",
+            "U4000.C6",
+            "U4000.M4",
+            "U4000.N4",
+            "U4000.P3",
+            "U4000.P5",
+            "U4300.8"
+          ],
+          [
+            "C2246.1",
+            "C2247.1",
+            "L2208.1",
+            "R2211.2",
+            "U2200.25"
+          ],
+          [
+            "C1300.1",
+            "U1000.V26"
+          ],
+          [
+            "R2214.1"
+          ],
+          [
+            "R2215.1"
+          ],
+          [
+            "R4300.1"
+          ]
+        ]
+      },
+      "VCC_1V8_S3_PLDO6": {
+        "scoped_pads": 0,
+        "schematic_scoped_pads": 0,
+        "scoped_not_found": [],
+        "scoped_sizes": [],
+        "physical_groups": [
+          [
+            "C2256.1",
+            "R2210.2",
+            "U2200.20"
+          ]
+        ]
+      },
+      "VCC_3V3_S0": {
+        "scoped_pads": 2,
+        "schematic_scoped_pads": 2,
+        "scoped_not_found": [],
+        "scoped_sizes": [
+          1,
+          1
+        ],
+        "physical_groups": [
+          2,
+          2
+        ]
+      },
+      "VDD2_DDR_S3": {
+        "scoped_pads": 48,
+        "schematic_scoped_pads": 48,
+        "scoped_not_found": [],
+        "scoped_sizes": [
+          48
+        ],
+        "physical_groups": [
+          [
+            "C2213.1",
+            "C2214.1",
+            "C2215.1",
+            "C2216.1",
+            "C3809.1",
+            "C3810.1",
+            "C3811.1",
+            "C3812.1",
+            "C3813.1",
+            "C3814.1",
+            "C3815.1",
+            "C3816.1",
+            "C3817.1",
+            "C3818.1",
+            "C3819.1",
+            "C3820.1",
+            "C3821.1",
+            "C3822.1",
+            "C3823.1",
+            "C3854.1",
+            "C3855.1",
+            "C3856.1",
+            "C3857.1",
+            "C3858.1",
+            "C3859.1",
+            "C3860.1",
+            "C3861.1",
+            "C3862.1",
+            "C3863.1",
+            "C3864.1",
+            "C3865.1",
+            "C3866.1",
+            "C3867.1",
+            "C3868.1",
+            "L2202.1",
+            "R1205.2",
+            "R2202.1",
+            "R3806.1",
+            "R3807.2",
+            "R3811.2",
+            "R3816.1",
+            "R3817.2",
+            "U2200.30",
+            "U3800.A4",
+            "U3800.A9",
+            "U3800.AB4",
+            "U3800.AB9",
+            "U3800.F5",
+            "U3800.F8",
+            "U3800.H1",
+            "U3800.H12",
+            "U3800.H5",
+            "U3800.H8",
+            "U3800.K1",
+            "U3800.K10",
+            "U3800.K12",
+            "U3800.K3",
+            "U3800.N1",
+            "U3800.N10",
+            "U3800.N12",
+            "U3800.N3",
+            "U3800.R1",
+            "U3800.R12",
+            "U3800.R5",
+            "U3800.R8",
+            "U3800.U5",
+            "U3800.U8",
+            "U3801.A4",
+            "U3801.A9",
+            "U3801.AB4",
+            "U3801.AB9",
+            "U3801.F5",
+            "U3801.F8",
+            "U3801.H1",
+            "U3801.H12",
+            "U3801.H5",
+            "U3801.H8",
+            "U3801.K1",
+            "U3801.K10",
+            "U3801.K12",
+            "U3801.K3",
+            "U3801.N1",
+            "U3801.N10",
+            "U3801.N12",
+            "U3801.N3",
+            "U3801.R1",
+            "U3801.R12",
+            "U3801.R5",
+            "U3801.R8",
+            "U3801.U5",
+            "U3801.U8"
+          ]
+        ]
+      },
+      "VDDA_0V75_S0": {
+        "scoped_pads": 6,
+        "schematic_scoped_pads": 6,
+        "scoped_not_found": [],
+        "scoped_sizes": [
+          6
+        ],
+        "physical_groups": [
+          15
+        ]
+      },
+      "VDDA_0V85_S0": {
+        "scoped_pads": 7,
+        "schematic_scoped_pads": 7,
+        "scoped_not_found": [],
+        "scoped_sizes": [
+          4,
+          3
+        ],
+        "physical_groups": [
+          10,
+          6
+        ]
+      },
+      "VDDA_1V2_S0": {
+        "scoped_pads": 2,
+        "schematic_scoped_pads": 2,
+        "scoped_not_found": [],
+        "scoped_sizes": [
+          2
+        ],
+        "physical_groups": [
+          6
+        ]
+      },
+      "VDDQ_DDR": {
+        "scoped_pads": 40,
+        "schematic_scoped_pads": 40,
+        "scoped_not_found": [],
+        "scoped_sizes": [
+          40
+        ],
+        "physical_groups": [
+          [
+            "C3824.1",
+            "C3825.1",
+            "C3826.1",
+            "C3827.1",
+            "C3828.1",
+            "C3829.1",
+            "C3830.1",
+            "C3831.1",
+            "C3832.1",
+            "C3833.1",
+            "C3834.1",
+            "C3835.1",
+            "C3836.1",
+            "C3837.1",
+            "C3838.1",
+            "C3839.1",
+            "C3840.1",
+            "C3841.1",
+            "C3842.1",
+            "C3869.1",
+            "C3870.1",
+            "C3871.1",
+            "C3872.1",
+            "C3873.1",
+            "C3874.1",
+            "C3875.1",
+            "C3876.1",
+            "C3877.1",
+            "C3878.1",
+            "C3879.1",
+            "C3880.1",
+            "C3881.1",
+            "C3882.1",
+            "C3884.1",
+            "C3885.1",
+            "C3886.1",
+            "C3887.1",
+            "R3808.1",
+            "R3809.1",
+            "R3810.1",
+            "R3811.1",
+            "R3818.1",
+            "R3819.1",
+            "U3800.AA10",
+            "U3800.AA3",
+            "U3800.AA5",
+            "U3800.AA8",
+            "U3800.B10",
+            "U3800.B3",
+            "U3800.B5",
+            "U3800.B8",
+            "U3800.D1",
+            "U3800.D12",
+            "U3800.D5",
+            "U3800.D8",
+            "U3800.F10",
+            "U3800.F3",
+            "U3800.U10",
+            "U3800.U3",
+            "U3800.W1",
+            "U3800.W12",
+            "U3800.W5",
+            "U3800.W8",
+            "U3801.AA10",
+            "U3801.AA3",
+            "U3801.AA5",
+            "U3801.AA8",
+            "U3801.B10",
+            "U3801.B3",
+            "U3801.B5",
+            "U3801.B8",
+            "U3801.D1",
+            "U3801.D12",
+            "U3801.D5",
+            "U3801.D8",
+            "U3801.F10",
+            "U3801.F3",
+            "U3801.U10",
+            "U3801.U3",
+            "U3801.W1",
+            "U3801.W12",
+            "U3801.W5",
+            "U3801.W8"
+          ],
+          [
+            "C3883.1"
+          ]
+        ]
+      },
+      "VDDQ_DDR_CKE_S3": {
+        "scoped_pads": 2,
+        "schematic_scoped_pads": 2,
+        "scoped_not_found": [],
+        "scoped_sizes": [
+          2
+        ],
+        "physical_groups": [
+          5
+        ]
+      },
+      "VDDQ_DDR_CK_S0": {
+        "scoped_pads": 2,
+        "schematic_scoped_pads": 2,
+        "scoped_not_found": [],
+        "scoped_sizes": [
+          2
+        ],
+        "physical_groups": [
+          5,
+          1
+        ]
+      },
+      "VDDQ_DDR_S0": {
+        "scoped_pads": 10,
+        "schematic_scoped_pads": 10,
+        "scoped_not_found": [],
+        "scoped_sizes": [
+          10
+        ],
+        "physical_groups": [
+          [
+            "C1200.1",
+            "C1201.1",
+            "C1202.1",
+            "C1203.1",
+            "C1204.1",
+            "C1205.1",
+            "C1207.1",
+            "C1208.1",
+            "C1209.1",
+            "C1210.1",
+            "C1211.1",
+            "C1212.1",
+            "C2224.1",
+            "C2225.1",
+            "C2226.1",
+            "C2233.1",
+            "L2204.1",
+            "R1200.2",
+            "R1201.2",
+            "R1202.2",
+            "R1203.2",
+            "R1204.2",
+            "R2207.1",
+            "R3808.2",
+            "U1000.K11",
+            "U1000.K12",
+            "U1000.K13",
+            "U1000.K14",
+            "U1000.K15",
+            "U1000.M10",
+            "U1000.N10",
+            "U1000.P10",
+            "U1000.R10",
+            "U1000.T10",
+            "U2200.67"
+          ]
+        ]
+      },
+      "VDD_0V75_S0": {
+        "scoped_pads": 8,
+        "schematic_scoped_pads": 8,
+        "scoped_not_found": [],
+        "scoped_sizes": [
+          5,
+          3
+        ],
+        "physical_groups": [
+          12,
+          11
+        ]
+      },
+      "VDD_CPU_BIG0_S0": {
+        "scoped_pads": 12,
+        "schematic_scoped_pads": 12,
+        "scoped_not_found": [],
+        "scoped_sizes": [
+          12
+        ],
+        "physical_groups": [
+          31,
+          1,
+          1,
+          1
+        ]
+      },
+      "VDD_CPU_BIG1_MEM_S0": {
+        "scoped_pads": 2,
+        "schematic_scoped_pads": 2,
+        "scoped_not_found": [],
+        "scoped_sizes": [
+          2
+        ],
+        "physical_groups": [
+          6
+        ]
+      },
+      "VDD_CPU_BIG1_S0": {
+        "scoped_pads": 10,
+        "schematic_scoped_pads": 10,
+        "scoped_not_found": [],
+        "scoped_sizes": [
+          10
+        ],
+        "physical_groups": [
+          29,
+          1,
+          1,
+          1
+        ]
+      },
+      "VDD_CPU_LIT_S0": {
+        "scoped_pads": 10,
+        "schematic_scoped_pads": 10,
+        "scoped_not_found": [],
+        "scoped_sizes": [
+          10
+        ],
+        "physical_groups": [
+          26,
+          1,
+          1,
+          1
+        ]
+      },
+      "VDD_DDR_S0": {
+        "scoped_pads": 12,
+        "schematic_scoped_pads": 12,
+        "scoped_not_found": [],
+        "scoped_sizes": [
+          12
+        ],
+        "physical_groups": [
+          [
+            "C1220.1",
+            "C1221.1",
+            "C1223.1",
+            "C1224.1",
+            "C1225.1",
+            "C1226.1",
+            "C1227.1",
+            "C1228.1",
+            "C1229.1",
+            "C1231.1",
+            "C2202.1",
+            "C2203.1",
+            "C2204.1",
+            "C2205.1",
+            "C2205.2",
+            "L2200.1",
+            "R2200.1",
+            "R2200.2",
+            "U1000.L11",
+            "U1000.L12",
+            "U1000.L13",
+            "U1000.L14",
+            "U1000.L17",
+            "U1000.L18",
+            "U1000.N13",
+            "U1000.P12",
+            "U1000.P13",
+            "U1000.R12",
+            "U1000.T12",
+            "U1000.U11",
+            "U2200.46"
+          ]
+        ]
+      },
+      "VDD_GPU_S0": {
+        "scoped_pads": 14,
+        "schematic_scoped_pads": 14,
+        "scoped_not_found": [],
+        "scoped_sizes": [
+          14
+        ],
+        "physical_groups": [
+          31,
+          1,
+          1,
+          1
+        ]
+      },
+      "VDD_LOG_S0": {
+        "scoped_pads": 10,
+        "schematic_scoped_pads": 10,
+        "scoped_not_found": [],
+        "scoped_sizes": [
+          10
+        ],
+        "physical_groups": [
+          24,
+          3,
+          1,
+          1
+        ]
+      },
+      "VDD_NPU_S0": {
+        "scoped_pads": 9,
+        "schematic_scoped_pads": 9,
+        "scoped_not_found": [],
+        "scoped_sizes": [
+          9
+        ],
+        "physical_groups": [
+          25,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "VDD_VDENC_S0": {
+        "scoped_pads": 8,
+        "schematic_scoped_pads": 8,
+        "scoped_not_found": [],
+        "scoped_sizes": [
+          8
+        ],
+        "physical_groups": [
+          24,
+          1,
+          1
+        ]
+      }
+    }
+  }
+]

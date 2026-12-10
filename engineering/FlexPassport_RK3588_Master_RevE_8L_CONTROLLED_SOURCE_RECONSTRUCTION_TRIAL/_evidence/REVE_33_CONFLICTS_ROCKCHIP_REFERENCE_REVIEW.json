@@ -1,0 +1,1959 @@
+{
+  "summary": {
+    "reference_count": 33,
+    "same_value": 33,
+    "template_board_common": 33,
+    "exact_all_pad_endpoint_sets": 9,
+    "strong_candidates": 0,
+    "held": 33
+  },
+  "references": [
+    {
+      "reference": "C1003",
+      "board_value": "22uF",
+      "reference_schematic_value": "22uF",
+      "same_value_as_reference": true,
+      "board_fp_id": ":",
+      "reference_schematic_footprint": "C0603",
+      "reference_template_board_footprint": ":",
+      "same_template_board_fp_id": true,
+      "board_xy_mm": [
+        32.0,
+        22.0
+      ],
+      "template_xy_mm": [
+        50.673,
+        2.921
+      ],
+      "placement_delta_mm": [
+        -18.673,
+        19.079
+      ],
+      "board_rotation_deg": 0.0,
+      "template_rotation_deg": 0.0,
+      "board_pad_count": 2,
+      "template_board_pad_count": 2,
+      "template_schematic_present": true,
+      "template_board_present": true,
+      "pad_checks": [
+        {
+          "pad": "1",
+          "board_net": "VDD_GPU_S0",
+          "rockchip_reference_net": "VDD_GPU_S0",
+          "net_label_same": true,
+          "board_endpoint_count": 34,
+          "reference_endpoint_count": 34,
+          "endpoint_sets_exact": true,
+          "shared_endpoints": 34,
+          "board_only_endpoints": 0,
+          "reference_only_endpoints": 0
+        },
+        {
+          "pad": "2",
+          "board_net": "GND",
+          "rockchip_reference_net": "GND",
+          "net_label_same": true,
+          "board_endpoint_count": 1050,
+          "reference_endpoint_count": 1030,
+          "endpoint_sets_exact": false,
+          "shared_endpoints": 973,
+          "board_only_endpoints": 77,
+          "reference_only_endpoints": 57
+        }
+      ],
+      "pads_compared_to_reference": 2,
+      "pad_net_label_matches": 2,
+      "endpoint_sets_exact_count": 1,
+      "all_pad_endpoint_sets_exact": false,
+      "disposition": "HOLD_REVIEW_REFERENCE_TOPOLOGY_NOT_EXACT"
+    },
+    {
+      "reference": "C1010",
+      "board_value": "100nF",
+      "reference_schematic_value": "100nF",
+      "same_value_as_reference": true,
+      "board_fp_id": ":",
+      "reference_schematic_footprint": "C0201",
+      "reference_template_board_footprint": ":",
+      "same_template_board_fp_id": true,
+      "board_xy_mm": [
+        26.984,
+        66.8862
+      ],
+      "template_xy_mm": [
+        -1.016,
+        3.8862
+      ],
+      "placement_delta_mm": [
+        28.0,
+        63.0
+      ],
+      "board_rotation_deg": -90.0,
+      "template_rotation_deg": -90.0,
+      "board_pad_count": 2,
+      "template_board_pad_count": 2,
+      "template_schematic_present": true,
+      "template_board_present": true,
+      "pad_checks": [
+        {
+          "pad": "1",
+          "board_net": "VDD_CPU_BIG0_S0",
+          "rockchip_reference_net": "VDD_CPU_BIG0_S0",
+          "net_label_same": true,
+          "board_endpoint_count": 34,
+          "reference_endpoint_count": 34,
+          "endpoint_sets_exact": true,
+          "shared_endpoints": 34,
+          "board_only_endpoints": 0,
+          "reference_only_endpoints": 0
+        },
+        {
+          "pad": "2",
+          "board_net": "GND",
+          "rockchip_reference_net": "GND",
+          "net_label_same": true,
+          "board_endpoint_count": 1050,
+          "reference_endpoint_count": 1030,
+          "endpoint_sets_exact": false,
+          "shared_endpoints": 973,
+          "board_only_endpoints": 77,
+          "reference_only_endpoints": 57
+        }
+      ],
+      "pads_compared_to_reference": 2,
+      "pad_net_label_matches": 2,
+      "endpoint_sets_exact_count": 1,
+      "all_pad_endpoint_sets_exact": false,
+      "disposition": "HOLD_REVIEW_REFERENCE_TOPOLOGY_NOT_EXACT"
+    },
+    {
+      "reference": "C1014",
+      "board_value": "1uF",
+      "reference_schematic_value": "1uF",
+      "same_value_as_reference": true,
+      "board_fp_id": ":",
+      "reference_schematic_footprint": "C0201",
+      "reference_template_board_footprint": ":",
+      "same_template_board_fp_id": true,
+      "board_xy_mm": [
+        29.8738,
+        65.275099
+      ],
+      "template_xy_mm": [
+        1.873758,
+        2.275078
+      ],
+      "placement_delta_mm": [
+        28.000042,
+        63.000021
+      ],
+      "board_rotation_deg": 0.0,
+      "template_rotation_deg": 0.0,
+      "board_pad_count": 2,
+      "template_board_pad_count": 2,
+      "template_schematic_present": true,
+      "template_board_present": true,
+      "pad_checks": [
+        {
+          "pad": "1",
+          "board_net": "VDD_CPU_BIG0_S0",
+          "rockchip_reference_net": "VDD_CPU_BIG0_S0",
+          "net_label_same": true,
+          "board_endpoint_count": 34,
+          "reference_endpoint_count": 34,
+          "endpoint_sets_exact": true,
+          "shared_endpoints": 34,
+          "board_only_endpoints": 0,
+          "reference_only_endpoints": 0
+        },
+        {
+          "pad": "2",
+          "board_net": "GND",
+          "rockchip_reference_net": "GND",
+          "net_label_same": true,
+          "board_endpoint_count": 1050,
+          "reference_endpoint_count": 1030,
+          "endpoint_sets_exact": false,
+          "shared_endpoints": 973,
+          "board_only_endpoints": 77,
+          "reference_only_endpoints": 57
+        }
+      ],
+      "pads_compared_to_reference": 2,
+      "pad_net_label_matches": 2,
+      "endpoint_sets_exact_count": 1,
+      "all_pad_endpoint_sets_exact": false,
+      "disposition": "HOLD_REVIEW_REFERENCE_TOPOLOGY_NOT_EXACT"
+    },
+    {
+      "reference": "C1019",
+      "board_value": "22uF",
+      "reference_schematic_value": "22uF",
+      "same_value_as_reference": true,
+      "board_fp_id": ":",
+      "reference_schematic_footprint": "C0603",
+      "reference_template_board_footprint": ":",
+      "same_template_board_fp_id": true,
+      "board_xy_mm": [
+        63.622,
+        68.461
+      ],
+      "template_xy_mm": [
+        35.621976,
+        5.461
+      ],
+      "placement_delta_mm": [
+        28.000024,
+        63.0
+      ],
+      "board_rotation_deg": 180.0,
+      "template_rotation_deg": 180.0,
+      "board_pad_count": 2,
+      "template_board_pad_count": 2,
+      "template_schematic_present": true,
+      "template_board_present": true,
+      "pad_checks": [
+        {
+          "pad": "1",
+          "board_net": "VDD_CPU_BIG0_S0",
+          "rockchip_reference_net": "VDD_CPU_BIG0_S0",
+          "net_label_same": true,
+          "board_endpoint_count": 34,
+          "reference_endpoint_count": 34,
+          "endpoint_sets_exact": true,
+          "shared_endpoints": 34,
+          "board_only_endpoints": 0,
+          "reference_only_endpoints": 0
+        },
+        {
+          "pad": "2",
+          "board_net": "GND",
+          "rockchip_reference_net": "GND",
+          "net_label_same": true,
+          "board_endpoint_count": 1050,
+          "reference_endpoint_count": 1030,
+          "endpoint_sets_exact": false,
+          "shared_endpoints": 973,
+          "board_only_endpoints": 77,
+          "reference_only_endpoints": 57
+        }
+      ],
+      "pads_compared_to_reference": 2,
+      "pad_net_label_matches": 2,
+      "endpoint_sets_exact_count": 1,
+      "all_pad_endpoint_sets_exact": false,
+      "disposition": "HOLD_REVIEW_REFERENCE_TOPOLOGY_NOT_EXACT"
+    },
+    {
+      "reference": "C1046",
+      "board_value": "22uF",
+      "reference_schematic_value": "22uF",
+      "same_value_as_reference": true,
+      "board_fp_id": ":",
+      "reference_schematic_footprint": "C0603",
+      "reference_template_board_footprint": ":",
+      "same_template_board_fp_id": true,
+      "board_xy_mm": [
+        67.878,
+        60.333
+      ],
+      "template_xy_mm": [
+        39.878,
+        -2.667
+      ],
+      "placement_delta_mm": [
+        28.0,
+        63.0
+      ],
+      "board_rotation_deg": 0.0,
+      "template_rotation_deg": 0.0,
+      "board_pad_count": 2,
+      "template_board_pad_count": 2,
+      "template_schematic_present": true,
+      "template_board_present": true,
+      "pad_checks": [
+        {
+          "pad": "1",
+          "board_net": "VDD_VDENC_S0",
+          "rockchip_reference_net": "VDD_VDENC_S0",
+          "net_label_same": true,
+          "board_endpoint_count": 26,
+          "reference_endpoint_count": 26,
+          "endpoint_sets_exact": true,
+          "shared_endpoints": 26,
+          "board_only_endpoints": 0,
+          "reference_only_endpoints": 0
+        },
+        {
+          "pad": "2",
+          "board_net": "GND",
+          "rockchip_reference_net": "GND",
+          "net_label_same": true,
+          "board_endpoint_count": 1050,
+          "reference_endpoint_count": 1030,
+          "endpoint_sets_exact": false,
+          "shared_endpoints": 973,
+          "board_only_endpoints": 77,
+          "reference_only_endpoints": 57
+        }
+      ],
+      "pads_compared_to_reference": 2,
+      "pad_net_label_matches": 2,
+      "endpoint_sets_exact_count": 1,
+      "all_pad_endpoint_sets_exact": false,
+      "disposition": "HOLD_REVIEW_REFERENCE_TOPOLOGY_NOT_EXACT"
+    },
+    {
+      "reference": "C1047",
+      "board_value": "10uF",
+      "reference_schematic_value": "10uF",
+      "same_value_as_reference": true,
+      "board_fp_id": ":",
+      "reference_schematic_footprint": "C0402_BGA",
+      "reference_template_board_footprint": ":",
+      "same_template_board_fp_id": true,
+      "board_xy_mm": [
+        29.7399,
+        62.4925
+      ],
+      "template_xy_mm": [
+        1.7399,
+        -0.507492
+      ],
+      "placement_delta_mm": [
+        28.0,
+        62.999992
+      ],
+      "board_rotation_deg": 180.0,
+      "template_rotation_deg": 180.0,
+      "board_pad_count": 2,
+      "template_board_pad_count": 2,
+      "template_schematic_present": true,
+      "template_board_present": true,
+      "pad_checks": [
+        {
+          "pad": "1",
+          "board_net": "VDD_VDENC_S0",
+          "rockchip_reference_net": "VDD_VDENC_S0",
+          "net_label_same": true,
+          "board_endpoint_count": 26,
+          "reference_endpoint_count": 26,
+          "endpoint_sets_exact": true,
+          "shared_endpoints": 26,
+          "board_only_endpoints": 0,
+          "reference_only_endpoints": 0
+        },
+        {
+          "pad": "2",
+          "board_net": "GND",
+          "rockchip_reference_net": "GND",
+          "net_label_same": true,
+          "board_endpoint_count": 1050,
+          "reference_endpoint_count": 1030,
+          "endpoint_sets_exact": false,
+          "shared_endpoints": 973,
+          "board_only_endpoints": 77,
+          "reference_only_endpoints": 57
+        }
+      ],
+      "pads_compared_to_reference": 2,
+      "pad_net_label_matches": 2,
+      "endpoint_sets_exact_count": 1,
+      "all_pad_endpoint_sets_exact": false,
+      "disposition": "HOLD_REVIEW_REFERENCE_TOPOLOGY_NOT_EXACT"
+    },
+    {
+      "reference": "C1048",
+      "board_value": "1uF",
+      "reference_schematic_value": "1uF",
+      "same_value_as_reference": true,
+      "board_fp_id": ":",
+      "reference_schematic_footprint": "C0201",
+      "reference_template_board_footprint": ":",
+      "same_template_board_fp_id": true,
+      "board_xy_mm": [
+        30.0262,
+        63.3246
+      ],
+      "template_xy_mm": [
+        2.026158,
+        0.324612
+      ],
+      "placement_delta_mm": [
+        28.000042,
+        62.999988
+      ],
+      "board_rotation_deg": 180.0,
+      "template_rotation_deg": 180.0,
+      "board_pad_count": 2,
+      "template_board_pad_count": 2,
+      "template_schematic_present": true,
+      "template_board_present": true,
+      "pad_checks": [
+        {
+          "pad": "1",
+          "board_net": "VDD_VDENC_S0",
+          "rockchip_reference_net": "VDD_VDENC_S0",
+          "net_label_same": true,
+          "board_endpoint_count": 26,
+          "reference_endpoint_count": 26,
+          "endpoint_sets_exact": true,
+          "shared_endpoints": 26,
+          "board_only_endpoints": 0,
+          "reference_only_endpoints": 0
+        },
+        {
+          "pad": "2",
+          "board_net": "GND",
+          "rockchip_reference_net": "GND",
+          "net_label_same": true,
+          "board_endpoint_count": 1050,
+          "reference_endpoint_count": 1030,
+          "endpoint_sets_exact": false,
+          "shared_endpoints": 973,
+          "board_only_endpoints": 77,
+          "reference_only_endpoints": 57
+        }
+      ],
+      "pads_compared_to_reference": 2,
+      "pad_net_label_matches": 2,
+      "endpoint_sets_exact_count": 1,
+      "all_pad_endpoint_sets_exact": false,
+      "disposition": "HOLD_REVIEW_REFERENCE_TOPOLOGY_NOT_EXACT"
+    },
+    {
+      "reference": "C1049",
+      "board_value": "100nF",
+      "reference_schematic_value": "100nF",
+      "same_value_as_reference": true,
+      "board_fp_id": ":",
+      "reference_schematic_footprint": "C0201",
+      "reference_template_board_footprint": ":",
+      "same_template_board_fp_id": true,
+      "board_xy_mm": [
+        31.1747,
+        63.3246
+      ],
+      "template_xy_mm": [
+        3.174746,
+        0.324612
+      ],
+      "placement_delta_mm": [
+        27.999954,
+        62.999988
+      ],
+      "board_rotation_deg": 0.0,
+      "template_rotation_deg": 0.0,
+      "board_pad_count": 2,
+      "template_board_pad_count": 2,
+      "template_schematic_present": true,
+      "template_board_present": true,
+      "pad_checks": [
+        {
+          "pad": "1",
+          "board_net": "VDD_VDENC_S0",
+          "rockchip_reference_net": "VDD_VDENC_S0",
+          "net_label_same": true,
+          "board_endpoint_count": 26,
+          "reference_endpoint_count": 26,
+          "endpoint_sets_exact": true,
+          "shared_endpoints": 26,
+          "board_only_endpoints": 0,
+          "reference_only_endpoints": 0
+        },
+        {
+          "pad": "2",
+          "board_net": "GND",
+          "rockchip_reference_net": "GND",
+          "net_label_same": true,
+          "board_endpoint_count": 1050,
+          "reference_endpoint_count": 1030,
+          "endpoint_sets_exact": false,
+          "shared_endpoints": 973,
+          "board_only_endpoints": 77,
+          "reference_only_endpoints": 57
+        }
+      ],
+      "pads_compared_to_reference": 2,
+      "pad_net_label_matches": 2,
+      "endpoint_sets_exact_count": 1,
+      "all_pad_endpoint_sets_exact": false,
+      "disposition": "HOLD_REVIEW_REFERENCE_TOPOLOGY_NOT_EXACT"
+    },
+    {
+      "reference": "C1050",
+      "board_value": "100nF",
+      "reference_schematic_value": "100nF",
+      "same_value_as_reference": true,
+      "board_fp_id": ":",
+      "reference_schematic_footprint": "C0201",
+      "reference_template_board_footprint": ":",
+      "same_template_board_fp_id": true,
+      "board_xy_mm": [
+        31.1839,
+        64.6251
+      ],
+      "template_xy_mm": [
+        3.18389,
+        1.625092
+      ],
+      "placement_delta_mm": [
+        28.00001,
+        63.000008
+      ],
+      "board_rotation_deg": 0.0,
+      "template_rotation_deg": 0.0,
+      "board_pad_count": 2,
+      "template_board_pad_count": 2,
+      "template_schematic_present": true,
+      "template_board_present": true,
+      "pad_checks": [
+        {
+          "pad": "1",
+          "board_net": "VDD_VDENC_S0",
+          "rockchip_reference_net": "VDD_VDENC_S0",
+          "net_label_same": true,
+          "board_endpoint_count": 26,
+          "reference_endpoint_count": 26,
+          "endpoint_sets_exact": true,
+          "shared_endpoints": 26,
+          "board_only_endpoints": 0,
+          "reference_only_endpoints": 0
+        },
+        {
+          "pad": "2",
+          "board_net": "GND",
+          "rockchip_reference_net": "GND",
+          "net_label_same": true,
+          "board_endpoint_count": 1050,
+          "reference_endpoint_count": 1030,
+          "endpoint_sets_exact": false,
+          "shared_endpoints": 973,
+          "board_only_endpoints": 77,
+          "reference_only_endpoints": 57
+        }
+      ],
+      "pads_compared_to_reference": 2,
+      "pad_net_label_matches": 2,
+      "endpoint_sets_exact_count": 1,
+      "all_pad_endpoint_sets_exact": false,
+      "disposition": "HOLD_REVIEW_REFERENCE_TOPOLOGY_NOT_EXACT"
+    },
+    {
+      "reference": "C1051",
+      "board_value": "1uF",
+      "reference_schematic_value": "1uF",
+      "same_value_as_reference": true,
+      "board_fp_id": ":",
+      "reference_schematic_footprint": "C0201",
+      "reference_template_board_footprint": ":",
+      "same_template_board_fp_id": true,
+      "board_xy_mm": [
+        26.2223,
+        65.5911
+      ],
+      "template_xy_mm": [
+        -1.777746,
+        2.591054
+      ],
+      "placement_delta_mm": [
+        28.000046,
+        63.000046
+      ],
+      "board_rotation_deg": 90.0,
+      "template_rotation_deg": 90.0,
+      "board_pad_count": 2,
+      "template_board_pad_count": 2,
+      "template_schematic_present": true,
+      "template_board_present": true,
+      "pad_checks": [
+        {
+          "pad": "1",
+          "board_net": "VDD_CPU_BIG1_MEM_S0",
+          "rockchip_reference_net": "VDD_CPU_BIG1_MEM_S0",
+          "net_label_same": true,
+          "board_endpoint_count": 6,
+          "reference_endpoint_count": 6,
+          "endpoint_sets_exact": true,
+          "shared_endpoints": 6,
+          "board_only_endpoints": 0,
+          "reference_only_endpoints": 0
+        },
+        {
+          "pad": "2",
+          "board_net": "GND",
+          "rockchip_reference_net": "GND",
+          "net_label_same": true,
+          "board_endpoint_count": 1050,
+          "reference_endpoint_count": 1030,
+          "endpoint_sets_exact": false,
+          "shared_endpoints": 973,
+          "board_only_endpoints": 77,
+          "reference_only_endpoints": 57
+        }
+      ],
+      "pads_compared_to_reference": 2,
+      "pad_net_label_matches": 2,
+      "endpoint_sets_exact_count": 1,
+      "all_pad_endpoint_sets_exact": false,
+      "disposition": "HOLD_REVIEW_REFERENCE_TOPOLOGY_NOT_EXACT"
+    },
+    {
+      "reference": "C1052",
+      "board_value": "1uF",
+      "reference_schematic_value": "1uF",
+      "same_value_as_reference": true,
+      "board_fp_id": ":",
+      "reference_schematic_footprint": "C0201",
+      "reference_template_board_footprint": ":",
+      "same_template_board_fp_id": true,
+      "board_xy_mm": [
+        31.1839,
+        63.9749
+      ],
+      "template_xy_mm": [
+        3.18389,
+        0.974852
+      ],
+      "placement_delta_mm": [
+        28.00001,
+        63.000048
+      ],
+      "board_rotation_deg": 0.0,
+      "template_rotation_deg": 0.0,
+      "board_pad_count": 2,
+      "template_board_pad_count": 2,
+      "template_schematic_present": true,
+      "template_board_present": true,
+      "pad_checks": [
+        {
+          "pad": "1",
+          "board_net": "VDD_VDENC_S0",
+          "rockchip_reference_net": "VDD_VDENC_S0",
+          "net_label_same": true,
+          "board_endpoint_count": 26,
+          "reference_endpoint_count": 26,
+          "endpoint_sets_exact": true,
+          "shared_endpoints": 26,
+          "board_only_endpoints": 0,
+          "reference_only_endpoints": 0
+        },
+        {
+          "pad": "2",
+          "board_net": "GND",
+          "rockchip_reference_net": "GND",
+          "net_label_same": true,
+          "board_endpoint_count": 1050,
+          "reference_endpoint_count": 1030,
+          "endpoint_sets_exact": false,
+          "shared_endpoints": 973,
+          "board_only_endpoints": 77,
+          "reference_only_endpoints": 57
+        }
+      ],
+      "pads_compared_to_reference": 2,
+      "pad_net_label_matches": 2,
+      "endpoint_sets_exact_count": 1,
+      "all_pad_endpoint_sets_exact": false,
+      "disposition": "HOLD_REVIEW_REFERENCE_TOPOLOGY_NOT_EXACT"
+    },
+    {
+      "reference": "C1070",
+      "board_value": "100nF",
+      "reference_schematic_value": "100nF",
+      "same_value_as_reference": true,
+      "board_fp_id": ":",
+      "reference_schematic_footprint": "C0201",
+      "reference_template_board_footprint": ":",
+      "same_template_board_fp_id": true,
+      "board_xy_mm": [
+        25.724899,
+        63.7262
+      ],
+      "template_xy_mm": [
+        -2.275078,
+        0.726186
+      ],
+      "placement_delta_mm": [
+        27.999977,
+        63.000014
+      ],
+      "board_rotation_deg": -90.0,
+      "template_rotation_deg": -90.0,
+      "board_pad_count": 2,
+      "template_board_pad_count": 2,
+      "template_schematic_present": true,
+      "template_board_present": true,
+      "pad_checks": [
+        {
+          "pad": "1",
+          "board_net": "VDD_CPU_LIT_S0",
+          "rockchip_reference_net": "VDD_CPU_LIT_S0",
+          "net_label_same": true,
+          "board_endpoint_count": 29,
+          "reference_endpoint_count": 29,
+          "endpoint_sets_exact": true,
+          "shared_endpoints": 29,
+          "board_only_endpoints": 0,
+          "reference_only_endpoints": 0
+        },
+        {
+          "pad": "2",
+          "board_net": "GND",
+          "rockchip_reference_net": "GND",
+          "net_label_same": true,
+          "board_endpoint_count": 1050,
+          "reference_endpoint_count": 1030,
+          "endpoint_sets_exact": false,
+          "shared_endpoints": 973,
+          "board_only_endpoints": 77,
+          "reference_only_endpoints": 57
+        }
+      ],
+      "pads_compared_to_reference": 2,
+      "pad_net_label_matches": 2,
+      "endpoint_sets_exact_count": 1,
+      "all_pad_endpoint_sets_exact": false,
+      "disposition": "HOLD_REVIEW_REFERENCE_TOPOLOGY_NOT_EXACT"
+    },
+    {
+      "reference": "C1071",
+      "board_value": "1uF",
+      "reference_schematic_value": "1uF",
+      "same_value_as_reference": true,
+      "board_fp_id": ":",
+      "reference_schematic_footprint": "C0201",
+      "reference_template_board_footprint": ":",
+      "same_template_board_fp_id": true,
+      "board_xy_mm": [
+        25.0747,
+        64.2235
+      ],
+      "template_xy_mm": [
+        -2.925318,
+        1.223518
+      ],
+      "placement_delta_mm": [
+        28.000018,
+        62.999982
+      ],
+      "board_rotation_deg": -90.0,
+      "template_rotation_deg": -90.0,
+      "board_pad_count": 2,
+      "template_board_pad_count": 2,
+      "template_schematic_present": true,
+      "template_board_present": true,
+      "pad_checks": [
+        {
+          "pad": "1",
+          "board_net": "VDD_CPU_LIT_S0",
+          "rockchip_reference_net": "VDD_CPU_LIT_S0",
+          "net_label_same": true,
+          "board_endpoint_count": 29,
+          "reference_endpoint_count": 29,
+          "endpoint_sets_exact": true,
+          "shared_endpoints": 29,
+          "board_only_endpoints": 0,
+          "reference_only_endpoints": 0
+        },
+        {
+          "pad": "2",
+          "board_net": "GND",
+          "rockchip_reference_net": "GND",
+          "net_label_same": true,
+          "board_endpoint_count": 1050,
+          "reference_endpoint_count": 1030,
+          "endpoint_sets_exact": false,
+          "shared_endpoints": 973,
+          "board_only_endpoints": 77,
+          "reference_only_endpoints": 57
+        }
+      ],
+      "pads_compared_to_reference": 2,
+      "pad_net_label_matches": 2,
+      "endpoint_sets_exact_count": 1,
+      "all_pad_endpoint_sets_exact": false,
+      "disposition": "HOLD_REVIEW_REFERENCE_TOPOLOGY_NOT_EXACT"
+    },
+    {
+      "reference": "C1082",
+      "board_value": "22uF",
+      "reference_schematic_value": "22uF",
+      "same_value_as_reference": true,
+      "board_fp_id": ":",
+      "reference_schematic_footprint": "C0603",
+      "reference_template_board_footprint": ":",
+      "same_template_board_fp_id": true,
+      "board_xy_mm": [
+        73.212,
+        67.826
+      ],
+      "template_xy_mm": [
+        45.212,
+        4.826
+      ],
+      "placement_delta_mm": [
+        28.0,
+        63.0
+      ],
+      "board_rotation_deg": -90.0,
+      "template_rotation_deg": -90.0,
+      "board_pad_count": 2,
+      "template_board_pad_count": 2,
+      "template_schematic_present": true,
+      "template_board_present": true,
+      "pad_checks": [
+        {
+          "pad": "1",
+          "board_net": "VDD_CPU_LIT_S0",
+          "rockchip_reference_net": "VDD_CPU_LIT_S0",
+          "net_label_same": true,
+          "board_endpoint_count": 29,
+          "reference_endpoint_count": 29,
+          "endpoint_sets_exact": true,
+          "shared_endpoints": 29,
+          "board_only_endpoints": 0,
+          "reference_only_endpoints": 0
+        },
+        {
+          "pad": "2",
+          "board_net": "GND",
+          "rockchip_reference_net": "GND",
+          "net_label_same": true,
+          "board_endpoint_count": 1050,
+          "reference_endpoint_count": 1030,
+          "endpoint_sets_exact": false,
+          "shared_endpoints": 973,
+          "board_only_endpoints": 77,
+          "reference_only_endpoints": 57
+        }
+      ],
+      "pads_compared_to_reference": 2,
+      "pad_net_label_matches": 2,
+      "endpoint_sets_exact_count": 1,
+      "all_pad_endpoint_sets_exact": false,
+      "disposition": "HOLD_REVIEW_REFERENCE_TOPOLOGY_NOT_EXACT"
+    },
+    {
+      "reference": "C1301",
+      "board_value": "100nF",
+      "reference_schematic_value": "100nF",
+      "same_value_as_reference": true,
+      "board_fp_id": ":",
+      "reference_schematic_footprint": "C0201",
+      "reference_template_board_footprint": ":",
+      "same_template_board_fp_id": true,
+      "board_xy_mm": [
+        34.5557,
+        60.7506
+      ],
+      "template_xy_mm": [
+        6.55574,
+        -2.249424
+      ],
+      "placement_delta_mm": [
+        27.99996,
+        63.000024
+      ],
+      "board_rotation_deg": 180.0,
+      "template_rotation_deg": 180.0,
+      "board_pad_count": 2,
+      "template_board_pad_count": 2,
+      "template_schematic_present": true,
+      "template_board_present": true,
+      "pad_checks": [
+        {
+          "pad": "1",
+          "board_net": "VCC_1V8_S0",
+          "rockchip_reference_net": "VCC_1V8_S0",
+          "net_label_same": true,
+          "board_endpoint_count": 35,
+          "reference_endpoint_count": 40,
+          "endpoint_sets_exact": false,
+          "shared_endpoints": 35,
+          "board_only_endpoints": 0,
+          "reference_only_endpoints": 5
+        },
+        {
+          "pad": "2",
+          "board_net": "GND",
+          "rockchip_reference_net": "GND",
+          "net_label_same": true,
+          "board_endpoint_count": 1050,
+          "reference_endpoint_count": 1030,
+          "endpoint_sets_exact": false,
+          "shared_endpoints": 973,
+          "board_only_endpoints": 77,
+          "reference_only_endpoints": 57
+        }
+      ],
+      "pads_compared_to_reference": 2,
+      "pad_net_label_matches": 2,
+      "endpoint_sets_exact_count": 0,
+      "all_pad_endpoint_sets_exact": false,
+      "disposition": "HOLD_REVIEW_REFERENCE_TOPOLOGY_NOT_EXACT"
+    },
+    {
+      "reference": "C1302",
+      "board_value": "100nF",
+      "reference_schematic_value": "100nF",
+      "same_value_as_reference": true,
+      "board_fp_id": ":",
+      "reference_schematic_footprint": "C0201",
+      "reference_template_board_footprint": ":",
+      "same_template_board_fp_id": true,
+      "board_xy_mm": [
+        34.574,
+        61.3744
+      ],
+      "template_xy_mm": [
+        6.574028,
+        -1.6256
+      ],
+      "placement_delta_mm": [
+        27.999972,
+        63.0
+      ],
+      "board_rotation_deg": 180.0,
+      "template_rotation_deg": 180.0,
+      "board_pad_count": 2,
+      "template_board_pad_count": 2,
+      "template_schematic_present": true,
+      "template_board_present": true,
+      "pad_checks": [
+        {
+          "pad": "1",
+          "board_net": "VCCIO_SD_S0",
+          "rockchip_reference_net": "VCCIO_SD_S0",
+          "net_label_same": true,
+          "board_endpoint_count": 4,
+          "reference_endpoint_count": 4,
+          "endpoint_sets_exact": true,
+          "shared_endpoints": 4,
+          "board_only_endpoints": 0,
+          "reference_only_endpoints": 0
+        },
+        {
+          "pad": "2",
+          "board_net": "GND",
+          "rockchip_reference_net": "GND",
+          "net_label_same": true,
+          "board_endpoint_count": 1050,
+          "reference_endpoint_count": 1030,
+          "endpoint_sets_exact": false,
+          "shared_endpoints": 973,
+          "board_only_endpoints": 77,
+          "reference_only_endpoints": 57
+        }
+      ],
+      "pads_compared_to_reference": 2,
+      "pad_net_label_matches": 2,
+      "endpoint_sets_exact_count": 1,
+      "all_pad_endpoint_sets_exact": false,
+      "disposition": "HOLD_REVIEW_REFERENCE_TOPOLOGY_NOT_EXACT"
+    },
+    {
+      "reference": "C1601",
+      "board_value": "1uF",
+      "reference_schematic_value": "1uF",
+      "same_value_as_reference": true,
+      "board_fp_id": ":",
+      "reference_schematic_footprint": "C0201",
+      "reference_template_board_footprint": ":",
+      "same_template_board_fp_id": true,
+      "board_xy_mm": [
+        26.0569,
+        56.7668
+      ],
+      "template_xy_mm": [
+        -1.9431,
+        -6.23316
+      ],
+      "placement_delta_mm": [
+        28.0,
+        62.99996
+      ],
+      "board_rotation_deg": 180.0,
+      "template_rotation_deg": 180.0,
+      "board_pad_count": 2,
+      "template_board_pad_count": 2,
+      "template_schematic_present": true,
+      "template_board_present": true,
+      "pad_checks": [
+        {
+          "pad": "1",
+          "board_net": "VDD_0V75_S0",
+          "rockchip_reference_net": "VDD_0V75_S0",
+          "net_label_same": true,
+          "board_endpoint_count": 23,
+          "reference_endpoint_count": 23,
+          "endpoint_sets_exact": true,
+          "shared_endpoints": 23,
+          "board_only_endpoints": 0,
+          "reference_only_endpoints": 0
+        },
+        {
+          "pad": "2",
+          "board_net": "GND",
+          "rockchip_reference_net": "GND",
+          "net_label_same": true,
+          "board_endpoint_count": 1050,
+          "reference_endpoint_count": 1030,
+          "endpoint_sets_exact": false,
+          "shared_endpoints": 973,
+          "board_only_endpoints": 77,
+          "reference_only_endpoints": 57
+        }
+      ],
+      "pads_compared_to_reference": 2,
+      "pad_net_label_matches": 2,
+      "endpoint_sets_exact_count": 1,
+      "all_pad_endpoint_sets_exact": false,
+      "disposition": "HOLD_REVIEW_REFERENCE_TOPOLOGY_NOT_EXACT"
+    },
+    {
+      "reference": "C1602",
+      "board_value": "100nF",
+      "reference_schematic_value": "100nF",
+      "same_value_as_reference": true,
+      "board_fp_id": ":",
+      "reference_schematic_footprint": "C0201",
+      "reference_template_board_footprint": ":",
+      "same_template_board_fp_id": true,
+      "board_xy_mm": [
+        27.2992,
+        56.2766
+      ],
+      "template_xy_mm": [
+        -0.700786,
+        -6.72338
+      ],
+      "placement_delta_mm": [
+        27.999986,
+        62.99998
+      ],
+      "board_rotation_deg": 0.0,
+      "template_rotation_deg": 0.0,
+      "board_pad_count": 2,
+      "template_board_pad_count": 2,
+      "template_schematic_present": true,
+      "template_board_present": true,
+      "pad_checks": [
+        {
+          "pad": "1",
+          "board_net": "VDD_0V75_S0",
+          "rockchip_reference_net": "VDD_0V75_S0",
+          "net_label_same": true,
+          "board_endpoint_count": 23,
+          "reference_endpoint_count": 23,
+          "endpoint_sets_exact": true,
+          "shared_endpoints": 23,
+          "board_only_endpoints": 0,
+          "reference_only_endpoints": 0
+        },
+        {
+          "pad": "2",
+          "board_net": "GND",
+          "rockchip_reference_net": "GND",
+          "net_label_same": true,
+          "board_endpoint_count": 1050,
+          "reference_endpoint_count": 1030,
+          "endpoint_sets_exact": false,
+          "shared_endpoints": 973,
+          "board_only_endpoints": 77,
+          "reference_only_endpoints": 57
+        }
+      ],
+      "pads_compared_to_reference": 2,
+      "pad_net_label_matches": 2,
+      "endpoint_sets_exact_count": 1,
+      "all_pad_endpoint_sets_exact": false,
+      "disposition": "HOLD_REVIEW_REFERENCE_TOPOLOGY_NOT_EXACT"
+    },
+    {
+      "reference": "C1603",
+      "board_value": "1uF",
+      "reference_schematic_value": "1uF",
+      "same_value_as_reference": true,
+      "board_fp_id": ":",
+      "reference_schematic_footprint": "C0201",
+      "reference_template_board_footprint": ":",
+      "same_template_board_fp_id": true,
+      "board_xy_mm": [
+        26.0119,
+        55.5149
+      ],
+      "template_xy_mm": [
+        -1.988058,
+        -7.485126
+      ],
+      "placement_delta_mm": [
+        27.999958,
+        63.000026
+      ],
+      "board_rotation_deg": 180.0,
+      "template_rotation_deg": 180.0,
+      "board_pad_count": 2,
+      "template_board_pad_count": 2,
+      "template_schematic_present": true,
+      "template_board_present": true,
+      "pad_checks": [
+        {
+          "pad": "1",
+          "board_net": "VDDA_1V2_S0",
+          "rockchip_reference_net": "VDDA_1V2_S0",
+          "net_label_same": true,
+          "board_endpoint_count": 6,
+          "reference_endpoint_count": 6,
+          "endpoint_sets_exact": true,
+          "shared_endpoints": 6,
+          "board_only_endpoints": 0,
+          "reference_only_endpoints": 0
+        },
+        {
+          "pad": "2",
+          "board_net": "GND",
+          "rockchip_reference_net": "GND",
+          "net_label_same": true,
+          "board_endpoint_count": 1050,
+          "reference_endpoint_count": 1030,
+          "endpoint_sets_exact": false,
+          "shared_endpoints": 973,
+          "board_only_endpoints": 77,
+          "reference_only_endpoints": 57
+        }
+      ],
+      "pads_compared_to_reference": 2,
+      "pad_net_label_matches": 2,
+      "endpoint_sets_exact_count": 1,
+      "all_pad_endpoint_sets_exact": false,
+      "disposition": "HOLD_REVIEW_REFERENCE_TOPOLOGY_NOT_EXACT"
+    },
+    {
+      "reference": "C1605",
+      "board_value": "100nF",
+      "reference_schematic_value": "100nF",
+      "same_value_as_reference": true,
+      "board_fp_id": ":",
+      "reference_schematic_footprint": "C0201",
+      "reference_template_board_footprint": ":",
+      "same_template_board_fp_id": true,
+      "board_xy_mm": [
+        26.0119,
+        54.8903
+      ],
+      "template_xy_mm": [
+        -1.988058,
+        -8.109712
+      ],
+      "placement_delta_mm": [
+        27.999958,
+        63.000012
+      ],
+      "board_rotation_deg": 180.0,
+      "template_rotation_deg": 180.0,
+      "board_pad_count": 2,
+      "template_board_pad_count": 2,
+      "template_schematic_present": true,
+      "template_board_present": true,
+      "pad_checks": [
+        {
+          "pad": "1",
+          "board_net": "VCC_1V8_S0",
+          "rockchip_reference_net": "VCC_1V8_S0",
+          "net_label_same": true,
+          "board_endpoint_count": 35,
+          "reference_endpoint_count": 40,
+          "endpoint_sets_exact": false,
+          "shared_endpoints": 35,
+          "board_only_endpoints": 0,
+          "reference_only_endpoints": 5
+        },
+        {
+          "pad": "2",
+          "board_net": "GND",
+          "rockchip_reference_net": "GND",
+          "net_label_same": true,
+          "board_endpoint_count": 1050,
+          "reference_endpoint_count": 1030,
+          "endpoint_sets_exact": false,
+          "shared_endpoints": 973,
+          "board_only_endpoints": 77,
+          "reference_only_endpoints": 57
+        }
+      ],
+      "pads_compared_to_reference": 2,
+      "pad_net_label_matches": 2,
+      "endpoint_sets_exact_count": 0,
+      "all_pad_endpoint_sets_exact": false,
+      "disposition": "HOLD_REVIEW_REFERENCE_TOPOLOGY_NOT_EXACT"
+    },
+    {
+      "reference": "C1608",
+      "board_value": "2.2nF",
+      "reference_schematic_value": "2.2nF",
+      "same_value_as_reference": true,
+      "board_fp_id": ":",
+      "reference_schematic_footprint": "C0201",
+      "reference_template_board_footprint": ":",
+      "same_template_board_fp_id": true,
+      "board_xy_mm": [
+        27.3647,
+        57.539
+      ],
+      "template_xy_mm": [
+        -0.635254,
+        -5.461
+      ],
+      "placement_delta_mm": [
+        27.999954,
+        63.0
+      ],
+      "board_rotation_deg": 0.0,
+      "template_rotation_deg": 0.0,
+      "board_pad_count": 2,
+      "template_board_pad_count": 2,
+      "template_schematic_present": true,
+      "template_board_present": true,
+      "pad_checks": [
+        {
+          "pad": "1",
+          "board_net": "N18051781",
+          "rockchip_reference_net": "Net-(U1000R-MIPI_D/C_PHY1_VREG)",
+          "net_label_same": false,
+          "board_endpoint_count": 2,
+          "reference_endpoint_count": 2,
+          "endpoint_sets_exact": true,
+          "shared_endpoints": 2,
+          "board_only_endpoints": 0,
+          "reference_only_endpoints": 0
+        },
+        {
+          "pad": "2",
+          "board_net": "GND",
+          "rockchip_reference_net": "GND",
+          "net_label_same": true,
+          "board_endpoint_count": 1050,
+          "reference_endpoint_count": 1030,
+          "endpoint_sets_exact": false,
+          "shared_endpoints": 973,
+          "board_only_endpoints": 77,
+          "reference_only_endpoints": 57
+        }
+      ],
+      "pads_compared_to_reference": 2,
+      "pad_net_label_matches": 1,
+      "endpoint_sets_exact_count": 1,
+      "all_pad_endpoint_sets_exact": false,
+      "disposition": "HOLD_REVIEW_REFERENCE_TOPOLOGY_NOT_EXACT"
+    },
+    {
+      "reference": "C1609",
+      "board_value": "1uF",
+      "reference_schematic_value": "1uF",
+      "same_value_as_reference": true,
+      "board_fp_id": ":",
+      "reference_schematic_footprint": "C0201",
+      "reference_template_board_footprint": ":",
+      "same_template_board_fp_id": true,
+      "board_xy_mm": [
+        27.365,
+        56.904
+      ],
+      "template_xy_mm": [
+        -0.635,
+        -6.096
+      ],
+      "placement_delta_mm": [
+        28.0,
+        63.0
+      ],
+      "board_rotation_deg": 0.0,
+      "template_rotation_deg": 0.0,
+      "board_pad_count": 2,
+      "template_board_pad_count": 2,
+      "template_schematic_present": true,
+      "template_board_present": true,
+      "pad_checks": [
+        {
+          "pad": "1",
+          "board_net": "VDD_0V75_S0",
+          "rockchip_reference_net": "VDD_0V75_S0",
+          "net_label_same": true,
+          "board_endpoint_count": 23,
+          "reference_endpoint_count": 23,
+          "endpoint_sets_exact": true,
+          "shared_endpoints": 23,
+          "board_only_endpoints": 0,
+          "reference_only_endpoints": 0
+        },
+        {
+          "pad": "2",
+          "board_net": "GND",
+          "rockchip_reference_net": "GND",
+          "net_label_same": true,
+          "board_endpoint_count": 1050,
+          "reference_endpoint_count": 1030,
+          "endpoint_sets_exact": false,
+          "shared_endpoints": 973,
+          "board_only_endpoints": 77,
+          "reference_only_endpoints": 57
+        }
+      ],
+      "pads_compared_to_reference": 2,
+      "pad_net_label_matches": 2,
+      "endpoint_sets_exact_count": 1,
+      "all_pad_endpoint_sets_exact": false,
+      "disposition": "HOLD_REVIEW_REFERENCE_TOPOLOGY_NOT_EXACT"
+    },
+    {
+      "reference": "C1801",
+      "board_value": "4.7uF",
+      "reference_schematic_value": "4.7uF",
+      "same_value_as_reference": true,
+      "board_fp_id": ":",
+      "reference_schematic_footprint": "C0402",
+      "reference_template_board_footprint": ":",
+      "same_template_board_fp_id": true,
+      "board_xy_mm": [
+        66.227,
+        44.331
+      ],
+      "template_xy_mm": [
+        38.227,
+        -18.669
+      ],
+      "placement_delta_mm": [
+        28.0,
+        63.0
+      ],
+      "board_rotation_deg": 0.0,
+      "template_rotation_deg": 0.0,
+      "board_pad_count": 2,
+      "template_board_pad_count": 2,
+      "template_schematic_present": true,
+      "template_board_present": true,
+      "pad_checks": [
+        {
+          "pad": "1",
+          "board_net": "VCCA_1V8_S0",
+          "rockchip_reference_net": "VCCA_1V8_S0",
+          "net_label_same": true,
+          "board_endpoint_count": 36,
+          "reference_endpoint_count": 36,
+          "endpoint_sets_exact": true,
+          "shared_endpoints": 36,
+          "board_only_endpoints": 0,
+          "reference_only_endpoints": 0
+        },
+        {
+          "pad": "2",
+          "board_net": "GND",
+          "rockchip_reference_net": "GND",
+          "net_label_same": true,
+          "board_endpoint_count": 1050,
+          "reference_endpoint_count": 1030,
+          "endpoint_sets_exact": false,
+          "shared_endpoints": 973,
+          "board_only_endpoints": 77,
+          "reference_only_endpoints": 57
+        }
+      ],
+      "pads_compared_to_reference": 2,
+      "pad_net_label_matches": 2,
+      "endpoint_sets_exact_count": 1,
+      "all_pad_endpoint_sets_exact": false,
+      "disposition": "HOLD_REVIEW_REFERENCE_TOPOLOGY_NOT_EXACT"
+    },
+    {
+      "reference": "C1802",
+      "board_value": "1uF",
+      "reference_schematic_value": "1uF",
+      "same_value_as_reference": true,
+      "board_fp_id": ":",
+      "reference_schematic_footprint": "C0201",
+      "reference_template_board_footprint": ":",
+      "same_template_board_fp_id": true,
+      "board_xy_mm": [
+        22.8057,
+        69.8605
+      ],
+      "template_xy_mm": [
+        -5.1943,
+        6.86054
+      ],
+      "placement_delta_mm": [
+        28.0,
+        62.99996
+      ],
+      "board_rotation_deg": 180.0,
+      "template_rotation_deg": 180.0,
+      "board_pad_count": 2,
+      "template_board_pad_count": 2,
+      "template_schematic_present": true,
+      "template_board_present": true,
+      "pad_checks": [
+        {
+          "pad": "1",
+          "board_net": "VDD_0V75_S0",
+          "rockchip_reference_net": "VDD_0V75_S0",
+          "net_label_same": true,
+          "board_endpoint_count": 23,
+          "reference_endpoint_count": 23,
+          "endpoint_sets_exact": true,
+          "shared_endpoints": 23,
+          "board_only_endpoints": 0,
+          "reference_only_endpoints": 0
+        },
+        {
+          "pad": "2",
+          "board_net": "GND",
+          "rockchip_reference_net": "GND",
+          "net_label_same": true,
+          "board_endpoint_count": 1050,
+          "reference_endpoint_count": 1030,
+          "endpoint_sets_exact": false,
+          "shared_endpoints": 973,
+          "board_only_endpoints": 77,
+          "reference_only_endpoints": 57
+        }
+      ],
+      "pads_compared_to_reference": 2,
+      "pad_net_label_matches": 2,
+      "endpoint_sets_exact_count": 1,
+      "all_pad_endpoint_sets_exact": false,
+      "disposition": "HOLD_REVIEW_REFERENCE_TOPOLOGY_NOT_EXACT"
+    },
+    {
+      "reference": "R1301",
+      "board_value": "0R",
+      "reference_schematic_value": "0R",
+      "same_value_as_reference": true,
+      "board_fp_id": ":",
+      "reference_schematic_footprint": "R0201",
+      "reference_template_board_footprint": ":",
+      "same_template_board_fp_id": true,
+      "board_xy_mm": [
+        3.7801,
+        61.5131
+      ],
+      "template_xy_mm": [
+        -24.219916,
+        -1.486916
+      ],
+      "placement_delta_mm": [
+        28.000016,
+        63.000016
+      ],
+      "board_rotation_deg": 180.0,
+      "template_rotation_deg": 180.0,
+      "board_pad_count": 2,
+      "template_board_pad_count": 2,
+      "template_schematic_present": true,
+      "template_board_present": true,
+      "pad_checks": [
+        {
+          "pad": "1",
+          "board_net": "EMMC_D1/FSPI_D1",
+          "rockchip_reference_net": "/13.RK3588_Flash/SD Controller/EMMC_D1/FSPI_D1",
+          "net_label_same": false,
+          "board_endpoint_count": 3,
+          "reference_endpoint_count": 3,
+          "endpoint_sets_exact": true,
+          "shared_endpoints": 3,
+          "board_only_endpoints": 0,
+          "reference_only_endpoints": 0
+        },
+        {
+          "pad": "2",
+          "board_net": "FSPI_D1",
+          "rockchip_reference_net": "FSPI_D1",
+          "net_label_same": true,
+          "board_endpoint_count": 2,
+          "reference_endpoint_count": 2,
+          "endpoint_sets_exact": true,
+          "shared_endpoints": 2,
+          "board_only_endpoints": 0,
+          "reference_only_endpoints": 0
+        }
+      ],
+      "pads_compared_to_reference": 2,
+      "pad_net_label_matches": 1,
+      "endpoint_sets_exact_count": 2,
+      "all_pad_endpoint_sets_exact": true,
+      "disposition": "HOLD_REVIEW_REFERENCE_TOPOLOGY_NOT_EXACT"
+    },
+    {
+      "reference": "R1302",
+      "board_value": "0R",
+      "reference_schematic_value": "0R",
+      "same_value_as_reference": true,
+      "board_fp_id": ":",
+      "reference_schematic_footprint": "R0201",
+      "reference_template_board_footprint": ":",
+      "same_template_board_fp_id": true,
+      "board_xy_mm": [
+        19.0,
+        103.0
+      ],
+      "template_xy_mm": [
+        -20.626578,
+        -0.127
+      ],
+      "placement_delta_mm": [
+        39.626578,
+        103.127
+      ],
+      "board_rotation_deg": 180.0,
+      "template_rotation_deg": 180.0,
+      "board_pad_count": 2,
+      "template_board_pad_count": 2,
+      "template_schematic_present": true,
+      "template_board_present": true,
+      "pad_checks": [
+        {
+          "pad": "1",
+          "board_net": "EMMC_D2/FSPI_D2",
+          "rockchip_reference_net": "/13.RK3588_Flash/SD Controller/EMMC_D2/FSPI_D2",
+          "net_label_same": false,
+          "board_endpoint_count": 3,
+          "reference_endpoint_count": 3,
+          "endpoint_sets_exact": true,
+          "shared_endpoints": 3,
+          "board_only_endpoints": 0,
+          "reference_only_endpoints": 0
+        },
+        {
+          "pad": "2",
+          "board_net": "FSPI_D2",
+          "rockchip_reference_net": "FSPI_D2",
+          "net_label_same": true,
+          "board_endpoint_count": 3,
+          "reference_endpoint_count": 3,
+          "endpoint_sets_exact": true,
+          "shared_endpoints": 3,
+          "board_only_endpoints": 0,
+          "reference_only_endpoints": 0
+        }
+      ],
+      "pads_compared_to_reference": 2,
+      "pad_net_label_matches": 1,
+      "endpoint_sets_exact_count": 2,
+      "all_pad_endpoint_sets_exact": true,
+      "disposition": "HOLD_REVIEW_REFERENCE_TOPOLOGY_NOT_EXACT"
+    },
+    {
+      "reference": "R1303",
+      "board_value": "0R",
+      "reference_schematic_value": "0R",
+      "same_value_as_reference": true,
+      "board_fp_id": ":",
+      "reference_schematic_footprint": "R0201",
+      "reference_template_board_footprint": ":",
+      "same_template_board_fp_id": true,
+      "board_xy_mm": [
+        5.0285,
+        59.2271
+      ],
+      "template_xy_mm": [
+        -22.971506,
+        -3.772916
+      ],
+      "placement_delta_mm": [
+        28.000006,
+        63.000016
+      ],
+      "board_rotation_deg": 180.0,
+      "template_rotation_deg": 180.0,
+      "board_pad_count": 2,
+      "template_board_pad_count": 2,
+      "template_schematic_present": true,
+      "template_board_present": true,
+      "pad_checks": [
+        {
+          "pad": "1",
+          "board_net": "EMMC_D3/FSPI_D3",
+          "rockchip_reference_net": "/13.RK3588_Flash/SD Controller/EMMC_D3/FSPI_D3",
+          "net_label_same": false,
+          "board_endpoint_count": 3,
+          "reference_endpoint_count": 3,
+          "endpoint_sets_exact": true,
+          "shared_endpoints": 3,
+          "board_only_endpoints": 0,
+          "reference_only_endpoints": 0
+        },
+        {
+          "pad": "2",
+          "board_net": "FSPI_D3",
+          "rockchip_reference_net": "FSPI_D3",
+          "net_label_same": true,
+          "board_endpoint_count": 3,
+          "reference_endpoint_count": 3,
+          "endpoint_sets_exact": true,
+          "shared_endpoints": 3,
+          "board_only_endpoints": 0,
+          "reference_only_endpoints": 0
+        }
+      ],
+      "pads_compared_to_reference": 2,
+      "pad_net_label_matches": 1,
+      "endpoint_sets_exact_count": 2,
+      "all_pad_endpoint_sets_exact": true,
+      "disposition": "HOLD_REVIEW_REFERENCE_TOPOLOGY_NOT_EXACT"
+    },
+    {
+      "reference": "R1304",
+      "board_value": "0R",
+      "reference_schematic_value": "0R",
+      "same_value_as_reference": true,
+      "board_fp_id": ":",
+      "reference_schematic_footprint": "R0201",
+      "reference_template_board_footprint": ":",
+      "same_template_board_fp_id": true,
+      "board_xy_mm": [
+        3.489,
+        63.3226
+      ],
+      "template_xy_mm": [
+        -24.511,
+        0.32258
+      ],
+      "placement_delta_mm": [
+        28.0,
+        63.00002
+      ],
+      "board_rotation_deg": 180.0,
+      "template_rotation_deg": 180.0,
+      "board_pad_count": 2,
+      "template_board_pad_count": 2,
+      "template_schematic_present": true,
+      "template_board_present": true,
+      "pad_checks": [
+        {
+          "pad": "1",
+          "board_net": "EMMC_CMD/FSPI_CLK",
+          "rockchip_reference_net": "/13.RK3588_Flash/SD Controller/EMMC_CMD/FSPI_CLK",
+          "net_label_same": false,
+          "board_endpoint_count": 3,
+          "reference_endpoint_count": 3,
+          "endpoint_sets_exact": true,
+          "shared_endpoints": 3,
+          "board_only_endpoints": 0,
+          "reference_only_endpoints": 0
+        },
+        {
+          "pad": "2",
+          "board_net": "FSPI_CLK",
+          "rockchip_reference_net": "FSPI_CLK",
+          "net_label_same": true,
+          "board_endpoint_count": 2,
+          "reference_endpoint_count": 2,
+          "endpoint_sets_exact": true,
+          "shared_endpoints": 2,
+          "board_only_endpoints": 0,
+          "reference_only_endpoints": 0
+        }
+      ],
+      "pads_compared_to_reference": 2,
+      "pad_net_label_matches": 1,
+      "endpoint_sets_exact_count": 2,
+      "all_pad_endpoint_sets_exact": true,
+      "disposition": "HOLD_REVIEW_REFERENCE_TOPOLOGY_NOT_EXACT"
+    },
+    {
+      "reference": "R1314",
+      "board_value": "0R",
+      "reference_schematic_value": "0R",
+      "same_value_as_reference": true,
+      "board_fp_id": ":",
+      "reference_schematic_footprint": "R0201",
+      "reference_template_board_footprint": ":",
+      "same_template_board_fp_id": true,
+      "board_xy_mm": [
+        39.0,
+        103.0
+      ],
+      "template_xy_mm": [
+        -17.377156,
+        -1.524
+      ],
+      "placement_delta_mm": [
+        56.377156,
+        104.524
+      ],
+      "board_rotation_deg": 180.0,
+      "template_rotation_deg": 180.0,
+      "board_pad_count": 2,
+      "template_board_pad_count": 2,
+      "template_schematic_present": true,
+      "template_board_present": true,
+      "pad_checks": [
+        {
+          "pad": "1",
+          "board_net": "N26065462",
+          "rockchip_reference_net": "Net-(U1000C-GPIO2_D4_u)",
+          "net_label_same": false,
+          "board_endpoint_count": 2,
+          "reference_endpoint_count": 2,
+          "endpoint_sets_exact": true,
+          "shared_endpoints": 2,
+          "board_only_endpoints": 0,
+          "reference_only_endpoints": 0
+        },
+        {
+          "pad": "2",
+          "board_net": "EMMC_D4",
+          "rockchip_reference_net": "EMMC_D4",
+          "net_label_same": true,
+          "board_endpoint_count": 2,
+          "reference_endpoint_count": 2,
+          "endpoint_sets_exact": true,
+          "shared_endpoints": 2,
+          "board_only_endpoints": 0,
+          "reference_only_endpoints": 0
+        }
+      ],
+      "pads_compared_to_reference": 2,
+      "pad_net_label_matches": 1,
+      "endpoint_sets_exact_count": 2,
+      "all_pad_endpoint_sets_exact": true,
+      "disposition": "HOLD_REVIEW_REFERENCE_TOPOLOGY_NOT_EXACT"
+    },
+    {
+      "reference": "R1315",
+      "board_value": "0R",
+      "reference_schematic_value": "0R",
+      "same_value_as_reference": true,
+      "board_fp_id": ":",
+      "reference_schematic_footprint": "R0201",
+      "reference_template_board_footprint": ":",
+      "same_template_board_fp_id": true,
+      "board_xy_mm": [
+        39.0,
+        116.0
+      ],
+      "template_xy_mm": [
+        -18.0848,
+        -2.6162
+      ],
+      "placement_delta_mm": [
+        57.0848,
+        118.6162
+      ],
+      "board_rotation_deg": 135.0,
+      "template_rotation_deg": 135.0,
+      "board_pad_count": 2,
+      "template_board_pad_count": 2,
+      "template_schematic_present": true,
+      "template_board_present": true,
+      "pad_checks": [
+        {
+          "pad": "1",
+          "board_net": "N26065494",
+          "rockchip_reference_net": "Net-(U1000C-GPIO2_D5_u)",
+          "net_label_same": false,
+          "board_endpoint_count": 2,
+          "reference_endpoint_count": 2,
+          "endpoint_sets_exact": true,
+          "shared_endpoints": 2,
+          "board_only_endpoints": 0,
+          "reference_only_endpoints": 0
+        },
+        {
+          "pad": "2",
+          "board_net": "EMMC_D5",
+          "rockchip_reference_net": "EMMC_D5",
+          "net_label_same": true,
+          "board_endpoint_count": 2,
+          "reference_endpoint_count": 2,
+          "endpoint_sets_exact": true,
+          "shared_endpoints": 2,
+          "board_only_endpoints": 0,
+          "reference_only_endpoints": 0
+        }
+      ],
+      "pads_compared_to_reference": 2,
+      "pad_net_label_matches": 1,
+      "endpoint_sets_exact_count": 2,
+      "all_pad_endpoint_sets_exact": true,
+      "disposition": "HOLD_REVIEW_REFERENCE_TOPOLOGY_NOT_EXACT"
+    },
+    {
+      "reference": "R1316",
+      "board_value": "0R",
+      "reference_schematic_value": "0R",
+      "same_value_as_reference": true,
+      "board_fp_id": ":",
+      "reference_schematic_footprint": "R0201",
+      "reference_template_board_footprint": ":",
+      "same_template_board_fp_id": true,
+      "board_xy_mm": [
+        42.0,
+        103.0
+      ],
+      "template_xy_mm": [
+        -19.685,
+        -0.5461
+      ],
+      "placement_delta_mm": [
+        61.685,
+        103.5461
+      ],
+      "board_rotation_deg": 180.0,
+      "template_rotation_deg": 180.0,
+      "board_pad_count": 2,
+      "template_board_pad_count": 2,
+      "template_schematic_present": true,
+      "template_board_present": true,
+      "pad_checks": [
+        {
+          "pad": "1",
+          "board_net": "N26065519",
+          "rockchip_reference_net": "Net-(U1000C-GPIO2_D7_u)",
+          "net_label_same": false,
+          "board_endpoint_count": 2,
+          "reference_endpoint_count": 2,
+          "endpoint_sets_exact": true,
+          "shared_endpoints": 2,
+          "board_only_endpoints": 0,
+          "reference_only_endpoints": 0
+        },
+        {
+          "pad": "2",
+          "board_net": "EMMC_D7",
+          "rockchip_reference_net": "EMMC_D7",
+          "net_label_same": true,
+          "board_endpoint_count": 2,
+          "reference_endpoint_count": 2,
+          "endpoint_sets_exact": true,
+          "shared_endpoints": 2,
+          "board_only_endpoints": 0,
+          "reference_only_endpoints": 0
+        }
+      ],
+      "pads_compared_to_reference": 2,
+      "pad_net_label_matches": 1,
+      "endpoint_sets_exact_count": 2,
+      "all_pad_endpoint_sets_exact": true,
+      "disposition": "HOLD_REVIEW_REFERENCE_TOPOLOGY_NOT_EXACT"
+    },
+    {
+      "reference": "R1317",
+      "board_value": "0R",
+      "reference_schematic_value": "0R",
+      "same_value_as_reference": true,
+      "board_fp_id": ":",
+      "reference_schematic_footprint": "R0402",
+      "reference_template_board_footprint": ":",
+      "same_template_board_fp_id": true,
+      "board_xy_mm": [
+        42.0,
+        116.0
+      ],
+      "template_xy_mm": [
+        -23.241,
+        1.905
+      ],
+      "placement_delta_mm": [
+        65.241,
+        114.095
+      ],
+      "board_rotation_deg": 180.0,
+      "template_rotation_deg": 180.0,
+      "board_pad_count": 2,
+      "template_board_pad_count": 2,
+      "template_schematic_present": true,
+      "template_board_present": true,
+      "pad_checks": [
+        {
+          "pad": "1",
+          "board_net": "N23230466",
+          "rockchip_reference_net": "Net-(U1000C-GPIO2_A1_d)",
+          "net_label_same": false,
+          "board_endpoint_count": 2,
+          "reference_endpoint_count": 2,
+          "endpoint_sets_exact": true,
+          "shared_endpoints": 2,
+          "board_only_endpoints": 0,
+          "reference_only_endpoints": 0
+        },
+        {
+          "pad": "2",
+          "board_net": "EMMC_CLKOUT",
+          "rockchip_reference_net": "EMMC_CLKOUT",
+          "net_label_same": true,
+          "board_endpoint_count": 3,
+          "reference_endpoint_count": 3,
+          "endpoint_sets_exact": true,
+          "shared_endpoints": 3,
+          "board_only_endpoints": 0,
+          "reference_only_endpoints": 0
+        }
+      ],
+      "pads_compared_to_reference": 2,
+      "pad_net_label_matches": 1,
+      "endpoint_sets_exact_count": 2,
+      "all_pad_endpoint_sets_exact": true,
+      "disposition": "HOLD_REVIEW_REFERENCE_TOPOLOGY_NOT_EXACT"
+    },
+    {
+      "reference": "R1318",
+      "board_value": "0R",
+      "reference_schematic_value": "0R",
+      "same_value_as_reference": true,
+      "board_fp_id": ":",
+      "reference_schematic_footprint": "R0201",
+      "reference_template_board_footprint": ":",
+      "same_template_board_fp_id": true,
+      "board_xy_mm": [
+        1.964999,
+        60.968
+      ],
+      "template_xy_mm": [
+        -26.035,
+        -2.032
+      ],
+      "placement_delta_mm": [
+        27.999999,
+        63.0
+      ],
+      "board_rotation_deg": 180.0,
+      "template_rotation_deg": 180.0,
+      "board_pad_count": 2,
+      "template_board_pad_count": 2,
+      "template_schematic_present": true,
+      "template_board_present": true,
+      "pad_checks": [
+        {
+          "pad": "1",
+          "board_net": "N26065546",
+          "rockchip_reference_net": "Net-(U1000C-GPIO2_A3_d)",
+          "net_label_same": false,
+          "board_endpoint_count": 2,
+          "reference_endpoint_count": 2,
+          "endpoint_sets_exact": true,
+          "shared_endpoints": 2,
+          "board_only_endpoints": 0,
+          "reference_only_endpoints": 0
+        },
+        {
+          "pad": "2",
+          "board_net": "EMMC_RSTN",
+          "rockchip_reference_net": "EMMC_RSTN",
+          "net_label_same": true,
+          "board_endpoint_count": 3,
+          "reference_endpoint_count": 3,
+          "endpoint_sets_exact": true,
+          "shared_endpoints": 3,
+          "board_only_endpoints": 0,
+          "reference_only_endpoints": 0
+        }
+      ],
+      "pads_compared_to_reference": 2,
+      "pad_net_label_matches": 1,
+      "endpoint_sets_exact_count": 2,
+      "all_pad_endpoint_sets_exact": true,
+      "disposition": "HOLD_REVIEW_REFERENCE_TOPOLOGY_NOT_EXACT"
+    }
+  ]
+}

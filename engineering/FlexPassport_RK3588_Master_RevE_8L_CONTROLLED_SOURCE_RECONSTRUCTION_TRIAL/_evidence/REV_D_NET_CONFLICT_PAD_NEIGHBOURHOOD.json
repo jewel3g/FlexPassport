@@ -1,0 +1,1566 @@
+[
+  {
+    "board_ref": "C1003",
+    "pad": "1",
+    "board_net": "VDD_GPU_S0",
+    "schematic_net": "RK_VCC4V0_SYS",
+    "board_component_value": "22uF",
+    "schematic_same_ref_value": "22uF 10V",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (VDD_GPU_S0) doesn't match net given by schematic (RK_VCC4V0_SYS)",
+    "item_description": "Pad 1 [VDD_GPU_S0] of C1003 on BOTTOM",
+    "pad_xy_mm": [
+      31.29998,
+      22.0
+    ],
+    "pad_size_mm": [
+      0.8001,
+      0.89992
+    ],
+    "nearby_track_count": 0,
+    "nearby_tracks": []
+  },
+  {
+    "board_ref": "C1070",
+    "pad": "1",
+    "board_net": "VDD_CPU_LIT_S0",
+    "schematic_net": "SHARED_3V3",
+    "board_component_value": "100nF",
+    "schematic_same_ref_value": "100nF",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "True",
+    "issue_description": "Pad net (VDD_CPU_LIT_S0) doesn't match net given by schematic (SHARED_3V3)",
+    "item_description": "Pad 1 [VDD_CPU_LIT_S0] of C1070 on BOTTOM",
+    "pad_xy_mm": [
+      25.7249,
+      63.47601
+    ],
+    "pad_size_mm": [
+      0.07341,
+      0.07341
+    ],
+    "nearby_track_count": 0,
+    "nearby_tracks": []
+  },
+  {
+    "board_ref": "C1071",
+    "pad": "1",
+    "board_net": "VDD_CPU_LIT_S0",
+    "schematic_net": "RK_DSI0_VDD",
+    "board_component_value": "1uF",
+    "schematic_same_ref_value": "4.7uF",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (VDD_CPU_LIT_S0) doesn't match net given by schematic (RK_DSI0_VDD)",
+    "item_description": "Pad 1 [VDD_CPU_LIT_S0] of C1071 on BOTTOM",
+    "pad_xy_mm": [
+      25.0747,
+      63.97331
+    ],
+    "pad_size_mm": [
+      0.07341,
+      0.07341
+    ],
+    "nearby_track_count": 0,
+    "nearby_tracks": []
+  },
+  {
+    "board_ref": "C1082",
+    "pad": "1",
+    "board_net": "VDD_CPU_LIT_S0",
+    "schematic_net": "SHARED_3V3",
+    "board_component_value": "22uF",
+    "schematic_same_ref_value": "100nF",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (VDD_CPU_LIT_S0) doesn't match net given by schematic (SHARED_3V3)",
+    "item_description": "Pad 1 [VDD_CPU_LIT_S0] of C1082 on BOTTOM",
+    "pad_xy_mm": [
+      73.212,
+      67.12598
+    ],
+    "pad_size_mm": [
+      0.8001,
+      0.89992
+    ],
+    "nearby_track_count": 0,
+    "nearby_tracks": []
+  },
+  {
+    "board_ref": "C1046",
+    "pad": "1",
+    "board_net": "VDD_VDENC_S0",
+    "schematic_net": "SHARED_3V3",
+    "board_component_value": "22uF",
+    "schematic_same_ref_value": "100nF",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (VDD_VDENC_S0) doesn't match net given by schematic (SHARED_3V3)",
+    "item_description": "Pad 1 [VDD_VDENC_S0] of C1046 on BOTTOM",
+    "pad_xy_mm": [
+      67.17798,
+      60.333
+    ],
+    "pad_size_mm": [
+      0.8001,
+      0.89992
+    ],
+    "nearby_track_count": 0,
+    "nearby_tracks": []
+  },
+  {
+    "board_ref": "C1047",
+    "pad": "1",
+    "board_net": "VDD_VDENC_S0",
+    "schematic_net": "RK_GPIO_3V3",
+    "board_component_value": "10uF",
+    "schematic_same_ref_value": "4.7uF",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (VDD_VDENC_S0) doesn't match net given by schematic (RK_GPIO_3V3)",
+    "item_description": "Pad 1 [VDD_VDENC_S0] of C1047 on BOTTOM",
+    "pad_xy_mm": [
+      30.2098,
+      62.4925
+    ],
+    "pad_size_mm": [
+      0.11887,
+      0.11887
+    ],
+    "nearby_track_count": 0,
+    "nearby_tracks": []
+  },
+  {
+    "board_ref": "C1048",
+    "pad": "1",
+    "board_net": "VDD_VDENC_S0",
+    "schematic_net": "SHARED_5V_PERIPH",
+    "board_component_value": "1uF",
+    "schematic_same_ref_value": "100nF",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (VDD_VDENC_S0) doesn't match net given by schematic (SHARED_5V_PERIPH)",
+    "item_description": "Pad 1 [VDD_VDENC_S0] of C1048 on BOTTOM",
+    "pad_xy_mm": [
+      30.27639,
+      63.3246
+    ],
+    "pad_size_mm": [
+      0.07341,
+      0.07341
+    ],
+    "nearby_track_count": 0,
+    "nearby_tracks": []
+  },
+  {
+    "board_ref": "C1049",
+    "pad": "1",
+    "board_net": "VDD_VDENC_S0",
+    "schematic_net": "RK_GPIO_5V",
+    "board_component_value": "100nF",
+    "schematic_same_ref_value": "4.7uF",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (VDD_VDENC_S0) doesn't match net given by schematic (RK_GPIO_5V)",
+    "item_description": "Pad 1 [VDD_VDENC_S0] of C1049 on BOTTOM",
+    "pad_xy_mm": [
+      30.92451,
+      63.3246
+    ],
+    "pad_size_mm": [
+      0.07341,
+      0.07341
+    ],
+    "nearby_track_count": 0,
+    "nearby_tracks": []
+  },
+  {
+    "board_ref": "C1050",
+    "pad": "1",
+    "board_net": "VDD_VDENC_S0",
+    "schematic_net": "RK_VCC_1V8_S0",
+    "board_component_value": "100nF",
+    "schematic_same_ref_value": "100nF",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "True",
+    "issue_description": "Pad net (VDD_VDENC_S0) doesn't match net given by schematic (RK_VCC_1V8_S0)",
+    "item_description": "Pad 1 [VDD_VDENC_S0] of C1050 on BOTTOM",
+    "pad_xy_mm": [
+      30.93371,
+      64.6251
+    ],
+    "pad_size_mm": [
+      0.07341,
+      0.07341
+    ],
+    "nearby_track_count": 0,
+    "nearby_tracks": []
+  },
+  {
+    "board_ref": "C1051",
+    "pad": "1",
+    "board_net": "VDD_CPU_BIG1_MEM_S0",
+    "schematic_net": "RK_GPIO_3V3",
+    "board_component_value": "1uF",
+    "schematic_same_ref_value": "100nF",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (VDD_CPU_BIG1_MEM_S0) doesn't match net given by schematic (RK_GPIO_3V3)",
+    "item_description": "Pad 1 [VDD_CPU_BIG1_MEM_S0] of C1051 on BOTTOM",
+    "pad_xy_mm": [
+      26.2223,
+      65.84129
+    ],
+    "pad_size_mm": [
+      0.07341,
+      0.07341
+    ],
+    "nearby_track_count": 0,
+    "nearby_tracks": []
+  },
+  {
+    "board_ref": "C1052",
+    "pad": "1",
+    "board_net": "VDD_VDENC_S0",
+    "schematic_net": "RK_VCC_1V8_S0",
+    "board_component_value": "1uF",
+    "schematic_same_ref_value": "100nF",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (VDD_VDENC_S0) doesn't match net given by schematic (RK_VCC_1V8_S0)",
+    "item_description": "Pad 1 [VDD_VDENC_S0] of C1052 on BOTTOM",
+    "pad_xy_mm": [
+      30.93371,
+      63.9749
+    ],
+    "pad_size_mm": [
+      0.07341,
+      0.07341
+    ],
+    "nearby_track_count": 0,
+    "nearby_tracks": []
+  },
+  {
+    "board_ref": "C1201",
+    "pad": "1",
+    "board_net": "VDDQ_DDR_S0",
+    "schematic_net": "SLIM_SD_3V3",
+    "board_component_value": "1uF",
+    "schematic_same_ref_value": "10uF 6.3V X5R",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (VDDQ_DDR_S0) doesn't match net given by schematic (SLIM_SD_3V3)",
+    "item_description": "Pad 1 [VDDQ_DDR_S0] of C1201 on BOTTOM",
+    "pad_xy_mm": [
+      32.2248,
+      68.53391
+    ],
+    "pad_size_mm": [
+      0.07341,
+      0.07341
+    ],
+    "nearby_track_count": 8,
+    "nearby_tracks": [
+      {
+        "net": "VDDQ_DDR_S0",
+        "layer": "BOTTOM",
+        "distance_mm": 0.0,
+        "width_mm": 0.254,
+        "via": false
+      },
+      {
+        "net": "VDDQ_DDR_S0",
+        "layer": "BOTTOM",
+        "distance_mm": 0.0089,
+        "width_mm": 0.254,
+        "via": false
+      },
+      {
+        "net": "VDDQ_DDR_S0",
+        "layer": "BOTTOM",
+        "distance_mm": 0.0,
+        "width_mm": 0.254,
+        "via": false
+      },
+      {
+        "net": "VDDQ_DDR_CKE_S3",
+        "layer": "L6-S2",
+        "distance_mm": 0.0244,
+        "width_mm": 0.0889,
+        "via": false
+      },
+      {
+        "net": "VDDQ_DDR_CKE_S3",
+        "layer": "L6-S2",
+        "distance_mm": 0.0753,
+        "width_mm": 0.0889,
+        "via": false
+      },
+      {
+        "net": "VDDQ_DDR_CKE_S3",
+        "layer": "L6-S2",
+        "distance_mm": 0.0417,
+        "width_mm": 0.0889,
+        "via": false
+      },
+      {
+        "net": "VDDQ_DDR_CKE_S3",
+        "layer": "L6-S2",
+        "distance_mm": 0.0155,
+        "width_mm": 0.0889,
+        "via": false
+      },
+      {
+        "net": "VDDQ_DDR_CKE_S3",
+        "layer": "L6-S2",
+        "distance_mm": 0.0412,
+        "width_mm": 0.0889,
+        "via": false
+      }
+    ]
+  },
+  {
+    "board_ref": "C1202",
+    "pad": "1",
+    "board_net": "VDDQ_DDR_S0",
+    "schematic_net": "SLIM_SD_3V3",
+    "board_component_value": "1uF",
+    "schematic_same_ref_value": "100nF 16V",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (VDDQ_DDR_S0) doesn't match net given by schematic (SLIM_SD_3V3)",
+    "item_description": "Pad 1 [VDDQ_DDR_S0] of C1202 on BOTTOM",
+    "pad_xy_mm": [
+      33.52351,
+      64.6248
+    ],
+    "pad_size_mm": [
+      0.07341,
+      0.07341
+    ],
+    "nearby_track_count": 3,
+    "nearby_tracks": [
+      {
+        "net": "VDDQ_DDR_S0",
+        "layer": "BOTTOM",
+        "distance_mm": 0.0,
+        "width_mm": 0.254,
+        "via": false
+      },
+      {
+        "net": "VDDQ_DDR_S0",
+        "layer": "BOTTOM",
+        "distance_mm": 0.0016,
+        "width_mm": 0.254,
+        "via": false
+      },
+      {
+        "net": "VDDQ_DDR_S0",
+        "layer": "BOTTOM",
+        "distance_mm": 0.0,
+        "width_mm": 0.254,
+        "via": false
+      }
+    ]
+  },
+  {
+    "board_ref": "R1201",
+    "pad": "1",
+    "board_net": "N24141374",
+    "schematic_net": "RK_SDMMC_D0",
+    "board_component_value": "240R",
+    "schematic_same_ref_value": "22R",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (N24141374) doesn't match net given by schematic (RK_SDMMC_D0)",
+    "item_description": "Pad 1 [N24141374] of R1201 on BOTTOM",
+    "pad_xy_mm": [
+      35.112,
+      69.79829
+    ],
+    "pad_size_mm": [
+      0.07341,
+      0.07341
+    ],
+    "nearby_track_count": 0,
+    "nearby_tracks": []
+  },
+  {
+    "board_ref": "R1201",
+    "pad": "2",
+    "board_net": "VDDQ_DDR_S0",
+    "schematic_net": "SLIM_SD_D0",
+    "board_component_value": "240R",
+    "schematic_same_ref_value": "22R",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (VDDQ_DDR_S0) doesn't match net given by schematic (SLIM_SD_D0)",
+    "item_description": "Pad 2 [VDDQ_DDR_S0] of R1201 on BOTTOM",
+    "pad_xy_mm": [
+      35.112,
+      69.29791
+    ],
+    "pad_size_mm": [
+      0.07341,
+      0.07341
+    ],
+    "nearby_track_count": 3,
+    "nearby_tracks": [
+      {
+        "net": "VDDQ_DDR_S0",
+        "layer": "BOTTOM",
+        "distance_mm": 0.0,
+        "width_mm": 0.254,
+        "via": false
+      },
+      {
+        "net": "DDR_CH0_DQS0N_B",
+        "layer": "L6-S2",
+        "distance_mm": 0.0241,
+        "width_mm": 0.0991,
+        "via": false
+      },
+      {
+        "net": "DDR_CH0_DQS0N_B",
+        "layer": "L6-S2",
+        "distance_mm": 0.0252,
+        "width_mm": 0.0991,
+        "via": false
+      }
+    ]
+  },
+  {
+    "board_ref": "R1202",
+    "pad": "1",
+    "board_net": "N19366700",
+    "schematic_net": "RK_SDMMC_D1",
+    "board_component_value": "240R",
+    "schematic_same_ref_value": "22R",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (N19366700) doesn't match net given by schematic (RK_SDMMC_D1)",
+    "item_description": "Pad 1 [N19366700] of R1202 on BOTTOM",
+    "pad_xy_mm": [
+      34.35,
+      69.79829
+    ],
+    "pad_size_mm": [
+      0.07341,
+      0.07341
+    ],
+    "nearby_track_count": 0,
+    "nearby_tracks": []
+  },
+  {
+    "board_ref": "R1202",
+    "pad": "2",
+    "board_net": "VDDQ_DDR_S0",
+    "schematic_net": "SLIM_SD_D1",
+    "board_component_value": "240R",
+    "schematic_same_ref_value": "22R",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (VDDQ_DDR_S0) doesn't match net given by schematic (SLIM_SD_D1)",
+    "item_description": "Pad 2 [VDDQ_DDR_S0] of R1202 on BOTTOM",
+    "pad_xy_mm": [
+      34.35,
+      69.29791
+    ],
+    "pad_size_mm": [
+      0.07341,
+      0.07341
+    ],
+    "nearby_track_count": 2,
+    "nearby_tracks": [
+      {
+        "net": "VDDQ_DDR_S0",
+        "layer": "BOTTOM",
+        "distance_mm": 0.0,
+        "width_mm": 0.254,
+        "via": false
+      },
+      {
+        "net": "VDDQ_DDR_S0",
+        "layer": "BOTTOM",
+        "distance_mm": 0.0,
+        "width_mm": 0.254,
+        "via": false
+      }
+    ]
+  },
+  {
+    "board_ref": "R1203",
+    "pad": "1",
+    "board_net": "N23213062",
+    "schematic_net": "RK_SDMMC_D2",
+    "board_component_value": "240R",
+    "schematic_same_ref_value": "22R",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (N23213062) doesn't match net given by schematic (RK_SDMMC_D2)",
+    "item_description": "Pad 1 [N23213062] of R1203 on BOTTOM",
+    "pad_xy_mm": [
+      27.873,
+      70.48919
+    ],
+    "pad_size_mm": [
+      0.07341,
+      0.07341
+    ],
+    "nearby_track_count": 2,
+    "nearby_tracks": [
+      {
+        "net": "DDR_CH1_DQS0P_D",
+        "layer": "L6-S2",
+        "distance_mm": 0.0912,
+        "width_mm": 0.0991,
+        "via": false
+      },
+      {
+        "net": "DDR_CH1_DQS0P_D",
+        "layer": "L6-S2",
+        "distance_mm": 0.0912,
+        "width_mm": 0.0991,
+        "via": false
+      }
+    ]
+  },
+  {
+    "board_ref": "R1203",
+    "pad": "2",
+    "board_net": "VDDQ_DDR_S0",
+    "schematic_net": "SLIM_SD_D2",
+    "board_component_value": "240R",
+    "schematic_same_ref_value": "22R",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (VDDQ_DDR_S0) doesn't match net given by schematic (SLIM_SD_D2)",
+    "item_description": "Pad 2 [VDDQ_DDR_S0] of R1203 on BOTTOM",
+    "pad_xy_mm": [
+      27.873,
+      69.98881
+    ],
+    "pad_size_mm": [
+      0.07341,
+      0.07341
+    ],
+    "nearby_track_count": 2,
+    "nearby_tracks": [
+      {
+        "net": "VDDQ_DDR_S0",
+        "layer": "BOTTOM",
+        "distance_mm": 0.0,
+        "width_mm": 0.0889,
+        "via": false
+      },
+      {
+        "net": "DDR_CH1_DQS0P_D",
+        "layer": "L6-S2",
+        "distance_mm": 0.0912,
+        "width_mm": 0.0991,
+        "via": false
+      }
+    ]
+  },
+  {
+    "board_ref": "R1204",
+    "pad": "1",
+    "board_net": "VDDQ_DDR_CK_S0",
+    "schematic_net": "RK_SDMMC_D3",
+    "board_component_value": "0R",
+    "schematic_same_ref_value": "22R",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (VDDQ_DDR_CK_S0) doesn't match net given by schematic (RK_SDMMC_D3)",
+    "item_description": "Pad 1 [VDDQ_DDR_CK_S0] of R1204 on BOTTOM",
+    "pad_xy_mm": [
+      51.876,
+      78.62098
+    ],
+    "pad_size_mm": [
+      0.64999,
+      0.8001
+    ],
+    "nearby_track_count": 0,
+    "nearby_tracks": []
+  },
+  {
+    "board_ref": "R1204",
+    "pad": "2",
+    "board_net": "VDDQ_DDR_S0",
+    "schematic_net": "SLIM_SD_D3",
+    "board_component_value": "0R",
+    "schematic_same_ref_value": "22R",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (VDDQ_DDR_S0) doesn't match net given by schematic (SLIM_SD_D3)",
+    "item_description": "Pad 2 [VDDQ_DDR_S0] of R1204 on BOTTOM",
+    "pad_xy_mm": [
+      51.876,
+      80.07082
+    ],
+    "pad_size_mm": [
+      0.64999,
+      0.8001
+    ],
+    "nearby_track_count": 3,
+    "nearby_tracks": [
+      {
+        "net": "DDR_RESET",
+        "layer": "TOP",
+        "distance_mm": 0.3112,
+        "width_mm": 0.127,
+        "via": false
+      },
+      {
+        "net": "DDR_RESET",
+        "layer": "TOP",
+        "distance_mm": 0.2379,
+        "width_mm": 0.127,
+        "via": false
+      },
+      {
+        "net": "DDR_RESET",
+        "layer": "TOP",
+        "distance_mm": 0.0525,
+        "width_mm": 0.127,
+        "via": false
+      }
+    ]
+  },
+  {
+    "board_ref": "R1205",
+    "pad": "1",
+    "board_net": "VDDQ_DDR_CKE_S3",
+    "schematic_net": "RK_SDMMC_CMD",
+    "board_component_value": "0R",
+    "schematic_same_ref_value": "22R",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (VDDQ_DDR_CKE_S3) doesn't match net given by schematic (RK_SDMMC_CMD)",
+    "item_description": "Pad 1 [VDDQ_DDR_CKE_S3] of R1205 on BOTTOM",
+    "pad_xy_mm": [
+      53.65401,
+      78.494
+    ],
+    "pad_size_mm": [
+      0.54991,
+      0.54991
+    ],
+    "nearby_track_count": 0,
+    "nearby_tracks": []
+  },
+  {
+    "board_ref": "R1205",
+    "pad": "2",
+    "board_net": "VDD2_DDR_S3",
+    "schematic_net": "SLIM_SD_CMD",
+    "board_component_value": "0R",
+    "schematic_same_ref_value": "22R",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (VDD2_DDR_S3) doesn't match net given by schematic (SLIM_SD_CMD)",
+    "item_description": "Pad 2 [VDD2_DDR_S3] of R1205 on BOTTOM",
+    "pad_xy_mm": [
+      54.55419,
+      78.494
+    ],
+    "pad_size_mm": [
+      0.54991,
+      0.54991
+    ],
+    "nearby_track_count": 0,
+    "nearby_tracks": []
+  },
+  {
+    "board_ref": "R1301",
+    "pad": "1",
+    "board_net": "EMMC_D1/FSPI_D1",
+    "schematic_net": "SLIM_PWRKEY",
+    "board_component_value": "0R",
+    "schematic_same_ref_value": "100R power-key qualification HOLD",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (EMMC_D1/FSPI_D1) doesn't match net given by schematic (SLIM_PWRKEY)",
+    "item_description": "Pad 1 [EMMC_D1/FSPI_D1] of R1301 on BOTTOM",
+    "pad_xy_mm": [
+      4.03029,
+      61.5131
+    ],
+    "pad_size_mm": [
+      0.07341,
+      0.07341
+    ],
+    "nearby_track_count": 0,
+    "nearby_tracks": []
+  },
+  {
+    "board_ref": "R1301",
+    "pad": "2",
+    "board_net": "FSPI_D1",
+    "schematic_net": "RK_PWR_ON",
+    "board_component_value": "0R",
+    "schematic_same_ref_value": "100R power-key qualification HOLD",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (FSPI_D1) doesn't match net given by schematic (RK_PWR_ON)",
+    "item_description": "Pad 2 [FSPI_D1] of R1301 on BOTTOM",
+    "pad_xy_mm": [
+      3.52991,
+      61.5131
+    ],
+    "pad_size_mm": [
+      0.07341,
+      0.07341
+    ],
+    "nearby_track_count": 0,
+    "nearby_tracks": []
+  },
+  {
+    "board_ref": "R1302",
+    "pad": "1",
+    "board_net": "EMMC_D2/FSPI_D2",
+    "schematic_net": "SLIM_RESETKEY",
+    "board_component_value": "0R",
+    "schematic_same_ref_value": "100R reset qualification HOLD",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (EMMC_D2/FSPI_D2) doesn't match net given by schematic (SLIM_RESETKEY)",
+    "item_description": "Pad 1 [EMMC_D2/FSPI_D2] of R1302 on BOTTOM",
+    "pad_xy_mm": [
+      19.25019,
+      103.0
+    ],
+    "pad_size_mm": [
+      0.07341,
+      0.07341
+    ],
+    "nearby_track_count": 0,
+    "nearby_tracks": []
+  },
+  {
+    "board_ref": "R1302",
+    "pad": "2",
+    "board_net": "FSPI_D2",
+    "schematic_net": "RK_RESETN",
+    "board_component_value": "0R",
+    "schematic_same_ref_value": "100R reset qualification HOLD",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (FSPI_D2) doesn't match net given by schematic (RK_RESETN)",
+    "item_description": "Pad 2 [FSPI_D2] of R1302 on BOTTOM",
+    "pad_xy_mm": [
+      18.74981,
+      103.0
+    ],
+    "pad_size_mm": [
+      0.07341,
+      0.07341
+    ],
+    "nearby_track_count": 0,
+    "nearby_tracks": []
+  },
+  {
+    "board_ref": "C1010",
+    "pad": "1",
+    "board_net": "VDD_CPU_BIG0_S0",
+    "schematic_net": "SHARED_ETH_INTERNAL_CT2",
+    "board_component_value": "100nF",
+    "schematic_same_ref_value": "100nF CT option HOLD",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (VDD_CPU_BIG0_S0) doesn't match net given by schematic (SHARED_ETH_INTERNAL_CT2)",
+    "item_description": "Pad 1 [VDD_CPU_BIG0_S0] of C1010 on BOTTOM",
+    "pad_xy_mm": [
+      26.984,
+      66.63601
+    ],
+    "pad_size_mm": [
+      0.07341,
+      0.07341
+    ],
+    "nearby_track_count": 0,
+    "nearby_tracks": []
+  },
+  {
+    "board_ref": "C1014",
+    "pad": "1",
+    "board_net": "VDD_CPU_BIG0_S0",
+    "schematic_net": "SHARED_ETH_INTERNAL_CT4",
+    "board_component_value": "1uF",
+    "schematic_same_ref_value": "100nF CT option HOLD",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (VDD_CPU_BIG0_S0) doesn't match net given by schematic (SHARED_ETH_INTERNAL_CT4)",
+    "item_description": "Pad 1 [VDD_CPU_BIG0_S0] of C1014 on BOTTOM",
+    "pad_xy_mm": [
+      29.62361,
+      65.2751
+    ],
+    "pad_size_mm": [
+      0.07341,
+      0.07341
+    ],
+    "nearby_track_count": 0,
+    "nearby_tracks": []
+  },
+  {
+    "board_ref": "C1019",
+    "pad": "1",
+    "board_net": "VDD_CPU_BIG0_S0",
+    "schematic_net": "SHARED_LAN_BS",
+    "board_component_value": "22uF",
+    "schematic_same_ref_value": "1nF 2kV safety-rated HOLD",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (VDD_CPU_BIG0_S0) doesn't match net given by schematic (SHARED_LAN_BS)",
+    "item_description": "Pad 1 [VDD_CPU_BIG0_S0] of C1019 on BOTTOM",
+    "pad_xy_mm": [
+      64.32202,
+      68.461
+    ],
+    "pad_size_mm": [
+      0.8001,
+      0.89992
+    ],
+    "nearby_track_count": 0,
+    "nearby_tracks": []
+  },
+  {
+    "board_ref": "C1019",
+    "pad": "2",
+    "board_net": "GND",
+    "schematic_net": "SHARED_CHASSIS",
+    "board_component_value": "22uF",
+    "schematic_same_ref_value": "1nF 2kV safety-rated HOLD",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (GND) doesn't match net given by schematic (SHARED_CHASSIS)",
+    "item_description": "Pad 2 [GND] of C1019 on BOTTOM",
+    "pad_xy_mm": [
+      62.92198,
+      68.461
+    ],
+    "pad_size_mm": [
+      0.8001,
+      0.89992
+    ],
+    "nearby_track_count": 1,
+    "nearby_tracks": [
+      {
+        "net": "VDDA_DDR_PLL_S0",
+        "layer": "L4-GND2",
+        "distance_mm": 0.4469,
+        "width_mm": 0.762,
+        "via": false
+      }
+    ]
+  },
+  {
+    "board_ref": "C1301",
+    "pad": "1",
+    "board_net": "VCC_1V8_S0",
+    "schematic_net": "SHARED_3V3",
+    "board_component_value": "100nF",
+    "schematic_same_ref_value": "1uF",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (VCC_1V8_S0) doesn't match net given by schematic (SHARED_3V3)",
+    "item_description": "Pad 1 [VCC_1V8_S0] of C1301 on BOTTOM",
+    "pad_xy_mm": [
+      34.80589,
+      60.7506
+    ],
+    "pad_size_mm": [
+      0.07341,
+      0.07341
+    ],
+    "nearby_track_count": 0,
+    "nearby_tracks": []
+  },
+  {
+    "board_ref": "C1302",
+    "pad": "1",
+    "board_net": "VCCIO_SD_S0",
+    "schematic_net": "RK_PHY_1V0",
+    "board_component_value": "100nF",
+    "schematic_same_ref_value": "4.7uF",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (VCCIO_SD_S0) doesn't match net given by schematic (RK_PHY_1V0)",
+    "item_description": "Pad 1 [VCCIO_SD_S0] of C1302 on BOTTOM",
+    "pad_xy_mm": [
+      34.82419,
+      61.3744
+    ],
+    "pad_size_mm": [
+      0.07341,
+      0.07341
+    ],
+    "nearby_track_count": 1,
+    "nearby_tracks": [
+      {
+        "net": "VDD_DDR_S0",
+        "layer": "L3-POWER1",
+        "distance_mm": 0.0254,
+        "width_mm": 0.0889,
+        "via": false
+      }
+    ]
+  },
+  {
+    "board_ref": "R1303",
+    "pad": "1",
+    "board_net": "EMMC_D3/FSPI_D3",
+    "schematic_net": "RK_PHY_PHYRSTB",
+    "board_component_value": "0R",
+    "schematic_same_ref_value": "10k reset release HOLD",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (EMMC_D3/FSPI_D3) doesn't match net given by schematic (RK_PHY_PHYRSTB)",
+    "item_description": "Pad 1 [EMMC_D3/FSPI_D3] of R1303 on BOTTOM",
+    "pad_xy_mm": [
+      5.27869,
+      59.2271
+    ],
+    "pad_size_mm": [
+      0.07341,
+      0.07341
+    ],
+    "nearby_track_count": 0,
+    "nearby_tracks": []
+  },
+  {
+    "board_ref": "R1303",
+    "pad": "2",
+    "board_net": "FSPI_D3",
+    "schematic_net": "SHARED_3V3",
+    "board_component_value": "0R",
+    "schematic_same_ref_value": "10k reset release HOLD",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (FSPI_D3) doesn't match net given by schematic (SHARED_3V3)",
+    "item_description": "Pad 2 [FSPI_D3] of R1303 on BOTTOM",
+    "pad_xy_mm": [
+      4.77831,
+      59.2271
+    ],
+    "pad_size_mm": [
+      0.07341,
+      0.07341
+    ],
+    "nearby_track_count": 0,
+    "nearby_tracks": []
+  },
+  {
+    "board_ref": "R1304",
+    "pad": "1",
+    "board_net": "EMMC_CMD/FSPI_CLK",
+    "schematic_net": "RK_PHY_MDIO",
+    "board_component_value": "0R",
+    "schematic_same_ref_value": "4.7k",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (EMMC_CMD/FSPI_CLK) doesn't match net given by schematic (RK_PHY_MDIO)",
+    "item_description": "Pad 1 [EMMC_CMD/FSPI_CLK] of R1304 on BOTTOM",
+    "pad_xy_mm": [
+      3.73919,
+      63.3226
+    ],
+    "pad_size_mm": [
+      0.07341,
+      0.07341
+    ],
+    "nearby_track_count": 0,
+    "nearby_tracks": []
+  },
+  {
+    "board_ref": "R1304",
+    "pad": "2",
+    "board_net": "FSPI_CLK",
+    "schematic_net": "SHARED_1V8",
+    "board_component_value": "0R",
+    "schematic_same_ref_value": "4.7k",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (FSPI_CLK) doesn't match net given by schematic (SHARED_1V8)",
+    "item_description": "Pad 2 [FSPI_CLK] of R1304 on BOTTOM",
+    "pad_xy_mm": [
+      3.23881,
+      63.3226
+    ],
+    "pad_size_mm": [
+      0.07341,
+      0.07341
+    ],
+    "nearby_track_count": 0,
+    "nearby_tracks": []
+  },
+  {
+    "board_ref": "R1314",
+    "pad": "1",
+    "board_net": "N26065462",
+    "schematic_net": "RK_GPIO_RAW_CAN_TX",
+    "board_component_value": "0R",
+    "schematic_same_ref_value": "0R qualification HOLD",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (N26065462) doesn't match net given by schematic (RK_GPIO_RAW_CAN_TX)",
+    "item_description": "Pad 1 [N26065462] of R1314 on BOTTOM",
+    "pad_xy_mm": [
+      39.25019,
+      103.0
+    ],
+    "pad_size_mm": [
+      0.07341,
+      0.07341
+    ],
+    "nearby_track_count": 0,
+    "nearby_tracks": []
+  },
+  {
+    "board_ref": "R1314",
+    "pad": "2",
+    "board_net": "EMMC_D4",
+    "schematic_net": "SLIM_CAN_TX",
+    "board_component_value": "0R",
+    "schematic_same_ref_value": "0R qualification HOLD",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (EMMC_D4) doesn't match net given by schematic (SLIM_CAN_TX)",
+    "item_description": "Pad 2 [EMMC_D4] of R1314 on BOTTOM",
+    "pad_xy_mm": [
+      38.74981,
+      103.0
+    ],
+    "pad_size_mm": [
+      0.07341,
+      0.07341
+    ],
+    "nearby_track_count": 0,
+    "nearby_tracks": []
+  },
+  {
+    "board_ref": "R1315",
+    "pad": "1",
+    "board_net": "N26065494",
+    "schematic_net": "RK_GPIO_RAW_CAN_RX",
+    "board_component_value": "0R",
+    "schematic_same_ref_value": "0R qualification HOLD",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (N26065494) doesn't match net given by schematic (RK_GPIO_RAW_CAN_RX)",
+    "item_description": "Pad 1 [N26065494] of R1315 on BOTTOM",
+    "pad_xy_mm": [
+      39.17691,
+      116.17691
+    ],
+    "pad_size_mm": [
+      0.07341,
+      0.07341
+    ],
+    "nearby_track_count": 0,
+    "nearby_tracks": []
+  },
+  {
+    "board_ref": "R1315",
+    "pad": "2",
+    "board_net": "EMMC_D5",
+    "schematic_net": "SLIM_CAN_RX",
+    "board_component_value": "0R",
+    "schematic_same_ref_value": "0R qualification HOLD",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (EMMC_D5) doesn't match net given by schematic (SLIM_CAN_RX)",
+    "item_description": "Pad 2 [EMMC_D5] of R1315 on BOTTOM",
+    "pad_xy_mm": [
+      38.82309,
+      115.82309
+    ],
+    "pad_size_mm": [
+      0.07341,
+      0.07341
+    ],
+    "nearby_track_count": 0,
+    "nearby_tracks": []
+  },
+  {
+    "board_ref": "R1316",
+    "pad": "1",
+    "board_net": "N26065519",
+    "schematic_net": "SLIM_CAN_STB",
+    "board_component_value": "0R",
+    "schematic_same_ref_value": "10k standby default",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (N26065519) doesn't match net given by schematic (SLIM_CAN_STB)",
+    "item_description": "Pad 1 [N26065519] of R1316 on TOP",
+    "pad_xy_mm": [
+      42.25019,
+      103.0
+    ],
+    "pad_size_mm": [
+      0.07341,
+      0.07341
+    ],
+    "nearby_track_count": 0,
+    "nearby_tracks": []
+  },
+  {
+    "board_ref": "R1316",
+    "pad": "2",
+    "board_net": "EMMC_D7",
+    "schematic_net": "SLIM_CAN_VIO",
+    "board_component_value": "0R",
+    "schematic_same_ref_value": "10k standby default",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (EMMC_D7) doesn't match net given by schematic (SLIM_CAN_VIO)",
+    "item_description": "Pad 2 [EMMC_D7] of R1316 on TOP",
+    "pad_xy_mm": [
+      41.74981,
+      103.0
+    ],
+    "pad_size_mm": [
+      0.07341,
+      0.07341
+    ],
+    "nearby_track_count": 0,
+    "nearby_tracks": []
+  },
+  {
+    "board_ref": "R1317",
+    "pad": "1",
+    "board_net": "N23230466",
+    "schematic_net": "SLIM_CAN_STB",
+    "board_component_value": "0R",
+    "schematic_same_ref_value": "0R normal mode option",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (N23230466) doesn't match net given by schematic (SLIM_CAN_STB)",
+    "item_description": "Pad 1 [N23230466] of R1317 on TOP",
+    "pad_xy_mm": [
+      42.45009,
+      116.0
+    ],
+    "pad_size_mm": [
+      0.54991,
+      0.54991
+    ],
+    "nearby_track_count": 0,
+    "nearby_tracks": []
+  },
+  {
+    "board_ref": "R1317",
+    "pad": "2",
+    "board_net": "EMMC_CLKOUT",
+    "schematic_net": "GND",
+    "board_component_value": "0R",
+    "schematic_same_ref_value": "0R normal mode option",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (EMMC_CLKOUT) doesn't match net given by schematic (GND)",
+    "item_description": "Pad 2 [EMMC_CLKOUT] of R1317 on TOP",
+    "pad_xy_mm": [
+      41.54991,
+      116.0
+    ],
+    "pad_size_mm": [
+      0.54991,
+      0.54991
+    ],
+    "nearby_track_count": 0,
+    "nearby_tracks": []
+  },
+  {
+    "board_ref": "R1318",
+    "pad": "1",
+    "board_net": "N26065546",
+    "schematic_net": "SLIM_CAN_TX",
+    "board_component_value": "0R",
+    "schematic_same_ref_value": "10k recessive default",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (N26065546) doesn't match net given by schematic (SLIM_CAN_TX)",
+    "item_description": "Pad 1 [N26065546] of R1318 on TOP",
+    "pad_xy_mm": [
+      2.21519,
+      60.968
+    ],
+    "pad_size_mm": [
+      0.07341,
+      0.07341
+    ],
+    "nearby_track_count": 0,
+    "nearby_tracks": []
+  },
+  {
+    "board_ref": "R1318",
+    "pad": "2",
+    "board_net": "EMMC_RSTN",
+    "schematic_net": "SLIM_CAN_VIO",
+    "board_component_value": "0R",
+    "schematic_same_ref_value": "10k recessive default",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (EMMC_RSTN) doesn't match net given by schematic (SLIM_CAN_VIO)",
+    "item_description": "Pad 2 [EMMC_RSTN] of R1318 on TOP",
+    "pad_xy_mm": [
+      1.71481,
+      60.968
+    ],
+    "pad_size_mm": [
+      0.07341,
+      0.07341
+    ],
+    "nearby_track_count": 0,
+    "nearby_tracks": []
+  },
+  {
+    "board_ref": "C1601",
+    "pad": "1",
+    "board_net": "VDD_0V75_S0",
+    "schematic_net": "RK_WIFI_VDDIO",
+    "board_component_value": "1uF",
+    "schematic_same_ref_value": "100nF",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (VDD_0V75_S0) doesn't match net given by schematic (RK_WIFI_VDDIO)",
+    "item_description": "Pad 1 [VDD_0V75_S0] of C1601 on BOTTOM",
+    "pad_xy_mm": [
+      26.30709,
+      56.7668
+    ],
+    "pad_size_mm": [
+      0.07341,
+      0.07341
+    ],
+    "nearby_track_count": 0,
+    "nearby_tracks": []
+  },
+  {
+    "board_ref": "C1602",
+    "pad": "1",
+    "board_net": "VDD_0V75_S0",
+    "schematic_net": "SLIM_SATA0_TXP_PHY",
+    "board_component_value": "100nF",
+    "schematic_same_ref_value": "10nF 10V X5R",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (VDD_0V75_S0) doesn't match net given by schematic (SLIM_SATA0_TXP_PHY)",
+    "item_description": "Pad 1 [VDD_0V75_S0] of C1602 on BOTTOM",
+    "pad_xy_mm": [
+      27.04901,
+      56.2766
+    ],
+    "pad_size_mm": [
+      0.07341,
+      0.07341
+    ],
+    "nearby_track_count": 0,
+    "nearby_tracks": []
+  },
+  {
+    "board_ref": "C1602",
+    "pad": "2",
+    "board_net": "GND",
+    "schematic_net": "SLIM_SATA0_TXP",
+    "board_component_value": "100nF",
+    "schematic_same_ref_value": "10nF 10V X5R",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (GND) doesn't match net given by schematic (SLIM_SATA0_TXP)",
+    "item_description": "Pad 2 [GND] of C1602 on BOTTOM",
+    "pad_xy_mm": [
+      27.54939,
+      56.2766
+    ],
+    "pad_size_mm": [
+      0.07341,
+      0.07341
+    ],
+    "nearby_track_count": 0,
+    "nearby_tracks": []
+  },
+  {
+    "board_ref": "C1603",
+    "pad": "1",
+    "board_net": "VDDA_1V2_S0",
+    "schematic_net": "SLIM_SATA0_TXN_PHY",
+    "board_component_value": "1uF",
+    "schematic_same_ref_value": "10nF 10V X5R",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (VDDA_1V2_S0) doesn't match net given by schematic (SLIM_SATA0_TXN_PHY)",
+    "item_description": "Pad 1 [VDDA_1V2_S0] of C1603 on BOTTOM",
+    "pad_xy_mm": [
+      26.26209,
+      55.5149
+    ],
+    "pad_size_mm": [
+      0.07341,
+      0.07341
+    ],
+    "nearby_track_count": 0,
+    "nearby_tracks": []
+  },
+  {
+    "board_ref": "C1603",
+    "pad": "2",
+    "board_net": "GND",
+    "schematic_net": "SLIM_SATA0_TXN",
+    "board_component_value": "1uF",
+    "schematic_same_ref_value": "10nF 10V X5R",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (GND) doesn't match net given by schematic (SLIM_SATA0_TXN)",
+    "item_description": "Pad 2 [GND] of C1603 on BOTTOM",
+    "pad_xy_mm": [
+      25.76171,
+      55.5149
+    ],
+    "pad_size_mm": [
+      0.07341,
+      0.07341
+    ],
+    "nearby_track_count": 0,
+    "nearby_tracks": []
+  },
+  {
+    "board_ref": "C1605",
+    "pad": "1",
+    "board_net": "VCC_1V8_S0",
+    "schematic_net": "SLIM_SATA0_RXN_PHY",
+    "board_component_value": "100nF",
+    "schematic_same_ref_value": "10nF 10V X5R",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (VCC_1V8_S0) doesn't match net given by schematic (SLIM_SATA0_RXN_PHY)",
+    "item_description": "Pad 1 [VCC_1V8_S0] of C1605 on BOTTOM",
+    "pad_xy_mm": [
+      26.26209,
+      54.8903
+    ],
+    "pad_size_mm": [
+      0.07341,
+      0.07341
+    ],
+    "nearby_track_count": 0,
+    "nearby_tracks": []
+  },
+  {
+    "board_ref": "C1605",
+    "pad": "2",
+    "board_net": "GND",
+    "schematic_net": "SLIM_SATA0_RXN",
+    "board_component_value": "100nF",
+    "schematic_same_ref_value": "10nF 10V X5R",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (GND) doesn't match net given by schematic (SLIM_SATA0_RXN)",
+    "item_description": "Pad 2 [GND] of C1605 on BOTTOM",
+    "pad_xy_mm": [
+      25.76171,
+      54.8903
+    ],
+    "pad_size_mm": [
+      0.07341,
+      0.07341
+    ],
+    "nearby_track_count": 0,
+    "nearby_tracks": []
+  },
+  {
+    "board_ref": "C1608",
+    "pad": "1",
+    "board_net": "N18051781",
+    "schematic_net": "SHARED_5V_PERIPH",
+    "board_component_value": "2.2nF",
+    "schematic_same_ref_value": "1uF 10V",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (N18051781) doesn't match net given by schematic (SHARED_5V_PERIPH)",
+    "item_description": "Pad 1 [N18051781] of C1608 on BOTTOM",
+    "pad_xy_mm": [
+      27.11451,
+      57.539
+    ],
+    "pad_size_mm": [
+      0.07341,
+      0.07341
+    ],
+    "nearby_track_count": 0,
+    "nearby_tracks": []
+  },
+  {
+    "board_ref": "C1609",
+    "pad": "1",
+    "board_net": "VDD_0V75_S0",
+    "schematic_net": "SLIM_SATA_5V_OUT",
+    "board_component_value": "1uF",
+    "schematic_same_ref_value": "10uF 10V",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (VDD_0V75_S0) doesn't match net given by schematic (SLIM_SATA_5V_OUT)",
+    "item_description": "Pad 1 [VDD_0V75_S0] of C1609 on BOTTOM",
+    "pad_xy_mm": [
+      27.11481,
+      56.904
+    ],
+    "pad_size_mm": [
+      0.07341,
+      0.07341
+    ],
+    "nearby_track_count": 0,
+    "nearby_tracks": []
+  },
+  {
+    "board_ref": "C1801",
+    "pad": "1",
+    "board_net": "VCCA_1V8_S0",
+    "schematic_net": "RK_USB_B_TX1_P",
+    "board_component_value": "4.7uF",
+    "schematic_same_ref_value": "100nF 16V TX AC coupling HOLD",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (VCCA_1V8_S0) doesn't match net given by schematic (RK_USB_B_TX1_P)",
+    "item_description": "Pad 1 [VCCA_1V8_S0] of C1801 on BOTTOM",
+    "pad_xy_mm": [
+      65.77691,
+      44.331
+    ],
+    "pad_size_mm": [
+      0.54991,
+      0.54991
+    ],
+    "nearby_track_count": 0,
+    "nearby_tracks": []
+  },
+  {
+    "board_ref": "C1801",
+    "pad": "2",
+    "board_net": "GND",
+    "schematic_net": "SLIM_USBA_TX_P",
+    "board_component_value": "4.7uF",
+    "schematic_same_ref_value": "100nF 16V TX AC coupling HOLD",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (GND) doesn't match net given by schematic (SLIM_USBA_TX_P)",
+    "item_description": "Pad 2 [GND] of C1801 on BOTTOM",
+    "pad_xy_mm": [
+      66.67709,
+      44.331
+    ],
+    "pad_size_mm": [
+      0.54991,
+      0.54991
+    ],
+    "nearby_track_count": 0,
+    "nearby_tracks": []
+  },
+  {
+    "board_ref": "C1802",
+    "pad": "1",
+    "board_net": "VDD_0V75_S0",
+    "schematic_net": "RK_USB_B_TX1_N",
+    "board_component_value": "1uF",
+    "schematic_same_ref_value": "100nF 16V TX AC coupling HOLD",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (VDD_0V75_S0) doesn't match net given by schematic (RK_USB_B_TX1_N)",
+    "item_description": "Pad 1 [VDD_0V75_S0] of C1802 on BOTTOM",
+    "pad_xy_mm": [
+      23.05589,
+      69.8605
+    ],
+    "pad_size_mm": [
+      0.07341,
+      0.07341
+    ],
+    "nearby_track_count": 0,
+    "nearby_tracks": []
+  },
+  {
+    "board_ref": "C1802",
+    "pad": "2",
+    "board_net": "GND",
+    "schematic_net": "SLIM_USBA_TX_N",
+    "board_component_value": "1uF",
+    "schematic_same_ref_value": "100nF 16V TX AC coupling HOLD",
+    "board_pad_count": "2",
+    "schematic_same_ref_pin_count": "2",
+    "same_ref_value_match": "False",
+    "issue_description": "Pad net (GND) doesn't match net given by schematic (SLIM_USBA_TX_N)",
+    "item_description": "Pad 2 [GND] of C1802 on BOTTOM",
+    "pad_xy_mm": [
+      22.55551,
+      69.8605
+    ],
+    "pad_size_mm": [
+      0.07341,
+      0.07341
+    ],
+    "nearby_track_count": 0,
+    "nearby_tracks": []
+  }
+]

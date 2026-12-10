@@ -1,0 +1,274 @@
+{
+  "source_sheets": 18,
+  "sheet_symbol_counts": {
+    "RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230.kicad_sch": 0,
+    "RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_01_10.RK3588_Power_GND.kicad_sch": 2,
+    "RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_02_11.RK3588_OSC_PLL_PMUIO.kicad_sch": 4,
+    "RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_03_12.RK3588_DDR_Controler.kicad_sch": 3,
+    "RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_04_13.RK3588_Flash_SD_Controller.kicad_sch": 3,
+    "RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_05_14.RK3588_USB30_USB20_Ctrl.kicad_sch": 3,
+    "RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_06_15.RK3588_SARADC_1.8V_Only_GPIO.kicad_sch": 3,
+    "RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_07_16.RK3588_MIPI_Interface.kicad_sch": 2,
+    "RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_08_17.RK3588_HDMI_eDP_Interface.kicad_sch": 3,
+    "RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_09_18.RK3588_PCIE30_PCIE20_SATA30.kicad_sch": 3,
+    "RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_10_19.RK3588_1.8V_3.3V_GPIO.kicad_sch": 4,
+    "RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_11_20.Power_DC_IN_VCC4V0_SYS.kicad_sch": 9,
+    "RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_12_21.Power_Ext_VCC_5V0.kicad_sch": 6,
+    "RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_13_22.Power-PMIC_RK806-1.kicad_sch": 6,
+    "RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_14_23.Power_Ext_Discrete.kicad_sch": 7,
+    "RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_15_38.DRAM-LPDDR4X_200P_1X32bit.kicad_sch": 4,
+    "RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_16_40.Flash-eMMC_Flash.kicad_sch": 3,
+    "RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_17_43.Flash-SPI_FLASH_option.kicad_sch": 3
+  },
+  "unique_symbols": 23,
+  "duplicate_definition_conflicts": [
+    {
+      "name": "CAP_NP",
+      "file": "E:\\PCB_DESIGN\\FlexPassport_RK3588_Master_RevE_8L_CONTROLLED_SOURCE_RECONSTRUCTION_TRIAL\\reference_design\\rockchip_rk3588_template\\RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_02_11.RK3588_OSC_PLL_PMUIO.kicad_sch",
+      "existing_hash": "85fb95c8b81e48827afa41ae37be423b413acb83e37833c84db320b47a8ac6f1",
+      "new_hash": "35fc573987e3f772900246ec59fee881e3ea7fdb85be843d1fdf2931d7343a07"
+    },
+    {
+      "name": "SOC_RK3588",
+      "file": "E:\\PCB_DESIGN\\FlexPassport_RK3588_Master_RevE_8L_CONTROLLED_SOURCE_RECONSTRUCTION_TRIAL\\reference_design\\rockchip_rk3588_template\\RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_02_11.RK3588_OSC_PLL_PMUIO.kicad_sch",
+      "existing_hash": "e16d126a38ce6e93d2b7292048020a064cd7b41286f99c271b21c769053d1512",
+      "new_hash": "7549c607345e9a9f8d660488c1ed7adb640299eb57e3633856c1ff4ad6106c23"
+    },
+    {
+      "name": "CAP_NP",
+      "file": "E:\\PCB_DESIGN\\FlexPassport_RK3588_Master_RevE_8L_CONTROLLED_SOURCE_RECONSTRUCTION_TRIAL\\reference_design\\rockchip_rk3588_template\\RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_03_12.RK3588_DDR_Controler.kicad_sch",
+      "existing_hash": "85fb95c8b81e48827afa41ae37be423b413acb83e37833c84db320b47a8ac6f1",
+      "new_hash": "9c72057bf9130357f4db12e993c200f41ed943d046579982cf292b70850d4387"
+    },
+    {
+      "name": "SOC_RK3588",
+      "file": "E:\\PCB_DESIGN\\FlexPassport_RK3588_Master_RevE_8L_CONTROLLED_SOURCE_RECONSTRUCTION_TRIAL\\reference_design\\rockchip_rk3588_template\\RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_03_12.RK3588_DDR_Controler.kicad_sch",
+      "existing_hash": "e16d126a38ce6e93d2b7292048020a064cd7b41286f99c271b21c769053d1512",
+      "new_hash": "fd66b5b53e77f55d1c57b71b5b0e98e6acd181574e541c796184c13fefac6dcc"
+    },
+    {
+      "name": "RESISTOR",
+      "file": "E:\\PCB_DESIGN\\FlexPassport_RK3588_Master_RevE_8L_CONTROLLED_SOURCE_RECONSTRUCTION_TRIAL\\reference_design\\rockchip_rk3588_template\\RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_03_12.RK3588_DDR_Controler.kicad_sch",
+      "existing_hash": "86f8a8781b98c8ce30fe2ed9578c8f538ec8e81ecfc9af56de210e1d53171e79",
+      "new_hash": "17d1ca2b626b103a9dc8939b72d8975d28e5dd5fa13d791ac06ed2a9fa6df905"
+    },
+    {
+      "name": "RESISTOR",
+      "file": "E:\\PCB_DESIGN\\FlexPassport_RK3588_Master_RevE_8L_CONTROLLED_SOURCE_RECONSTRUCTION_TRIAL\\reference_design\\rockchip_rk3588_template\\RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_04_13.RK3588_Flash_SD_Controller.kicad_sch",
+      "existing_hash": "86f8a8781b98c8ce30fe2ed9578c8f538ec8e81ecfc9af56de210e1d53171e79",
+      "new_hash": "dfbc45d67bcddb28939b9098b744382350f9be72554d6b8a30cb733e9f1673a2"
+    },
+    {
+      "name": "SOC_RK3588",
+      "file": "E:\\PCB_DESIGN\\FlexPassport_RK3588_Master_RevE_8L_CONTROLLED_SOURCE_RECONSTRUCTION_TRIAL\\reference_design\\rockchip_rk3588_template\\RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_04_13.RK3588_Flash_SD_Controller.kicad_sch",
+      "existing_hash": "e16d126a38ce6e93d2b7292048020a064cd7b41286f99c271b21c769053d1512",
+      "new_hash": "f317976f83d0ce36598a839a5b678618a18ac1a64d9d1121ca8ab4505f58c2a9"
+    },
+    {
+      "name": "CAP_NP",
+      "file": "E:\\PCB_DESIGN\\FlexPassport_RK3588_Master_RevE_8L_CONTROLLED_SOURCE_RECONSTRUCTION_TRIAL\\reference_design\\rockchip_rk3588_template\\RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_04_13.RK3588_Flash_SD_Controller.kicad_sch",
+      "existing_hash": "85fb95c8b81e48827afa41ae37be423b413acb83e37833c84db320b47a8ac6f1",
+      "new_hash": "8a29c5b95bdbb5c4ef4e265c310748dafb08ea25f4dc26d25ba9491622d4b9ff"
+    },
+    {
+      "name": "CAP_NP",
+      "file": "E:\\PCB_DESIGN\\FlexPassport_RK3588_Master_RevE_8L_CONTROLLED_SOURCE_RECONSTRUCTION_TRIAL\\reference_design\\rockchip_rk3588_template\\RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_05_14.RK3588_USB30_USB20_Ctrl.kicad_sch",
+      "existing_hash": "85fb95c8b81e48827afa41ae37be423b413acb83e37833c84db320b47a8ac6f1",
+      "new_hash": "8a29c5b95bdbb5c4ef4e265c310748dafb08ea25f4dc26d25ba9491622d4b9ff"
+    },
+    {
+      "name": "RESISTOR",
+      "file": "E:\\PCB_DESIGN\\FlexPassport_RK3588_Master_RevE_8L_CONTROLLED_SOURCE_RECONSTRUCTION_TRIAL\\reference_design\\rockchip_rk3588_template\\RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_05_14.RK3588_USB30_USB20_Ctrl.kicad_sch",
+      "existing_hash": "86f8a8781b98c8ce30fe2ed9578c8f538ec8e81ecfc9af56de210e1d53171e79",
+      "new_hash": "febfa2eea99fcd9b0beeec67838058978425f06f42c6c243a0d1f884d73599ba"
+    },
+    {
+      "name": "SOC_RK3588",
+      "file": "E:\\PCB_DESIGN\\FlexPassport_RK3588_Master_RevE_8L_CONTROLLED_SOURCE_RECONSTRUCTION_TRIAL\\reference_design\\rockchip_rk3588_template\\RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_05_14.RK3588_USB30_USB20_Ctrl.kicad_sch",
+      "existing_hash": "e16d126a38ce6e93d2b7292048020a064cd7b41286f99c271b21c769053d1512",
+      "new_hash": "009b77e4f5bf3839ce1dcdcadb362389764dee38888f17f0987f4713706b1160"
+    },
+    {
+      "name": "CAP_NP",
+      "file": "E:\\PCB_DESIGN\\FlexPassport_RK3588_Master_RevE_8L_CONTROLLED_SOURCE_RECONSTRUCTION_TRIAL\\reference_design\\rockchip_rk3588_template\\RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_06_15.RK3588_SARADC_1.8V_Only_GPIO.kicad_sch",
+      "existing_hash": "85fb95c8b81e48827afa41ae37be423b413acb83e37833c84db320b47a8ac6f1",
+      "new_hash": "a8bf038adfb295d1d9c02e34347e5db4b6987b9c2ef2dbf6e015378d189ced83"
+    },
+    {
+      "name": "SOC_RK3588",
+      "file": "E:\\PCB_DESIGN\\FlexPassport_RK3588_Master_RevE_8L_CONTROLLED_SOURCE_RECONSTRUCTION_TRIAL\\reference_design\\rockchip_rk3588_template\\RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_06_15.RK3588_SARADC_1.8V_Only_GPIO.kicad_sch",
+      "existing_hash": "e16d126a38ce6e93d2b7292048020a064cd7b41286f99c271b21c769053d1512",
+      "new_hash": "49bef8330e938edb3e6588867517679ecc3c053725c2baeda1fa437921269b43"
+    },
+    {
+      "name": "RESISTOR",
+      "file": "E:\\PCB_DESIGN\\FlexPassport_RK3588_Master_RevE_8L_CONTROLLED_SOURCE_RECONSTRUCTION_TRIAL\\reference_design\\rockchip_rk3588_template\\RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_06_15.RK3588_SARADC_1.8V_Only_GPIO.kicad_sch",
+      "existing_hash": "86f8a8781b98c8ce30fe2ed9578c8f538ec8e81ecfc9af56de210e1d53171e79",
+      "new_hash": "7178148c51578c299ba9feaa9c9608b250e01f81ff2fec398a8f494f2c7d173b"
+    },
+    {
+      "name": "CAP_NP",
+      "file": "E:\\PCB_DESIGN\\FlexPassport_RK3588_Master_RevE_8L_CONTROLLED_SOURCE_RECONSTRUCTION_TRIAL\\reference_design\\rockchip_rk3588_template\\RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_07_16.RK3588_MIPI_Interface.kicad_sch",
+      "existing_hash": "85fb95c8b81e48827afa41ae37be423b413acb83e37833c84db320b47a8ac6f1",
+      "new_hash": "8a29c5b95bdbb5c4ef4e265c310748dafb08ea25f4dc26d25ba9491622d4b9ff"
+    },
+    {
+      "name": "SOC_RK3588",
+      "file": "E:\\PCB_DESIGN\\FlexPassport_RK3588_Master_RevE_8L_CONTROLLED_SOURCE_RECONSTRUCTION_TRIAL\\reference_design\\rockchip_rk3588_template\\RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_07_16.RK3588_MIPI_Interface.kicad_sch",
+      "existing_hash": "e16d126a38ce6e93d2b7292048020a064cd7b41286f99c271b21c769053d1512",
+      "new_hash": "44d4d110084ce995f2b5d148a1248193520bddb3f3a48f6cc813e8231be5d3c9"
+    },
+    {
+      "name": "RESISTOR",
+      "file": "E:\\PCB_DESIGN\\FlexPassport_RK3588_Master_RevE_8L_CONTROLLED_SOURCE_RECONSTRUCTION_TRIAL\\reference_design\\rockchip_rk3588_template\\RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_08_17.RK3588_HDMI_eDP_Interface.kicad_sch",
+      "existing_hash": "86f8a8781b98c8ce30fe2ed9578c8f538ec8e81ecfc9af56de210e1d53171e79",
+      "new_hash": "06b8a8cc5d4104f15cc0172043e751dad6fc77f49a2a20388478409e2d3b6547"
+    },
+    {
+      "name": "SOC_RK3588",
+      "file": "E:\\PCB_DESIGN\\FlexPassport_RK3588_Master_RevE_8L_CONTROLLED_SOURCE_RECONSTRUCTION_TRIAL\\reference_design\\rockchip_rk3588_template\\RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_08_17.RK3588_HDMI_eDP_Interface.kicad_sch",
+      "existing_hash": "e16d126a38ce6e93d2b7292048020a064cd7b41286f99c271b21c769053d1512",
+      "new_hash": "a9680f5b537584569c4e7a3850706c0ba18e54383ad09c671583e3d22af1913a"
+    },
+    {
+      "name": "SOC_RK3588",
+      "file": "E:\\PCB_DESIGN\\FlexPassport_RK3588_Master_RevE_8L_CONTROLLED_SOURCE_RECONSTRUCTION_TRIAL\\reference_design\\rockchip_rk3588_template\\RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_09_18.RK3588_PCIE30_PCIE20_SATA30.kicad_sch",
+      "existing_hash": "e16d126a38ce6e93d2b7292048020a064cd7b41286f99c271b21c769053d1512",
+      "new_hash": "d2a7330c6adea61b202c5d707ae2130e5fc9ca92618d1dca307a50b5ea2a2c5b"
+    },
+    {
+      "name": "RESISTOR",
+      "file": "E:\\PCB_DESIGN\\FlexPassport_RK3588_Master_RevE_8L_CONTROLLED_SOURCE_RECONSTRUCTION_TRIAL\\reference_design\\rockchip_rk3588_template\\RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_09_18.RK3588_PCIE30_PCIE20_SATA30.kicad_sch",
+      "existing_hash": "86f8a8781b98c8ce30fe2ed9578c8f538ec8e81ecfc9af56de210e1d53171e79",
+      "new_hash": "febfa2eea99fcd9b0beeec67838058978425f06f42c6c243a0d1f884d73599ba"
+    },
+    {
+      "name": "RESISTOR",
+      "file": "E:\\PCB_DESIGN\\FlexPassport_RK3588_Master_RevE_8L_CONTROLLED_SOURCE_RECONSTRUCTION_TRIAL\\reference_design\\rockchip_rk3588_template\\RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_10_19.RK3588_1.8V_3.3V_GPIO.kicad_sch",
+      "existing_hash": "86f8a8781b98c8ce30fe2ed9578c8f538ec8e81ecfc9af56de210e1d53171e79",
+      "new_hash": "7178148c51578c299ba9feaa9c9608b250e01f81ff2fec398a8f494f2c7d173b"
+    },
+    {
+      "name": "CAP_NP",
+      "file": "E:\\PCB_DESIGN\\FlexPassport_RK3588_Master_RevE_8L_CONTROLLED_SOURCE_RECONSTRUCTION_TRIAL\\reference_design\\rockchip_rk3588_template\\RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_10_19.RK3588_1.8V_3.3V_GPIO.kicad_sch",
+      "existing_hash": "85fb95c8b81e48827afa41ae37be423b413acb83e37833c84db320b47a8ac6f1",
+      "new_hash": "8a29c5b95bdbb5c4ef4e265c310748dafb08ea25f4dc26d25ba9491622d4b9ff"
+    },
+    {
+      "name": "SOC_RK3588",
+      "file": "E:\\PCB_DESIGN\\FlexPassport_RK3588_Master_RevE_8L_CONTROLLED_SOURCE_RECONSTRUCTION_TRIAL\\reference_design\\rockchip_rk3588_template\\RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_10_19.RK3588_1.8V_3.3V_GPIO.kicad_sch",
+      "existing_hash": "e16d126a38ce6e93d2b7292048020a064cd7b41286f99c271b21c769053d1512",
+      "new_hash": "2b0590d137f8d343deaec6a8fa0d4751053062f27a93a122478ab32eb675a148"
+    },
+    {
+      "name": "CAP_NP",
+      "file": "E:\\PCB_DESIGN\\FlexPassport_RK3588_Master_RevE_8L_CONTROLLED_SOURCE_RECONSTRUCTION_TRIAL\\reference_design\\rockchip_rk3588_template\\RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_11_20.Power_DC_IN_VCC4V0_SYS.kicad_sch",
+      "existing_hash": "85fb95c8b81e48827afa41ae37be423b413acb83e37833c84db320b47a8ac6f1",
+      "new_hash": "ba2ba09cfb6278556d45bf4fa3a97ca865140554ff46fbfc62372d1261763515"
+    },
+    {
+      "name": "CAP_NP",
+      "file": "E:\\PCB_DESIGN\\FlexPassport_RK3588_Master_RevE_8L_CONTROLLED_SOURCE_RECONSTRUCTION_TRIAL\\reference_design\\rockchip_rk3588_template\\RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_12_21.Power_Ext_VCC_5V0.kicad_sch",
+      "existing_hash": "85fb95c8b81e48827afa41ae37be423b413acb83e37833c84db320b47a8ac6f1",
+      "new_hash": "b61d4c59d37ec1c6d6f01a445e956062aa811bf31a53d7430e2d9eeeb0d9692b"
+    },
+    {
+      "name": "INDUCTORS_OF_FERRITE",
+      "file": "E:\\PCB_DESIGN\\FlexPassport_RK3588_Master_RevE_8L_CONTROLLED_SOURCE_RECONSTRUCTION_TRIAL\\reference_design\\rockchip_rk3588_template\\RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_12_21.Power_Ext_VCC_5V0.kicad_sch",
+      "existing_hash": "17e797c482f4bf5320e9bbb26e48a31d32e1501d6e594656b40829118b030fe8",
+      "new_hash": "16a5a911d87ee7d025c89f16d752b72a22018af374ac22e943b2f7d06d35f19e"
+    },
+    {
+      "name": "RESISTOR",
+      "file": "E:\\PCB_DESIGN\\FlexPassport_RK3588_Master_RevE_8L_CONTROLLED_SOURCE_RECONSTRUCTION_TRIAL\\reference_design\\rockchip_rk3588_template\\RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_12_21.Power_Ext_VCC_5V0.kicad_sch",
+      "existing_hash": "86f8a8781b98c8ce30fe2ed9578c8f538ec8e81ecfc9af56de210e1d53171e79",
+      "new_hash": "dbd8db77b8e7c51ea6940e490da263c69db9c6b836d07bc4b9fd85b3e7db46cd"
+    },
+    {
+      "name": "CAP",
+      "file": "E:\\PCB_DESIGN\\FlexPassport_RK3588_Master_RevE_8L_CONTROLLED_SOURCE_RECONSTRUCTION_TRIAL\\reference_design\\rockchip_rk3588_template\\RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_12_21.Power_Ext_VCC_5V0.kicad_sch",
+      "existing_hash": "6782e28846a69f52c3ab3d5c72d3a36826a6b3cc9f186ac86f00e0397661d650",
+      "new_hash": "c48392f4c61747822dac471b2ce5b2403f448fbeb2c58003385b4a7c234dfef2"
+    },
+    {
+      "name": "CAP_NP",
+      "file": "E:\\PCB_DESIGN\\FlexPassport_RK3588_Master_RevE_8L_CONTROLLED_SOURCE_RECONSTRUCTION_TRIAL\\reference_design\\rockchip_rk3588_template\\RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_13_22.Power-PMIC_RK806-1.kicad_sch",
+      "existing_hash": "85fb95c8b81e48827afa41ae37be423b413acb83e37833c84db320b47a8ac6f1",
+      "new_hash": "e812d0b94e512c27f399a7d0fa358bacee9afd8a685d91b16045cca1c1a38239"
+    },
+    {
+      "name": "INDUCTORS_OF_FERRITE",
+      "file": "E:\\PCB_DESIGN\\FlexPassport_RK3588_Master_RevE_8L_CONTROLLED_SOURCE_RECONSTRUCTION_TRIAL\\reference_design\\rockchip_rk3588_template\\RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_13_22.Power-PMIC_RK806-1.kicad_sch",
+      "existing_hash": "17e797c482f4bf5320e9bbb26e48a31d32e1501d6e594656b40829118b030fe8",
+      "new_hash": "1f47e410aaf9dd789ae1d8d08ab5c2d7ccdef1fff4e5829441a87c2e99cba171"
+    },
+    {
+      "name": "RESISTOR",
+      "file": "E:\\PCB_DESIGN\\FlexPassport_RK3588_Master_RevE_8L_CONTROLLED_SOURCE_RECONSTRUCTION_TRIAL\\reference_design\\rockchip_rk3588_template\\RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_13_22.Power-PMIC_RK806-1.kicad_sch",
+      "existing_hash": "86f8a8781b98c8ce30fe2ed9578c8f538ec8e81ecfc9af56de210e1d53171e79",
+      "new_hash": "69041eca8241c0f5b37ff2a7e64e2d9a8e227c35ba4e8b7cb97aa9266a6ca7fb"
+    },
+    {
+      "name": "DIODE",
+      "file": "E:\\PCB_DESIGN\\FlexPassport_RK3588_Master_RevE_8L_CONTROLLED_SOURCE_RECONSTRUCTION_TRIAL\\reference_design\\rockchip_rk3588_template\\RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_13_22.Power-PMIC_RK806-1.kicad_sch",
+      "existing_hash": "011d4de9a6cd29ef6e4188ac96af056a207e54732a5d8a59dc75d9ca412beec7",
+      "new_hash": "9a025cb7c44fe3cb2c66e4a8559fe1adef2bc6940c77c1a909d940ce48eb7b90"
+    },
+    {
+      "name": "CAP_NP",
+      "file": "E:\\PCB_DESIGN\\FlexPassport_RK3588_Master_RevE_8L_CONTROLLED_SOURCE_RECONSTRUCTION_TRIAL\\reference_design\\rockchip_rk3588_template\\RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_14_23.Power_Ext_Discrete.kicad_sch",
+      "existing_hash": "85fb95c8b81e48827afa41ae37be423b413acb83e37833c84db320b47a8ac6f1",
+      "new_hash": "a07da1dd5964d211c887dc2ce7897a5313434c760c82b9a5ea8ec6a327309fd2"
+    },
+    {
+      "name": "RESISTOR",
+      "file": "E:\\PCB_DESIGN\\FlexPassport_RK3588_Master_RevE_8L_CONTROLLED_SOURCE_RECONSTRUCTION_TRIAL\\reference_design\\rockchip_rk3588_template\\RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_14_23.Power_Ext_Discrete.kicad_sch",
+      "existing_hash": "86f8a8781b98c8ce30fe2ed9578c8f538ec8e81ecfc9af56de210e1d53171e79",
+      "new_hash": "91b03ef3bc42921570917f2af97b42cbe96c79d824ec4b3ff94be2ec7199ac25"
+    },
+    {
+      "name": "INDUCTORS_OF_FERRITE",
+      "file": "E:\\PCB_DESIGN\\FlexPassport_RK3588_Master_RevE_8L_CONTROLLED_SOURCE_RECONSTRUCTION_TRIAL\\reference_design\\rockchip_rk3588_template\\RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_14_23.Power_Ext_Discrete.kicad_sch",
+      "existing_hash": "17e797c482f4bf5320e9bbb26e48a31d32e1501d6e594656b40829118b030fe8",
+      "new_hash": "1f47e410aaf9dd789ae1d8d08ab5c2d7ccdef1fff4e5829441a87c2e99cba171"
+    },
+    {
+      "name": "CAP_NP",
+      "file": "E:\\PCB_DESIGN\\FlexPassport_RK3588_Master_RevE_8L_CONTROLLED_SOURCE_RECONSTRUCTION_TRIAL\\reference_design\\rockchip_rk3588_template\\RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_15_38.DRAM-LPDDR4X_200P_1X32bit.kicad_sch",
+      "existing_hash": "85fb95c8b81e48827afa41ae37be423b413acb83e37833c84db320b47a8ac6f1",
+      "new_hash": "9c72057bf9130357f4db12e993c200f41ed943d046579982cf292b70850d4387"
+    },
+    {
+      "name": "RESISTOR",
+      "file": "E:\\PCB_DESIGN\\FlexPassport_RK3588_Master_RevE_8L_CONTROLLED_SOURCE_RECONSTRUCTION_TRIAL\\reference_design\\rockchip_rk3588_template\\RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_15_38.DRAM-LPDDR4X_200P_1X32bit.kicad_sch",
+      "existing_hash": "86f8a8781b98c8ce30fe2ed9578c8f538ec8e81ecfc9af56de210e1d53171e79",
+      "new_hash": "69062666f4fbbf06cf75f14fd9ab273c1631f96f37d1158ca5291789784d01f0"
+    },
+    {
+      "name": "CAP_NP",
+      "file": "E:\\PCB_DESIGN\\FlexPassport_RK3588_Master_RevE_8L_CONTROLLED_SOURCE_RECONSTRUCTION_TRIAL\\reference_design\\rockchip_rk3588_template\\RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_16_40.Flash-eMMC_Flash.kicad_sch",
+      "existing_hash": "85fb95c8b81e48827afa41ae37be423b413acb83e37833c84db320b47a8ac6f1",
+      "new_hash": "6c2feea5d7ddef61e497a3a62e053036d8857d7bae3d1329239458e7ea146bba"
+    },
+    {
+      "name": "RESISTOR",
+      "file": "E:\\PCB_DESIGN\\FlexPassport_RK3588_Master_RevE_8L_CONTROLLED_SOURCE_RECONSTRUCTION_TRIAL\\reference_design\\rockchip_rk3588_template\\RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_16_40.Flash-eMMC_Flash.kicad_sch",
+      "existing_hash": "86f8a8781b98c8ce30fe2ed9578c8f538ec8e81ecfc9af56de210e1d53171e79",
+      "new_hash": "a31968526bcd362322508bcb385c520d831b2be4d41867a3930af406c0f8d752"
+    },
+    {
+      "name": "CAP_NP",
+      "file": "E:\\PCB_DESIGN\\FlexPassport_RK3588_Master_RevE_8L_CONTROLLED_SOURCE_RECONSTRUCTION_TRIAL\\reference_design\\rockchip_rk3588_template\\RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_17_43.Flash-SPI_FLASH_option.kicad_sch",
+      "existing_hash": "85fb95c8b81e48827afa41ae37be423b413acb83e37833c84db320b47a8ac6f1",
+      "new_hash": "001eee795b95a96e3b5f755585f66828cc464d000aa39db8fd0a12c33a08e62e"
+    },
+    {
+      "name": "RESISTOR",
+      "file": "E:\\PCB_DESIGN\\FlexPassport_RK3588_Master_RevE_8L_CONTROLLED_SOURCE_RECONSTRUCTION_TRIAL\\reference_design\\rockchip_rk3588_template\\RK3588_Template_LP4XD200P232SD8_41R0X41R0_2133MHz_H1R0_V10_20211230_17_43.Flash-SPI_FLASH_option.kicad_sch",
+      "existing_hash": "86f8a8781b98c8ce30fe2ed9578c8f538ec8e81ecfc9af56de210e1d53171e79",
+      "new_hash": "bd40d780d3fcf236b8fb58ca6b0aac87b60f5335de8c2e3172aacf96cc925c3f"
+    }
+  ],
+  "output": "E:\\PCB_DESIGN\\FlexPassport_RK3588_Master_RevE_8L_CONTROLLED_SOURCE_RECONSTRUCTION_TRIAL\\reference_design\\rockchip_rk3588_template\\Protoflow.kicad_sym",
+  "output_sha256": "89ff3cdd4dd0d2feda10e89a3c4f1e430ced6ef680180a6d8dfa46da9b8a5b42"
+}

@@ -1,0 +1,45 @@
+﻿reference,identity_status,board_value,rockchip_value,value_match,pad_numbers_equal,pad_geometry_exact,pad_count,core_pin_endpoint_sets_match,full_endpoint_sets_exact,uuid_linked_in_candidate,uuid_link_scope,notes
+C1003,VERIFIED,22uF,22uF,True,True,True,2,2/2,1/2,True,Rockchip reference core candidate only,Full endpoint differences are limited to non-core shared-rail population deltas; core IC endpoint sets match.
+C1010,VERIFIED,100nF,100nF,True,True,True,2,2/2,1/2,True,Rockchip reference core candidate only,Full endpoint differences are limited to non-core shared-rail population deltas; core IC endpoint sets match.
+C1014,VERIFIED,1uF,1uF,True,True,True,2,2/2,1/2,True,Rockchip reference core candidate only,Full endpoint differences are limited to non-core shared-rail population deltas; core IC endpoint sets match.
+C1019,VERIFIED,22uF,22uF,True,True,True,2,2/2,1/2,True,Rockchip reference core candidate only,Full endpoint differences are limited to non-core shared-rail population deltas; core IC endpoint sets match.
+C1046,VERIFIED,22uF,22uF,True,True,True,2,2/2,1/2,True,Rockchip reference core candidate only,Full endpoint differences are limited to non-core shared-rail population deltas; core IC endpoint sets match.
+C1047,VERIFIED,10uF,10uF,True,True,True,2,2/2,1/2,True,Rockchip reference core candidate only,Full endpoint differences are limited to non-core shared-rail population deltas; core IC endpoint sets match.
+C1048,VERIFIED,1uF,1uF,True,True,True,2,2/2,1/2,True,Rockchip reference core candidate only,Full endpoint differences are limited to non-core shared-rail population deltas; core IC endpoint sets match.
+C1049,VERIFIED,100nF,100nF,True,True,True,2,2/2,1/2,True,Rockchip reference core candidate only,Full endpoint differences are limited to non-core shared-rail population deltas; core IC endpoint sets match.
+C1050,VERIFIED,100nF,100nF,True,True,True,2,2/2,1/2,True,Rockchip reference core candidate only,Full endpoint differences are limited to non-core shared-rail population deltas; core IC endpoint sets match.
+C1051,VERIFIED,1uF,1uF,True,True,True,2,2/2,1/2,True,Rockchip reference core candidate only,Full endpoint differences are limited to non-core shared-rail population deltas; core IC endpoint sets match.
+C1052,VERIFIED,1uF,1uF,True,True,True,2,2/2,1/2,True,Rockchip reference core candidate only,Full endpoint differences are limited to non-core shared-rail population deltas; core IC endpoint sets match.
+C1070,VERIFIED,100nF,100nF,True,True,True,2,2/2,1/2,True,Rockchip reference core candidate only,Full endpoint differences are limited to non-core shared-rail population deltas; core IC endpoint sets match.
+C1071,VERIFIED,1uF,1uF,True,True,True,2,2/2,1/2,True,Rockchip reference core candidate only,Full endpoint differences are limited to non-core shared-rail population deltas; core IC endpoint sets match.
+C1082,VERIFIED,22uF,22uF,True,True,True,2,2/2,1/2,True,Rockchip reference core candidate only,Full endpoint differences are limited to non-core shared-rail population deltas; core IC endpoint sets match.
+C1301,VERIFIED,100nF,100nF,True,True,True,2,2/2,0/2,True,Rockchip reference core candidate only,Full endpoint differences are limited to non-core shared-rail population deltas; core IC endpoint sets match.
+C1302,VERIFIED,100nF,100nF,True,True,True,2,2/2,1/2,True,Rockchip reference core candidate only,Full endpoint differences are limited to non-core shared-rail population deltas; core IC endpoint sets match.
+C1601,VERIFIED,1uF,1uF,True,True,True,2,2/2,1/2,True,Rockchip reference core candidate only,Full endpoint differences are limited to non-core shared-rail population deltas; core IC endpoint sets match.
+C1602,VERIFIED,100nF,100nF,True,True,True,2,2/2,1/2,True,Rockchip reference core candidate only,Full endpoint differences are limited to non-core shared-rail population deltas; core IC endpoint sets match.
+C1603,VERIFIED,1uF,1uF,True,True,True,2,2/2,1/2,True,Rockchip reference core candidate only,Full endpoint differences are limited to non-core shared-rail population deltas; core IC endpoint sets match.
+C1605,VERIFIED,100nF,100nF,True,True,True,2,2/2,0/2,True,Rockchip reference core candidate only,Full endpoint differences are limited to non-core shared-rail population deltas; core IC endpoint sets match.
+C1608,VERIFIED,2.2nF,2.2nF,True,True,True,2,2/2,1/2,True,Rockchip reference core candidate only,Full endpoint differences are limited to non-core shared-rail population deltas; core IC endpoint sets match.
+C1609,VERIFIED,1uF,1uF,True,True,True,2,2/2,1/2,True,Rockchip reference core candidate only,Full endpoint differences are limited to non-core shared-rail population deltas; core IC endpoint sets match.
+C1801,VERIFIED,4.7uF,4.7uF,True,True,True,2,2/2,1/2,True,Rockchip reference core candidate only,Full endpoint differences are limited to non-core shared-rail population deltas; core IC endpoint sets match.
+C1802,VERIFIED,1uF,1uF,True,True,True,2,2/2,1/2,True,Rockchip reference core candidate only,Full endpoint differences are limited to non-core shared-rail population deltas; core IC endpoint sets match.
+R1301,VERIFIED,0R,0R,True,True,True,2,2/2,2/2,True,Rockchip reference core candidate only,All pad endpoint sets match reference.
+R1302,VERIFIED,0R,0R,True,True,True,2,2/2,2/2,True,Rockchip reference core candidate only,All pad endpoint sets match reference.
+R1303,VERIFIED,0R,0R,True,True,True,2,2/2,2/2,True,Rockchip reference core candidate only,All pad endpoint sets match reference.
+R1304,VERIFIED,0R,0R,True,True,True,2,2/2,2/2,True,Rockchip reference core candidate only,All pad endpoint sets match reference.
+R1314,VERIFIED,0R,0R,True,True,True,2,2/2,2/2,True,Rockchip reference core candidate only,All pad endpoint sets match reference.
+R1315,VERIFIED,0R,0R,True,True,True,2,2/2,2/2,True,Rockchip reference core candidate only,All pad endpoint sets match reference.
+R1316,VERIFIED,0R,0R,True,True,True,2,2/2,2/2,True,Rockchip reference core candidate only,All pad endpoint sets match reference.
+R1317,VERIFIED,0R,0R,True,True,True,2,2/2,2/2,True,Rockchip reference core candidate only,All pad endpoint sets match reference.
+R1318,VERIFIED,0R,0R,True,True,True,2,2/2,2/2,True,Rockchip reference core candidate only,All pad endpoint sets match reference.
+U1000,HOLD,RK3588-Socket,RK3588-Socket,True,True,False,1088,device pin map validated separately,n/a,True,Rockchip reference core candidate only,Core device footprint geometry matches Rockchip reference PCB; datasheet package checks recorded separately.
+U2200,HOLD,RK806-1,RK806-1,True,True,False,69,device pin map validated separately,n/a,True,Rockchip reference core candidate only,Core device footprint geometry matches Rockchip reference PCB; datasheet package checks recorded separately.
+U3800,HOLD,LPDDR4_200P,LPDDR4_200P,True,True,False,200,device pin map validated separately,n/a,True,Rockchip reference core candidate only,Core device footprint geometry matches Rockchip reference PCB; datasheet package checks recorded separately.
+U3801,HOLD,LPDDR4_200P,LPDDR4_200P,True,True,False,200,device pin map validated separately,n/a,True,Rockchip reference core candidate only,Core device footprint geometry matches Rockchip reference PCB; datasheet package checks recorded separately.
+C1201,PROTECTED_REFERENCE_VERIFIED_NO_CHANGE,1uF,1uF,True,True,True,2,all match,see protected validation JSON,False,not changed by explicit protection instruction,"No footprint metadata, pad nets, placement, geometry, tracks, vias or zones changed."
+C1202,PROTECTED_REFERENCE_VERIFIED_NO_CHANGE,1uF,1uF,True,True,True,2,all match,see protected validation JSON,False,not changed by explicit protection instruction,"No footprint metadata, pad nets, placement, geometry, tracks, vias or zones changed."
+R1201,PROTECTED_REFERENCE_VERIFIED_NO_CHANGE,240R,240R,True,True,True,2,all match,see protected validation JSON,False,not changed by explicit protection instruction,"No footprint metadata, pad nets, placement, geometry, tracks, vias or zones changed."
+R1202,PROTECTED_REFERENCE_VERIFIED_NO_CHANGE,240R,240R,True,True,True,2,all match,see protected validation JSON,False,not changed by explicit protection instruction,"No footprint metadata, pad nets, placement, geometry, tracks, vias or zones changed."
+R1203,PROTECTED_REFERENCE_VERIFIED_NO_CHANGE,240R,240R,True,True,True,2,all match,see protected validation JSON,False,not changed by explicit protection instruction,"No footprint metadata, pad nets, placement, geometry, tracks, vias or zones changed."
+R1204,PROTECTED_REFERENCE_VERIFIED_NO_CHANGE,0R,0R,True,True,True,2,all match,see protected validation JSON,False,not changed by explicit protection instruction,"No footprint metadata, pad nets, placement, geometry, tracks, vias or zones changed."
+R1205,PROTECTED_REFERENCE_VERIFIED_NO_CHANGE,0R,0R,True,True,True,2,all match,see protected validation JSON,False,not changed by explicit protection instruction,"No footprint metadata, pad nets, placement, geometry, tracks, vias or zones changed."

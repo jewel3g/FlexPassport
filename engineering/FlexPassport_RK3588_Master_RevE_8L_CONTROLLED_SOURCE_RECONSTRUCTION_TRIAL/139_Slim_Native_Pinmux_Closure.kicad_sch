@@ -1,0 +1,90 @@
+(kicad_sch (version 20260306) (generator eeschema) (uuid "c842c686-1789-46e5-9a19-9dd7f84c29e3") (paper "A0") (title_block (title "Native_Pinmux_Closure - engineering review") (rev "0.5")) (lib_symbols (symbol "Slim_Rev05:P_C1401" (pin_names (offset 0.5)) (in_bom yes) (on_board yes) (property "Reference" "C" (at 0 5.08 0) (effects (font (size 1 1)))) (property "Value" "100nF" (at 0 2.54 0) (effects (font (size 0.8 0.8)))) (property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes))) (symbol "P_C1401_0_1" (rectangle (start -10.16 2.54) (end 33.02 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "P_C1401_1_1" (pin passive line (at -12.7 0.00 0) (length 2.54) (name "1" (effects (font (size 0.8 0.8)))) (number "1" (effects (font (size 0.8 0.8))))) (pin passive line (at -12.7 -2.54 0) (length 2.54) (name "2" (effects (font (size 0.8 0.8)))) (number "2" (effects (font (size 0.8 0.8)))))))
+(symbol "Slim_Rev05:P_C1402" (pin_names (offset 0.5)) (in_bom yes) (on_board yes) (property "Reference" "C" (at 0 5.08 0) (effects (font (size 1 1)))) (property "Value" "100nF" (at 0 2.54 0) (effects (font (size 0.8 0.8)))) (property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes))) (symbol "P_C1402_0_1" (rectangle (start -10.16 2.54) (end 33.02 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "P_C1402_1_1" (pin passive line (at -12.7 0.00 0) (length 2.54) (name "1" (effects (font (size 0.8 0.8)))) (number "1" (effects (font (size 0.8 0.8))))) (pin passive line (at -12.7 -2.54 0) (length 2.54) (name "2" (effects (font (size 0.8 0.8)))) (number "2" (effects (font (size 0.8 0.8)))))))
+(symbol "Slim_Rev05:P_R1401" (pin_names (offset 0.5)) (in_bom yes) (on_board yes) (property "Reference" "R" (at 0 5.08 0) (effects (font (size 1 1)))) (property "Value" "22R I2S2_M1 HOLD" (at 0 2.54 0) (effects (font (size 0.8 0.8)))) (property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes))) (symbol "P_R1401_0_1" (rectangle (start -10.16 2.54) (end 33.02 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "P_R1401_1_1" (pin passive line (at -12.7 0.00 0) (length 2.54) (name "1" (effects (font (size 0.8 0.8)))) (number "1" (effects (font (size 0.8 0.8))))) (pin passive line (at -12.7 -2.54 0) (length 2.54) (name "2" (effects (font (size 0.8 0.8)))) (number "2" (effects (font (size 0.8 0.8)))))))
+(symbol "Slim_Rev05:P_R1402" (pin_names (offset 0.5)) (in_bom yes) (on_board yes) (property "Reference" "R" (at 0 5.08 0) (effects (font (size 1 1)))) (property "Value" "22R I2S2_M1 HOLD" (at 0 2.54 0) (effects (font (size 0.8 0.8)))) (property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes))) (symbol "P_R1402_0_1" (rectangle (start -10.16 2.54) (end 33.02 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "P_R1402_1_1" (pin passive line (at -12.7 0.00 0) (length 2.54) (name "1" (effects (font (size 0.8 0.8)))) (number "1" (effects (font (size 0.8 0.8))))) (pin passive line (at -12.7 -2.54 0) (length 2.54) (name "2" (effects (font (size 0.8 0.8)))) (number "2" (effects (font (size 0.8 0.8)))))))
+(symbol "Slim_Rev05:P_R1403" (pin_names (offset 0.5)) (in_bom yes) (on_board yes) (property "Reference" "R" (at 0 5.08 0) (effects (font (size 1 1)))) (property "Value" "22R I2S2_M1 HOLD" (at 0 2.54 0) (effects (font (size 0.8 0.8)))) (property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes))) (symbol "P_R1403_0_1" (rectangle (start -10.16 2.54) (end 33.02 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "P_R1403_1_1" (pin passive line (at -12.7 0.00 0) (length 2.54) (name "1" (effects (font (size 0.8 0.8)))) (number "1" (effects (font (size 0.8 0.8))))) (pin passive line (at -12.7 -2.54 0) (length 2.54) (name "2" (effects (font (size 0.8 0.8)))) (number "2" (effects (font (size 0.8 0.8)))))))
+(symbol "Slim_Rev05:P_R1404" (pin_names (offset 0.5)) (in_bom yes) (on_board yes) (property "Reference" "R" (at 0 5.08 0) (effects (font (size 1 1)))) (property "Value" "22R I2S2_M1 HOLD" (at 0 2.54 0) (effects (font (size 0.8 0.8)))) (property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes))) (symbol "P_R1404_0_1" (rectangle (start -10.16 2.54) (end 33.02 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "P_R1404_1_1" (pin passive line (at -12.7 0.00 0) (length 2.54) (name "1" (effects (font (size 0.8 0.8)))) (number "1" (effects (font (size 0.8 0.8))))) (pin passive line (at -12.7 -2.54 0) (length 2.54) (name "2" (effects (font (size 0.8 0.8)))) (number "2" (effects (font (size 0.8 0.8)))))))
+(symbol "Slim_Rev05:P_R1405" (pin_names (offset 0.5)) (in_bom yes) (on_board yes) (property "Reference" "R" (at 0 5.08 0) (effects (font (size 1 1)))) (property "Value" "22R I2S2_M1 HOLD" (at 0 2.54 0) (effects (font (size 0.8 0.8)))) (property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes))) (symbol "P_R1405_0_1" (rectangle (start -10.16 2.54) (end 33.02 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "P_R1405_1_1" (pin passive line (at -12.7 0.00 0) (length 2.54) (name "1" (effects (font (size 0.8 0.8)))) (number "1" (effects (font (size 0.8 0.8))))) (pin passive line (at -12.7 -2.54 0) (length 2.54) (name "2" (effects (font (size 0.8 0.8)))) (number "2" (effects (font (size 0.8 0.8)))))))
+(symbol "Slim_Rev05:P_R1406" (pin_names (offset 0.5)) (in_bom yes) (on_board yes) (property "Reference" "R" (at 0 5.08 0) (effects (font (size 1 1)))) (property "Value" "0R audio I2C0 HOLD" (at 0 2.54 0) (effects (font (size 0.8 0.8)))) (property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes))) (symbol "P_R1406_0_1" (rectangle (start -10.16 2.54) (end 33.02 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "P_R1406_1_1" (pin passive line (at -12.7 0.00 0) (length 2.54) (name "1" (effects (font (size 0.8 0.8)))) (number "1" (effects (font (size 0.8 0.8))))) (pin passive line (at -12.7 -2.54 0) (length 2.54) (name "2" (effects (font (size 0.8 0.8)))) (number "2" (effects (font (size 0.8 0.8)))))))
+(symbol "Slim_Rev05:P_R1407" (pin_names (offset 0.5)) (in_bom yes) (on_board yes) (property "Reference" "R" (at 0 5.08 0) (effects (font (size 1 1)))) (property "Value" "0R audio I2C0 HOLD" (at 0 2.54 0) (effects (font (size 0.8 0.8)))) (property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes))) (symbol "P_R1407_0_1" (rectangle (start -10.16 2.54) (end 33.02 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "P_R1407_1_1" (pin passive line (at -12.7 0.00 0) (length 2.54) (name "1" (effects (font (size 0.8 0.8)))) (number "1" (effects (font (size 0.8 0.8))))) (pin passive line (at -12.7 -2.54 0) (length 2.54) (name "2" (effects (font (size 0.8 0.8)))) (number "2" (effects (font (size 0.8 0.8)))))))
+(symbol "Slim_Rev05:P_R1408" (pin_names (offset 0.5)) (in_bom yes) (on_board yes) (property "Reference" "R" (at 0 5.08 0) (effects (font (size 1 1)))) (property "Value" "4.7k low-side pullup" (at 0 2.54 0) (effects (font (size 0.8 0.8)))) (property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes))) (symbol "P_R1408_0_1" (rectangle (start -10.16 2.54) (end 33.02 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "P_R1408_1_1" (pin passive line (at -12.7 0.00 0) (length 2.54) (name "1" (effects (font (size 0.8 0.8)))) (number "1" (effects (font (size 0.8 0.8))))) (pin passive line (at -12.7 -2.54 0) (length 2.54) (name "2" (effects (font (size 0.8 0.8)))) (number "2" (effects (font (size 0.8 0.8)))))))
+(symbol "Slim_Rev05:P_R1409" (pin_names (offset 0.5)) (in_bom yes) (on_board yes) (property "Reference" "R" (at 0 5.08 0) (effects (font (size 1 1)))) (property "Value" "4.7k low-side pullup" (at 0 2.54 0) (effects (font (size 0.8 0.8)))) (property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes))) (symbol "P_R1409_0_1" (rectangle (start -10.16 2.54) (end 33.02 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "P_R1409_1_1" (pin passive line (at -12.7 0.00 0) (length 2.54) (name "1" (effects (font (size 0.8 0.8)))) (number "1" (effects (font (size 0.8 0.8))))) (pin passive line (at -12.7 -2.54 0) (length 2.54) (name "2" (effects (font (size 0.8 0.8)))) (number "2" (effects (font (size 0.8 0.8)))))))
+(symbol "Slim_Rev05:P_R1410" (pin_names (offset 0.5)) (in_bom yes) (on_board yes) (property "Reference" "R" (at 0 5.08 0) (effects (font (size 1 1)))) (property "Value" "200k bias" (at 0 2.54 0) (effects (font (size 0.8 0.8)))) (property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes))) (symbol "P_R1410_0_1" (rectangle (start -10.16 2.54) (end 33.02 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "P_R1410_1_1" (pin passive line (at -12.7 0.00 0) (length 2.54) (name "1" (effects (font (size 0.8 0.8)))) (number "1" (effects (font (size 0.8 0.8))))) (pin passive line (at -12.7 -2.54 0) (length 2.54) (name "2" (effects (font (size 0.8 0.8)))) (number "2" (effects (font (size 0.8 0.8)))))))
+(symbol "Slim_Rev05:P_R1411" (pin_names (offset 0.5)) (in_bom yes) (on_board yes) (property "Reference" "R" (at 0 5.08 0) (effects (font (size 1 1)))) (property "Value" "10k default disabled" (at 0 2.54 0) (effects (font (size 0.8 0.8)))) (property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes))) (symbol "P_R1411_0_1" (rectangle (start -10.16 2.54) (end 33.02 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "P_R1411_1_1" (pin passive line (at -12.7 0.00 0) (length 2.54) (name "1" (effects (font (size 0.8 0.8)))) (number "1" (effects (font (size 0.8 0.8))))) (pin passive line (at -12.7 -2.54 0) (length 2.54) (name "2" (effects (font (size 0.8 0.8)))) (number "2" (effects (font (size 0.8 0.8)))))))
+(symbol "Slim_Rev05:P_R1412" (pin_names (offset 0.5)) (in_bom yes) (on_board yes) (property "Reference" "R" (at 0 5.08 0) (effects (font (size 1 1)))) (property "Value" "0R enable HOLD" (at 0 2.54 0) (effects (font (size 0.8 0.8)))) (property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 0 0 0) (effects (font (size 1 1)) (hide yes))) (symbol "P_R1412_0_1" (rectangle (start -10.16 2.54) (end 33.02 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "P_R1412_1_1" (pin passive line (at -12.7 0.00 0) (length 2.54) (name "1" (effects (font (size 0.8 0.8)))) (number "1" (effects (font (size 0.8 0.8))))) (pin passive line (at -12.7 -2.54 0) (length 2.54) (name "2" (effects (font (size 0.8 0.8)))) (number "2" (effects (font (size 0.8 0.8)))))))
+(symbol "Slim_Rev05:P_TP1401" (pin_names (offset 0.5)) (in_bom yes) (on_board yes) (property "Reference" "TP" (at 0 5.08 0) (effects (font (size 1 1)))) (property "Value" "INTERNAL MASKROM SERVICE" (at 0 2.54 0) (effects (font (size 0.8 0.8)))) (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm" (at 0 0 0) (effects (font (size 1 1)) (hide yes))) (symbol "P_TP1401_0_1" (rectangle (start -10.16 2.54) (end 33.02 -2.54) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "P_TP1401_1_1" (pin passive line (at -12.7 0.00 0) (length 2.54) (name "1" (effects (font (size 0.8 0.8)))) (number "1" (effects (font (size 0.8 0.8)))))))
+(symbol "Slim_Rev05:P_U1401" (pin_names (offset 0.5)) (in_bom yes) (on_board yes) (property "Reference" "U" (at 0 5.08 0) (effects (font (size 1 1)))) (property "Value" "PCA9306D" (at 0 2.54 0) (effects (font (size 0.8 0.8)))) (property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm" (at 0 0 0) (effects (font (size 1 1)) (hide yes))) (symbol "P_U1401_0_1" (rectangle (start -10.16 2.54) (end 33.02 -20.32) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "P_U1401_1_1" (pin power_in line (at -12.7 0.00 0) (length 2.54) (name "GND" (effects (font (size 0.8 0.8)))) (number "1" (effects (font (size 0.8 0.8))))) (pin passive line (at -12.7 -2.54 0) (length 2.54) (name "VREF1" (effects (font (size 0.8 0.8)))) (number "2" (effects (font (size 0.8 0.8))))) (pin bidirectional line (at -12.7 -5.08 0) (length 2.54) (name "SCL1" (effects (font (size 0.8 0.8)))) (number "3" (effects (font (size 0.8 0.8))))) (pin bidirectional line (at -12.7 -7.62 0) (length 2.54) (name "SDA1" (effects (font (size 0.8 0.8)))) (number "4" (effects (font (size 0.8 0.8))))) (pin bidirectional line (at -12.7 -10.16 0) (length 2.54) (name "SDA2" (effects (font (size 0.8 0.8)))) (number "5" (effects (font (size 0.8 0.8))))) (pin bidirectional line (at -12.7 -12.70 0) (length 2.54) (name "SCL2" (effects (font (size 0.8 0.8)))) (number "6" (effects (font (size 0.8 0.8))))) (pin passive line (at -12.7 -15.24 0) (length 2.54) (name "VREF2" (effects (font (size 0.8 0.8)))) (number "7" (effects (font (size 0.8 0.8))))) (pin input line (at -12.7 -17.78 0) (length 2.54) (name "EN" (effects (font (size 0.8 0.8)))) (number "8" (effects (font (size 0.8 0.8)))))))
+(symbol "Slim_Rev05:P_U1402" (pin_names (offset 0.5)) (in_bom yes) (on_board yes) (property "Reference" "U" (at 0 5.08 0) (effects (font (size 1 1)))) (property "Value" "SN74AXC4T245PWR" (at 0 2.54 0) (effects (font (size 0.8 0.8)))) (property "Footprint" "Package_SO:TSSOP-16_4.4x5mm_P0.65mm" (at 0 0 0) (effects (font (size 1 1)) (hide yes))) (symbol "P_U1402_0_1" (rectangle (start -10.16 2.54) (end 33.02 -20.32) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "P_U1402_1_1" (pin power_in line (at -12.7 0.00 0) (length 2.54) (name "VCCA" (effects (font (size 0.8 0.8)))) (number "1" (effects (font (size 0.8 0.8))))) (pin input line (at -12.7 -2.54 0) (length 2.54) (name "1DIR" (effects (font (size 0.8 0.8)))) (number "2" (effects (font (size 0.8 0.8))))) (pin input line (at -12.7 -5.08 0) (length 2.54) (name "2DIR" (effects (font (size 0.8 0.8)))) (number "3" (effects (font (size 0.8 0.8))))) (pin bidirectional line (at -12.7 -7.62 0) (length 2.54) (name "1A1" (effects (font (size 0.8 0.8)))) (number "4" (effects (font (size 0.8 0.8))))) (pin bidirectional line (at -12.7 -10.16 0) (length 2.54) (name "1A2" (effects (font (size 0.8 0.8)))) (number "5" (effects (font (size 0.8 0.8))))) (pin bidirectional line (at -12.7 -12.70 0) (length 2.54) (name "2A1" (effects (font (size 0.8 0.8)))) (number "6" (effects (font (size 0.8 0.8))))) (pin bidirectional line (at -12.7 -15.24 0) (length 2.54) (name "2A2" (effects (font (size 0.8 0.8)))) (number "7" (effects (font (size 0.8 0.8))))) (pin power_in line (at -12.7 -17.78 0) (length 2.54) (name "GND" (effects (font (size 0.8 0.8)))) (number "8" (effects (font (size 0.8 0.8))))) (pin power_in line (at 35.56 0.00 180) (length 2.54) (name "GND" (effects (font (size 0.8 0.8)))) (number "9" (effects (font (size 0.8 0.8))))) (pin bidirectional line (at 35.56 -2.54 180) (length 2.54) (name "2B2" (effects (font (size 0.8 0.8)))) (number "10" (effects (font (size 0.8 0.8))))) (pin bidirectional line (at 35.56 -5.08 180) (length 2.54) (name "2B1" (effects (font (size 0.8 0.8)))) (number "11" (effects (font (size 0.8 0.8))))) (pin bidirectional line (at 35.56 -7.62 180) (length 2.54) (name "1B2" (effects (font (size 0.8 0.8)))) (number "12" (effects (font (size 0.8 0.8))))) (pin bidirectional line (at 35.56 -10.16 180) (length 2.54) (name "1B1" (effects (font (size 0.8 0.8)))) (number "13" (effects (font (size 0.8 0.8))))) (pin input line (at 35.56 -12.70 180) (length 2.54) (name "2OE_N" (effects (font (size 0.8 0.8)))) (number "14" (effects (font (size 0.8 0.8))))) (pin input line (at 35.56 -15.24 180) (length 2.54) (name "1OE_N" (effects (font (size 0.8 0.8)))) (number "15" (effects (font (size 0.8 0.8))))) (pin power_in line (at 35.56 -17.78 180) (length 2.54) (name "VCCB" (effects (font (size 0.8 0.8)))) (number "16" (effects (font (size 0.8 0.8))))))))
+(symbol (lib_id "Slim_Rev05:P_TP1401") (at 76.20 25.40 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "5c59adcd-6b36-4657-86e9-926a6f15d0fc") (property "Reference" "TP1401" (at 76.20 20.32 0) (effects (font (size 1 1)))) (property "Value" "INTERNAL MASKROM SERVICE" (at 76.20 22.86 0) (effects (font (size 0.8 0.8)))) (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm" (at 76.20 25.40 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "7aee5250-0514-43d4-8b7e-351c647a9f0c")) (instances (project "FlexSoC_Slim_Rev0.5_Peripheral_Integration" (path "/e4ed5510-287c-4930-9e70-87d573880ea2/6993771b-c92f-4408-ac6b-4f9c48e323e3" (reference "TP1401") (unit 1)))))
+(global_label "RK_NETC400_2" (shape passive) (at 63.50 25.40 180) (effects (font (size 0.8 0.8)) (justify right)) (uuid "f0ded685-d50b-4004-ba06-404120c4124c"))
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+)

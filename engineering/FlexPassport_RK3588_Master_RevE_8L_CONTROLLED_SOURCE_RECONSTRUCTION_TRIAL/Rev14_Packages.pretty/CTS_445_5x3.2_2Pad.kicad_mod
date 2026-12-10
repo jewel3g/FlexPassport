@@ -1,0 +1,10 @@
+(footprint "CTS_445_5x3.2_2Pad" (version 20240108) (generator pcbnew) (layer "F.Cu") (attr smd) (descr "CTS Model445 RevD suggested solder geometry")
+(fp_text reference "REF**" (at 0 -2.6) (layer "F.SilkS") (effects (font (size .8 .8) (thickness .12))))
+(fp_text value "CTS_445_5x3.2_2Pad" (at 0 2.6) (layer "F.Fab") (effects (font (size .8 .8) (thickness .12))))
+(fp_rect (start -2.5 -1.6) (end 2.5 1.6) (stroke (width .1) (type default)) (fill none) (layer "F.Fab"))
+(fp_circle (center -2.8 -1.9000000000000001) (end -2.7 -1.9000000000000001) (stroke (width .12) (type default)) (fill solid) (layer "F.SilkS"))
+(fp_rect (start -3.0500 -1.8500) (end 3.0500 1.8500) (stroke (width .05) (type default)) (fill none) (layer "F.CrtYd"))
+(pad "1" smd rect (at -1.9000 0.0000) (size 1.8000 2.4000) (layers "F.Cu" "F.Paste" "F.Mask"))
+(pad "2" smd rect (at 1.9000 0.0000) (size 1.8000 2.4000) (layers "F.Cu" "F.Paste" "F.Mask"))
+
+)

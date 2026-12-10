@@ -1,0 +1,24 @@
+[
+  {
+    "source": "E:\\PCB_DESIGN\\RK3588_H1R0_Exact_Reference.kicad_pcb",
+    "rail": "VCC1V8_PMU_DDR_S3",
+    "reached": 16,
+    "scoped": 18,
+    "unreached": [
+      "U1000.N28",
+      "U1000.R27"
+    ],
+    "embedded_stackup": false
+  },
+  {
+    "source": "E:\\PCB_DESIGN\\FlexSoC_Slim_RevM.09C_8L_H1R0_Native_Reference_Peripheral_Staging_TRIAL\\H1R0_original_import.kicad_pcb",
+    "rail": "VCC1V8_PMU_DDR_S3",
+    "reached": 16,
+    "scoped": 18,
+    "unreached": [
+      "U1000.N28",
+      "U1000.R27"
+    ],
+    "embedded_stackup": false
+  }
+]
