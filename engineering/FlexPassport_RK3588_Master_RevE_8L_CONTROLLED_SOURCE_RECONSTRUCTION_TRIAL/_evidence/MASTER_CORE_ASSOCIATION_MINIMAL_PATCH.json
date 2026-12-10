@@ -1,0 +1,27 @@
+{
+  "mapping_count": 4,
+  "mappings": [
+    {
+      "reference": "U1000",
+      "path": "/bf533520-2bf1-446f-a039-e659a25f54ba/c7543179-b96c-4741-8e3c-82003d8a3552",
+      "footprint_block_unique": true
+    },
+    {
+      "reference": "U2200",
+      "path": "/4a27743c-9567-4c92-bd69-bddb515e0cb2/fc65512a-1a72-4058-a368-5f541869d42d",
+      "footprint_block_unique": true
+    },
+    {
+      "reference": "U3800",
+      "path": "/5a67c147-c1ee-4279-b67d-2040a5d3a24f/2aa381a1-3b28-4f7d-a39f-b26f84e2a237",
+      "footprint_block_unique": true
+    },
+    {
+      "reference": "U3801",
+      "path": "/5a67c147-c1ee-4279-b67d-2040a5d3a24f/eefcb55f-95d8-4c20-8ae6-22737c394c3e",
+      "footprint_block_unique": true
+    }
+  ],
+  "method": "minimal direct S-expression patch; no pcbnew SaveBoard",
+  "footprint_count": 597
+}

@@ -3269,6 +3269,7 @@
 				(justify left)
 			)
 		)
+		(path "/5a67c147-c1ee-4279-b67d-2040a5d3a24f/eefcb55f-95d8-4c20-8ae6-22737c394c3e")
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -5.999988 8.50011)
@@ -23400,6 +23401,7 @@
 				(justify left)
 			)
 		)
+		(path "/5a67c147-c1ee-4279-b67d-2040a5d3a24f/2aa381a1-3b28-4f7d-a39f-b26f84e2a237")
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -6.01218 -8.187944)
@@ -31178,6 +31180,7 @@
 				(justify left)
 			)
 		)
+		(path "/4a27743c-9567-4c92-bd69-bddb515e0cb2/fc65512a-1a72-4058-a368-5f541869d42d")
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 3.50012 3.50012)
@@ -32600,6 +32603,7 @@
 				(justify left)
 			)
 		)
+		(path "/bf533520-2bf1-446f-a039-e659a25f54ba/c7543179-b96c-4741-8e3c-82003d8a3552")
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 12.500102 12.500102)

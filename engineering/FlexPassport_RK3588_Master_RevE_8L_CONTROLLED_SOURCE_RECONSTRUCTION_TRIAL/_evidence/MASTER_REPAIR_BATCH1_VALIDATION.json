@@ -1,0 +1,123 @@
+{
+  "active_project": "engineering/FlexPassport_RK3588_Master_RevE_8L_CONTROLLED_SOURCE_RECONSTRUCTION_TRIAL",
+  "base_commit": "8df2c48",
+  "pre_repair_checkpoint_tag": "reve-pre-repair-checkpoint-2026-12-10",
+  "repair_batch": "Four individually validated core schematic-instance path associations",
+  "changes_retained": {
+    "pcb_file_change": "Exactly four (path ...) fields added; Git diff is 4 insertions and 0 deletions",
+    "schematic_files_changed": false,
+    "footprints_replaced": false,
+    "component_placement_changed": false,
+    "pad_geometry_changed": false,
+    "pad_net_assignments_changed": false,
+    "tracks_changed": false,
+    "vias_changed": false,
+    "zones_changed": false,
+    "copper_layers_changed": false
+  },
+  "core_associations": [
+    {
+      "pcb_reference": "U1000",
+      "custom_schematic_reference": "U28",
+      "symbol_identity": "RK3588",
+      "board_pads": 1088,
+      "schematic_pins": 1088,
+      "pad_number_set_match": true,
+      "package_note": "Pad centres match 1088/1088; board pad size 0.29997 mm differs from library 0.34 mm and mask settings differ. Existing board footprint preserved; no replacement."
+    },
+    {
+      "pcb_reference": "U2200",
+      "custom_schematic_reference": "U27",
+      "symbol_identity": "RK806-1",
+      "board_pads": 69,
+      "schematic_pins": 69,
+      "pad_number_set_match": true,
+      "package_note": "Pad-number set matches; footprint geometry does not (only 1/69 pad centres and 0/69 sizes match; library contains an extra unnumbered pad). Existing board footprint preserved; no replacement."
+    },
+    {
+      "pcb_reference": "U3800",
+      "custom_schematic_reference": "U29",
+      "symbol_identity": "K4UBE3D4AA-MGCL LPDDR4X",
+      "board_pads": 200,
+      "schematic_pins": 200,
+      "pad_number_set_match": true,
+      "package_note": "Pad numbers, centres, sizes and mask settings verified; existing placement and orientation preserved."
+    },
+    {
+      "pcb_reference": "U3801",
+      "custom_schematic_reference": "U30",
+      "symbol_identity": "K4UBE3D4AA-MGCL LPDDR4X",
+      "board_pads": 200,
+      "schematic_pins": 200,
+      "pad_number_set_match": true,
+      "package_note": "Pad numbers, centres, sizes and mask settings verified; existing 270-degree orientation preserved."
+    }
+  ],
+  "passive_identity_transfer": {
+    "h1r0_verified_passive_mappings": 33,
+    "transferred_to_custom_schematic": 0,
+    "held": 33,
+    "reason": "All 33 were verified against Rockchip H1R0, but none has exact custom-schematic reference/value/pad-net correspondence. Two values match, but each still has a pad-net mismatch. See MASTER_PASSIVE_MAPPING_TRANSFER_DECISIONS.json."
+  },
+  "protected_ddr": {
+    "signal_endpoint_groups_exact": "129/129",
+    "power_endpoint_groups_exact": "1/1",
+    "ddr_track_via_objects": 4739,
+    "ddr_vias": 186,
+    "protected_references": "7/7 unchanged",
+    "placement_routing_and_pad_nets_unchanged": true
+  },
+  "board_metrics": {
+    "footprints": 597,
+    "track_segments": 5357,
+    "vias": 409,
+    "track_plus_via_objects": 5766,
+    "zones": 192,
+    "copper_layers": 8
+  },
+  "fresh_validation_after_minimal_patch": {
+    "erc_violations": 0,
+    "drc_violations": 2379,
+    "unconnected_items": 499,
+    "unconnected_net": "GND only",
+    "short_violations": 0,
+    "schematic_pcb_parity_issues": 569,
+    "baseline_counts_unchanged": true,
+    "validation_files": [
+      "MASTER_MINPATCH_ERC.json",
+      "MASTER_MINPATCH_DRC.json",
+      "MASTER_MINPATCH_PARITY.json",
+      "MASTER_MINPATCH_NETLIST.xml"
+    ]
+  },
+  "rejected_experiments_not_applied": [
+    {
+      "change": "Rename four custom schematic core references to PCB references",
+      "test_parity_issues": 721,
+      "baseline_parity_issues": 569,
+      "decision": "Reverted; original custom schematic references retained."
+    },
+    {
+      "change": "Change overlapping GND zone priority and refill",
+      "test_drc_violations": 2389,
+      "baseline_drc_violations": 2379,
+      "unconnected_items": 499,
+      "decision": "Rejected; no active board change."
+    },
+    {
+      "change": "Change GND zone priority without refill",
+      "test_drc_violations": 2392,
+      "baseline_drc_violations": 2379,
+      "unconnected_items": 499,
+      "decision": "Rejected; no active board change."
+    },
+    {
+      "change": "Refill all zones without priority changes",
+      "test_drc_violations": 2393,
+      "baseline_drc_violations": 2379,
+      "unconnected_items": 499,
+      "decision": "Rejected; no active board change."
+    }
+  ],
+  "current_status": "Core identity paths linked without altering the custom schematic or PCB copper. DRC and GND connectivity remain unresolved; no unsafe routing, zone, or footprint changes were retained."
+}
