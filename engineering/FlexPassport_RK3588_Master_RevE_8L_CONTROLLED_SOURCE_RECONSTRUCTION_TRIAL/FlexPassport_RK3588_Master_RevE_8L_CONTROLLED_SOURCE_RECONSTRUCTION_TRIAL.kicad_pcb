@@ -291186,6 +291186,14 @@
 		(net "VDD2_DDR_S3")
 		(uuid "4685a400-229e-4958-9d93-00ef7fe24e48")
 	)
+	(segment
+		(start 28.86995 83.313904)
+		(end 27.49581 81.66519)
+		(width 0.254)
+		(layer "In2.Cu")
+		(net "VDDQ_DDR")
+		(uuid "4d004d85-5a62-466d-8e6a-0f153833aed9")
+	)
 	(zone
 		(layer "F.Cu")
 		(uuid "00933a9b-f695-4746-b304-8481bc7d6fcc")
