@@ -291178,6 +291178,14 @@
 		(net "DDR_CH0_LP4/4X_CKE0/LP5_CS0_A")
 		(uuid "e7c1b053-8bcf-4e70-987b-220fd4df9427")
 	)
+	(segment
+		(start 50.559518 63.808736)
+		(end 49.900134 61.84938)
+		(width 0.254)
+		(layer "In3.Cu")
+		(net "VDD2_DDR_S3")
+		(uuid "4685a400-229e-4958-9d93-00ef7fe24e48")
+	)
 	(zone
 		(layer "F.Cu")
 		(uuid "00933a9b-f695-4746-b304-8481bc7d6fcc")
