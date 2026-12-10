@@ -35,3 +35,32 @@ Before editing, establish the exact source schematic/BOM revision that generated
 - Endpoint connectivity audit: **COMPLETE — 60 pads inspected**.
 - PCB geometry/copper preservation: **PASS — SHA-256 unchanged**.
 - Full schematic/PCB synchronization: **NOT PASS**.
+
+
+## User-directed protected-reference decision — 2026-12-10
+The user explicitly directed that the following seven enumerated references remain unchanged: **C1201, C1202, R1201, R1202, R1203, R1204 and R1205**. Although the request described these as “six references”, the enumerated list contains seven; all seven have been protected.
+
+Protection applies to the complete component identity and every pad:
+- No net relabelling.
+- No pad-net reassignment.
+- No footprint replacement or reference remapping.
+- No schematic-to-PCB update affecting these references.
+- Preserve existing tracks, vias, zones and connected copper.
+- Keep them excluded from all automated/controlled identity-remap proposals unless the user later changes this instruction.
+
+The generated register REV_D_PROTECTED_DDR_REFERENCE_REGISTER_2026-12-10.json records **7 protected references / 12 conflicting pad records**, with per-pad board/schematic net and value comparison plus connected-pad/track/zone counts.
+
+## Independent review of the remaining conflicts
+The protected references were excluded from a separate review of the remaining **33 references / 48 conflicting pad records**. The existing identity-candidate evidence produced **0 uniquely best candidate records and 48 ambiguous records**. This means no remaining component can safely be reassigned from the present evidence: candidate-score ties do not establish physical component identity, and the affected footprints still lack schematic-instance UUID/path linkage.
+
+A filtered review is saved as REV_D_REMAINING_IDENTITY_REVIEW_2026-12-10.csv. The protected-reference register and this filtered review are evidence artifacts only. **No PCB or schematic changes were made.** No remap was guessed or applied.
+
+## Updated gate status
+- Protected-reference policy: **RECORDED — 7 references / 12 pad records**.
+- Protected copper and labels: **UNCHANGED**.
+- Remaining identity review: **COMPLETE AS AN EVIDENCE REVIEW — 33 references / 48 pad records**.
+- Proven remaining remaps: **0**.
+- PCB SHA-256: unchanged at fc33e8a100ecf04f8eda362e7494b9465bb34a5b53d53803eb87450e5302e966.
+- Full schematic/PCB synchronization: **NOT PASS — identity authority/linkage remains unresolved**.
+
+Next safe requirement: obtain the exact schematic/BOM revision that generated the Trial 6 board, or provide verified per-component physical identity mapping. Until then, preserve all copper and leave all 33 remaining identities on HOLD.

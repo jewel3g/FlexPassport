@@ -1,0 +1,414 @@
+{
+  "date": "2026-12-10",
+  "protected_references": [
+    "C1201",
+    "C1202",
+    "R1201",
+    "R1202",
+    "R1203",
+    "R1204",
+    "R1205"
+  ],
+  "protected_reference_count": 7,
+  "protected_pad_record_count": 12,
+  "protected_pad_records": [
+    {
+      "reference": "C1201",
+      "pad": "1",
+      "board_net": "VDDQ_DDR_S0",
+      "schematic_net": "SLIM_SD_3V3",
+      "board_value": "1uF",
+      "schematic_value": "10uF 6.3V X5R",
+      "connected_pad_count": 34,
+      "external_connected_pad_count": 33,
+      "connected_track_count": 140,
+      "connected_zone_count": 2,
+      "disposition": "PROTECTED_NO_RELABEL_NO_PAD_NET_CHANGE_NO_FOOTPRINT_REPLACEMENT"
+    },
+    {
+      "reference": "C1202",
+      "pad": "1",
+      "board_net": "VDDQ_DDR_S0",
+      "schematic_net": "SLIM_SD_3V3",
+      "board_value": "1uF",
+      "schematic_value": "100nF 16V",
+      "connected_pad_count": 34,
+      "external_connected_pad_count": 33,
+      "connected_track_count": 140,
+      "connected_zone_count": 2,
+      "disposition": "PROTECTED_NO_RELABEL_NO_PAD_NET_CHANGE_NO_FOOTPRINT_REPLACEMENT"
+    },
+    {
+      "reference": "R1201",
+      "pad": "1",
+      "board_net": "N24141374",
+      "schematic_net": "RK_SDMMC_D0",
+      "board_value": "240R",
+      "schematic_value": "22R",
+      "connected_pad_count": 1,
+      "external_connected_pad_count": 0,
+      "connected_track_count": 0,
+      "connected_zone_count": 0,
+      "disposition": "PROTECTED_NO_RELABEL_NO_PAD_NET_CHANGE_NO_FOOTPRINT_REPLACEMENT"
+    },
+    {
+      "reference": "R1201",
+      "pad": "2",
+      "board_net": "VDDQ_DDR_S0",
+      "schematic_net": "SLIM_SD_D0",
+      "board_value": "240R",
+      "schematic_value": "22R",
+      "connected_pad_count": 34,
+      "external_connected_pad_count": 33,
+      "connected_track_count": 140,
+      "connected_zone_count": 2,
+      "disposition": "PROTECTED_NO_RELABEL_NO_PAD_NET_CHANGE_NO_FOOTPRINT_REPLACEMENT"
+    },
+    {
+      "reference": "R1202",
+      "pad": "1",
+      "board_net": "N19366700",
+      "schematic_net": "RK_SDMMC_D1",
+      "board_value": "240R",
+      "schematic_value": "22R",
+      "connected_pad_count": 1,
+      "external_connected_pad_count": 0,
+      "connected_track_count": 0,
+      "connected_zone_count": 0,
+      "disposition": "PROTECTED_NO_RELABEL_NO_PAD_NET_CHANGE_NO_FOOTPRINT_REPLACEMENT"
+    },
+    {
+      "reference": "R1202",
+      "pad": "2",
+      "board_net": "VDDQ_DDR_S0",
+      "schematic_net": "SLIM_SD_D1",
+      "board_value": "240R",
+      "schematic_value": "22R",
+      "connected_pad_count": 34,
+      "external_connected_pad_count": 33,
+      "connected_track_count": 140,
+      "connected_zone_count": 2,
+      "disposition": "PROTECTED_NO_RELABEL_NO_PAD_NET_CHANGE_NO_FOOTPRINT_REPLACEMENT"
+    },
+    {
+      "reference": "R1203",
+      "pad": "1",
+      "board_net": "N23213062",
+      "schematic_net": "RK_SDMMC_D2",
+      "board_value": "240R",
+      "schematic_value": "22R",
+      "connected_pad_count": 1,
+      "external_connected_pad_count": 0,
+      "connected_track_count": 0,
+      "connected_zone_count": 0,
+      "disposition": "PROTECTED_NO_RELABEL_NO_PAD_NET_CHANGE_NO_FOOTPRINT_REPLACEMENT"
+    },
+    {
+      "reference": "R1203",
+      "pad": "2",
+      "board_net": "VDDQ_DDR_S0",
+      "schematic_net": "SLIM_SD_D2",
+      "board_value": "240R",
+      "schematic_value": "22R",
+      "connected_pad_count": 34,
+      "external_connected_pad_count": 33,
+      "connected_track_count": 140,
+      "connected_zone_count": 2,
+      "disposition": "PROTECTED_NO_RELABEL_NO_PAD_NET_CHANGE_NO_FOOTPRINT_REPLACEMENT"
+    },
+    {
+      "reference": "R1204",
+      "pad": "1",
+      "board_net": "VDDQ_DDR_CK_S0",
+      "schematic_net": "RK_SDMMC_D3",
+      "board_value": "0R",
+      "schematic_value": "22R",
+      "connected_pad_count": 5,
+      "external_connected_pad_count": 4,
+      "connected_track_count": 46,
+      "connected_zone_count": 0,
+      "disposition": "PROTECTED_NO_RELABEL_NO_PAD_NET_CHANGE_NO_FOOTPRINT_REPLACEMENT"
+    },
+    {
+      "reference": "R1204",
+      "pad": "2",
+      "board_net": "VDDQ_DDR_S0",
+      "schematic_net": "SLIM_SD_D3",
+      "board_value": "0R",
+      "schematic_value": "22R",
+      "connected_pad_count": 1,
+      "external_connected_pad_count": 0,
+      "connected_track_count": 0,
+      "connected_zone_count": 0,
+      "disposition": "PROTECTED_NO_RELABEL_NO_PAD_NET_CHANGE_NO_FOOTPRINT_REPLACEMENT"
+    },
+    {
+      "reference": "R1205",
+      "pad": "1",
+      "board_net": "VDDQ_DDR_CKE_S3",
+      "schematic_net": "RK_SDMMC_CMD",
+      "board_value": "0R",
+      "schematic_value": "22R",
+      "connected_pad_count": 5,
+      "external_connected_pad_count": 4,
+      "connected_track_count": 43,
+      "connected_zone_count": 0,
+      "disposition": "PROTECTED_NO_RELABEL_NO_PAD_NET_CHANGE_NO_FOOTPRINT_REPLACEMENT"
+    },
+    {
+      "reference": "R1205",
+      "pad": "2",
+      "board_net": "VDD2_DDR_S3",
+      "schematic_net": "SLIM_SD_CMD",
+      "board_value": "0R",
+      "schematic_value": "22R",
+      "connected_pad_count": 90,
+      "external_connected_pad_count": 89,
+      "connected_track_count": 264,
+      "connected_zone_count": 1,
+      "disposition": "PROTECTED_NO_RELABEL_NO_PAD_NET_CHANGE_NO_FOOTPRINT_REPLACEMENT"
+    }
+  ],
+  "protected_policy": "Freeze the enumerated references and all their pad-net assignments, footprint identity, and connected copper. No net relabelling, pad net changes, footprint replacement, reference remapping, or schematic-to-PCB update is allowed for these references during this phase.",
+  "remaining_identity_review": {
+    "reference_count": 33,
+    "pad_record_count": 48,
+    "references": {
+      "C1003": {
+        "pad_records": 1,
+        "unique_best_candidate_records": 0,
+        "ambiguous_candidate_records": 1,
+        "same_ref_value": "22uF 10V",
+        "board_value": "22uF"
+      },
+      "C1070": {
+        "pad_records": 1,
+        "unique_best_candidate_records": 0,
+        "ambiguous_candidate_records": 1,
+        "same_ref_value": "100nF",
+        "board_value": "100nF"
+      },
+      "C1071": {
+        "pad_records": 1,
+        "unique_best_candidate_records": 0,
+        "ambiguous_candidate_records": 1,
+        "same_ref_value": "4.7uF",
+        "board_value": "1uF"
+      },
+      "C1082": {
+        "pad_records": 1,
+        "unique_best_candidate_records": 0,
+        "ambiguous_candidate_records": 1,
+        "same_ref_value": "100nF",
+        "board_value": "22uF"
+      },
+      "C1046": {
+        "pad_records": 1,
+        "unique_best_candidate_records": 0,
+        "ambiguous_candidate_records": 1,
+        "same_ref_value": "100nF",
+        "board_value": "22uF"
+      },
+      "C1047": {
+        "pad_records": 1,
+        "unique_best_candidate_records": 0,
+        "ambiguous_candidate_records": 1,
+        "same_ref_value": "4.7uF",
+        "board_value": "10uF"
+      },
+      "C1048": {
+        "pad_records": 1,
+        "unique_best_candidate_records": 0,
+        "ambiguous_candidate_records": 1,
+        "same_ref_value": "100nF",
+        "board_value": "1uF"
+      },
+      "C1049": {
+        "pad_records": 1,
+        "unique_best_candidate_records": 0,
+        "ambiguous_candidate_records": 1,
+        "same_ref_value": "4.7uF",
+        "board_value": "100nF"
+      },
+      "C1050": {
+        "pad_records": 1,
+        "unique_best_candidate_records": 0,
+        "ambiguous_candidate_records": 1,
+        "same_ref_value": "100nF",
+        "board_value": "100nF"
+      },
+      "C1051": {
+        "pad_records": 1,
+        "unique_best_candidate_records": 0,
+        "ambiguous_candidate_records": 1,
+        "same_ref_value": "100nF",
+        "board_value": "1uF"
+      },
+      "C1052": {
+        "pad_records": 1,
+        "unique_best_candidate_records": 0,
+        "ambiguous_candidate_records": 1,
+        "same_ref_value": "100nF",
+        "board_value": "1uF"
+      },
+      "R1301": {
+        "pad_records": 2,
+        "unique_best_candidate_records": 0,
+        "ambiguous_candidate_records": 2,
+        "same_ref_value": "100R power-key qualification HOLD",
+        "board_value": "0R"
+      },
+      "R1302": {
+        "pad_records": 2,
+        "unique_best_candidate_records": 0,
+        "ambiguous_candidate_records": 2,
+        "same_ref_value": "100R reset qualification HOLD",
+        "board_value": "0R"
+      },
+      "C1010": {
+        "pad_records": 1,
+        "unique_best_candidate_records": 0,
+        "ambiguous_candidate_records": 1,
+        "same_ref_value": "100nF CT option HOLD",
+        "board_value": "100nF"
+      },
+      "C1014": {
+        "pad_records": 1,
+        "unique_best_candidate_records": 0,
+        "ambiguous_candidate_records": 1,
+        "same_ref_value": "100nF CT option HOLD",
+        "board_value": "1uF"
+      },
+      "C1019": {
+        "pad_records": 2,
+        "unique_best_candidate_records": 0,
+        "ambiguous_candidate_records": 2,
+        "same_ref_value": "1nF 2kV safety-rated HOLD",
+        "board_value": "22uF"
+      },
+      "C1301": {
+        "pad_records": 1,
+        "unique_best_candidate_records": 0,
+        "ambiguous_candidate_records": 1,
+        "same_ref_value": "1uF",
+        "board_value": "100nF"
+      },
+      "C1302": {
+        "pad_records": 1,
+        "unique_best_candidate_records": 0,
+        "ambiguous_candidate_records": 1,
+        "same_ref_value": "4.7uF",
+        "board_value": "100nF"
+      },
+      "R1303": {
+        "pad_records": 2,
+        "unique_best_candidate_records": 0,
+        "ambiguous_candidate_records": 2,
+        "same_ref_value": "10k reset release HOLD",
+        "board_value": "0R"
+      },
+      "R1304": {
+        "pad_records": 2,
+        "unique_best_candidate_records": 0,
+        "ambiguous_candidate_records": 2,
+        "same_ref_value": "4.7k",
+        "board_value": "0R"
+      },
+      "R1314": {
+        "pad_records": 2,
+        "unique_best_candidate_records": 0,
+        "ambiguous_candidate_records": 2,
+        "same_ref_value": "0R qualification HOLD",
+        "board_value": "0R"
+      },
+      "R1315": {
+        "pad_records": 2,
+        "unique_best_candidate_records": 0,
+        "ambiguous_candidate_records": 2,
+        "same_ref_value": "0R qualification HOLD",
+        "board_value": "0R"
+      },
+      "R1316": {
+        "pad_records": 2,
+        "unique_best_candidate_records": 0,
+        "ambiguous_candidate_records": 2,
+        "same_ref_value": "10k standby default",
+        "board_value": "0R"
+      },
+      "R1317": {
+        "pad_records": 2,
+        "unique_best_candidate_records": 0,
+        "ambiguous_candidate_records": 2,
+        "same_ref_value": "0R normal mode option",
+        "board_value": "0R"
+      },
+      "R1318": {
+        "pad_records": 2,
+        "unique_best_candidate_records": 0,
+        "ambiguous_candidate_records": 2,
+        "same_ref_value": "10k recessive default",
+        "board_value": "0R"
+      },
+      "C1601": {
+        "pad_records": 1,
+        "unique_best_candidate_records": 0,
+        "ambiguous_candidate_records": 1,
+        "same_ref_value": "100nF",
+        "board_value": "1uF"
+      },
+      "C1602": {
+        "pad_records": 2,
+        "unique_best_candidate_records": 0,
+        "ambiguous_candidate_records": 2,
+        "same_ref_value": "10nF 10V X5R",
+        "board_value": "100nF"
+      },
+      "C1603": {
+        "pad_records": 2,
+        "unique_best_candidate_records": 0,
+        "ambiguous_candidate_records": 2,
+        "same_ref_value": "10nF 10V X5R",
+        "board_value": "1uF"
+      },
+      "C1605": {
+        "pad_records": 2,
+        "unique_best_candidate_records": 0,
+        "ambiguous_candidate_records": 2,
+        "same_ref_value": "10nF 10V X5R",
+        "board_value": "100nF"
+      },
+      "C1608": {
+        "pad_records": 1,
+        "unique_best_candidate_records": 0,
+        "ambiguous_candidate_records": 1,
+        "same_ref_value": "1uF 10V",
+        "board_value": "2.2nF"
+      },
+      "C1609": {
+        "pad_records": 1,
+        "unique_best_candidate_records": 0,
+        "ambiguous_candidate_records": 1,
+        "same_ref_value": "10uF 10V",
+        "board_value": "1uF"
+      },
+      "C1801": {
+        "pad_records": 2,
+        "unique_best_candidate_records": 0,
+        "ambiguous_candidate_records": 2,
+        "same_ref_value": "100nF 16V TX AC coupling HOLD",
+        "board_value": "4.7uF"
+      },
+      "C1802": {
+        "pad_records": 2,
+        "unique_best_candidate_records": 0,
+        "ambiguous_candidate_records": 2,
+        "same_ref_value": "100nF 16V TX AC coupling HOLD",
+        "board_value": "1uF"
+      }
+    },
+    "automatically_approved_remaps": 0,
+    "reason": "No schematic-instance UUID/path linkage exists for affected board footprints. Candidate score ties are not physical identity proof. No remaining component may be remapped from this evidence alone."
+  },
+  "board_sha256_before_after": "fc33e8a100ecf04f8eda362e7494b9465bb34a5b53d53803eb87450e5302e966",
+  "board_or_schematic_modified": false
+}
