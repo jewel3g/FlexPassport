@@ -2145,7 +2145,7 @@
 			)
 		)
 	)
-	(global_label "RK_VDDQ_DDR"
+	(global_label "VDDQ_DDR_S0"
 		(shape passive)
 		(at 306.07 447.04 0)
 		(effects
@@ -2167,7 +2167,7 @@
 			)
 		)
 	)
-	(global_label "RK_VDDQ_DDR"
+	(global_label "VDDQ_DDR_S0"
 		(shape passive)
 		(at 501.65 591.82 0)
 		(effects
@@ -3069,7 +3069,7 @@
 			)
 		)
 	)
-	(global_label "RK_VDDQ_DDR"
+	(global_label "VDDQ_DDR_S0"
 		(shape passive)
 		(at 110.49 736.6 0)
 		(effects
@@ -3267,7 +3267,7 @@
 			)
 		)
 	)
-	(global_label "RK_VDDQ_DDR"
+	(global_label "VDDQ_DDR_S0"
 		(shape passive)
 		(at 501.65 60.96 0)
 		(effects
@@ -3333,7 +3333,7 @@
 			)
 		)
 	)
-	(global_label "RK_VDDQ_DDR"
+	(global_label "VDDQ_DDR_S0"
 		(shape passive)
 		(at 892.81 688.34 0)
 		(effects
@@ -3553,7 +3553,7 @@
 			)
 		)
 	)
-	(global_label "RK_VDDQ_DDR"
+	(global_label "VDDQ_DDR_S0"
 		(shape passive)
 		(at 306.07 60.96 0)
 		(effects
@@ -4411,7 +4411,7 @@
 			)
 		)
 	)
-	(global_label "RK_VDD2_DDR_S3"
+	(global_label "VDD2_DDR_S3"
 		(shape passive)
 		(at 892.81 591.82 0)
 		(effects
@@ -4763,7 +4763,7 @@
 			)
 		)
 	)
-	(global_label "RK_VDD2_DDR_S3"
+	(global_label "VDD2_DDR_S3"
 		(shape passive)
 		(at 501.65 688.34 0)
 		(effects
@@ -5533,7 +5533,7 @@
 			)
 		)
 	)
-	(global_label "RK_VDD2_DDR_S3"
+	(global_label "VDD2_DDR_S3"
 		(shape passive)
 		(at 892.81 60.96 0)
 		(effects
@@ -5599,7 +5599,7 @@
 			)
 		)
 	)
-	(global_label "RK_VDD2_DDR_S3"
+	(global_label "VDD2_DDR_S3"
 		(shape passive)
 		(at 697.23 350.52 0)
 		(effects
@@ -5731,7 +5731,7 @@
 			)
 		)
 	)
-	(global_label "RK_VDD2_DDR_S3"
+	(global_label "VDD2_DDR_S3"
 		(shape passive)
 		(at 697.23 447.04 0)
 		(effects
@@ -6070,7 +6070,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 490.22 736.6 0)
 			(hide yes)
 			(show_name no)
@@ -7292,7 +7292,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 881.38 736.6 0)
 			(hide yes)
 			(show_name no)
@@ -8515,7 +8515,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 1076.96 688.34 0)
 			(hide yes)
 			(show_name no)
@@ -8797,7 +8797,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 685.8 736.6 0)
 			(hide yes)
 			(show_name no)
@@ -10301,7 +10301,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 490.22 688.34 0)
 			(hide yes)
 			(show_name no)
@@ -10771,7 +10771,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 294.64 736.6 0)
 			(hide yes)
 			(show_name no)
@@ -12181,7 +12181,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 881.38 688.34 0)
 			(hide yes)
 			(show_name no)
@@ -12369,7 +12369,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 685.8 688.34 0)
 			(hide yes)
 			(show_name no)
@@ -13216,7 +13216,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 99.06 736.6 0)
 			(hide yes)
 			(show_name no)
@@ -13686,7 +13686,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 1076.96 736.6 0)
 			(hide yes)
 			(show_name no)

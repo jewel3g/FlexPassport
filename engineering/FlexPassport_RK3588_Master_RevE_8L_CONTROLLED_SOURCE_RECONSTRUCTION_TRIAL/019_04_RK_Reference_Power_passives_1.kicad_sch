@@ -1036,7 +1036,7 @@
 		)
 		(uuid "ff0b9a51-a265-4f8d-b55a-739681407c6c")
 	)
-	(global_label "RK_VDD2_DDR_S3"
+	(global_label "VDD2_DDR_S3"
 		(shape passive)
 		(at 87.63 157.48 180)
 		(effects
@@ -1520,7 +1520,7 @@
 			)
 		)
 	)
-	(global_label "RK_VDDQ_DDR"
+	(global_label "VDDQ_DDR_S0"
 		(shape passive)
 		(at 869.95 109.22 180)
 		(effects
@@ -3522,7 +3522,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d9da0815-cdac-4a22-88ec-667609b554ec")
-		(property "Reference" "C1003"
+		(property "Reference" "C5001"
 			(at 685.8 151.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3594,7 +3594,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/faa89caf-d835-454c-8b3c-acd6fc28fd32"
-					(reference "C1003")
+					(reference "C5001")
 					(unit 1)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")

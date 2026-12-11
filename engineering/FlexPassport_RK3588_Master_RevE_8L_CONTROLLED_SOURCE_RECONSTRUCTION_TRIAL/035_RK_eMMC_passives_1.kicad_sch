@@ -2175,7 +2175,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 1076.96 109.22 0)
 			(hide yes)
 			(show_name no)

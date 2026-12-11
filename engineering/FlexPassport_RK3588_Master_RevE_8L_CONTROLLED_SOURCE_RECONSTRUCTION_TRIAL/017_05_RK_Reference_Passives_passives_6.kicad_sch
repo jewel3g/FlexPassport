@@ -230,7 +230,123 @@
 			)
 			(embedded_fonts no)
 		)
+	
+(symbol "power:PWR_FLAG"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#FLG"
+			(at 0 1.905 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 0 3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "flag power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_0"
+			(pin power_out line
+				(at 0 0 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_1"
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(embedded_fonts no)
 	)
+)
 	(text "ENGINEERING DRAFT - select CLEAN_REVIEW_ONLY for no crosses. Default preserves DNP holds. NO MANUFACTURE."
 		(exclude_from_sim no)
 		(at 19.05 25.4 0)
@@ -1817,7 +1933,7 @@
 			)
 		)
 	)
-	(global_label "RK_VDDQ_DDR"
+	(global_label "VDDQ_DDR_S0"
 		(shape passive)
 		(at 501.65 350.52 0)
 		(effects
@@ -1927,7 +2043,7 @@
 			)
 		)
 	)
-	(global_label "RK_VDD2_DDR_S3"
+	(global_label "VDD2_DDR_S3"
 		(shape passive)
 		(at 674.37 447.04 180)
 		(effects
@@ -2191,7 +2307,7 @@
 			)
 		)
 	)
-	(global_label "RK_VDD2_DDR_S3"
+	(global_label "VDD2_DDR_S3"
 		(shape passive)
 		(at 87.63 495.3 180)
 		(effects
@@ -2279,7 +2395,7 @@
 			)
 		)
 	)
-	(global_label "RK_VDDQ_DDR"
+	(global_label "VDDQ_DDR_S0"
 		(shape passive)
 		(at 1065.53 350.52 180)
 		(effects
@@ -2345,7 +2461,7 @@
 			)
 		)
 	)
-	(global_label "RK_VDDQ_DDR"
+	(global_label "VDDQ_DDR_S0"
 		(shape passive)
 		(at 87.63 398.78 180)
 		(effects
@@ -2543,7 +2659,7 @@
 			)
 		)
 	)
-	(global_label "RK_VDD2_DDR_S3"
+	(global_label "VDD2_DDR_S3"
 		(shape passive)
 		(at 869.95 447.04 180)
 		(effects
@@ -2785,7 +2901,7 @@
 			)
 		)
 	)
-	(global_label "RK_VDDQ_DDR"
+	(global_label "VDDQ_DDR_S0"
 		(shape passive)
 		(at 1088.39 302.26 0)
 		(effects
@@ -2851,7 +2967,7 @@
 			)
 		)
 	)
-	(global_label "RK_VDDQ_DDR"
+	(global_label "VDDQ_DDR_S0"
 		(shape passive)
 		(at 869.95 350.52 180)
 		(effects
@@ -2873,7 +2989,7 @@
 			)
 		)
 	)
-	(global_label "RK_VDDQ_DDR"
+	(global_label "VDDQ_DDR_S0"
 		(shape passive)
 		(at 306.07 350.52 0)
 		(effects
@@ -2983,7 +3099,7 @@
 			)
 		)
 	)
-	(global_label "RK_VDDQ_DDR"
+	(global_label "VDDQ_DDR_S0"
 		(shape passive)
 		(at 674.37 350.52 180)
 		(effects
@@ -3313,7 +3429,7 @@
 			)
 		)
 	)
-	(global_label "RK_VDDQ_DDR"
+	(global_label "VDDQ_DDR_S0"
 		(shape passive)
 		(at 1065.53 495.3 180)
 		(effects
@@ -4017,7 +4133,7 @@
 			)
 		)
 	)
-	(global_label "RK_VDDQ_DDR"
+	(global_label "VDDQ_DDR_S0"
 		(shape passive)
 		(at 110.49 350.52 0)
 		(effects
@@ -4193,7 +4309,7 @@
 			)
 		)
 	)
-	(global_label "RK_VDD2_DDR_S3"
+	(global_label "VDD2_DDR_S3"
 		(shape passive)
 		(at 1065.53 447.04 180)
 		(effects
@@ -4312,7 +4428,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 1076.96 398.78 0)
 			(hide yes)
 			(show_name no)
@@ -4406,7 +4522,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 685.8 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -4500,7 +4616,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 1076.96 543.56 0)
 			(hide yes)
 			(show_name no)
@@ -4594,7 +4710,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 99.06 254 0)
 			(hide yes)
 			(show_name no)
@@ -4688,7 +4804,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 685.8 447.04 0)
 			(hide yes)
 			(show_name no)
@@ -4782,7 +4898,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 294.64 350.52 0)
 			(hide yes)
 			(show_name no)
@@ -4876,7 +4992,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 685.8 495.3 0)
 			(hide yes)
 			(show_name no)
@@ -5064,7 +5180,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 294.64 398.78 0)
 			(hide yes)
 			(show_name no)
@@ -5232,7 +5348,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "314e7cc9-aa0f-4336-bce4-deb582d759a5")
-		(property "Reference" "R125"
+		(property "Reference" "R1116"
 			(at 1076.96 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5252,7 +5368,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 1076.96 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -5304,7 +5420,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/136c38e7-8dc3-459e-908b-78aeb4166bec"
-					(reference "R125")
+					(reference "R1116")
 					(unit 1)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")
@@ -5440,7 +5556,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 881.38 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -5505,7 +5621,7 @@
 	)
 	(symbol
 		(lib_id "Cluster_Rev05:R_191d48c597db60")
-		(at 1076.96 350.52 0)
+		(at 1076.96 350.52 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5514,7 +5630,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "34d5739a-d083-4c36-9c18-fa07e4aabbfd")
-		(property "Reference" "R161"
+		(property "Reference" "R1203"
 			(at 1076.96 344.17 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5534,7 +5650,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Rockchip_H1R0:R0201"
 			(at 1076.96 350.52 0)
 			(hide yes)
 			(show_name no)
@@ -5566,17 +5682,7 @@
 				)
 			)
 		)
-		(property "Source" "RK3588 core-board IPC/BOM R86"
-			(at 1076.96 350.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
+		
 		(pin "1"
 			(uuid "dcbbb44e-75ab-4f42-8753-fc9e58c2eb07")
 		)
@@ -5586,7 +5692,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/136c38e7-8dc3-459e-908b-78aeb4166bec"
-					(reference "R161")
+					(reference "R1203")
 					(unit 1)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")
@@ -5628,7 +5734,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 490.22 398.78 0)
 			(hide yes)
 			(show_name no)
@@ -5722,7 +5828,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 490.22 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -5910,7 +6016,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 1076.96 447.04 0)
 			(hide yes)
 			(show_name no)
@@ -6194,7 +6300,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 99.06 495.3 0)
 			(hide yes)
 			(show_name no)
@@ -6288,7 +6394,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 490.22 495.3 0)
 			(hide yes)
 			(show_name no)
@@ -6382,7 +6488,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 685.8 543.56 0)
 			(hide yes)
 			(show_name no)
@@ -6476,7 +6582,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 294.64 254 0)
 			(hide yes)
 			(show_name no)
@@ -6570,7 +6676,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 1076.96 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -6759,7 +6865,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 685.8 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -6853,7 +6959,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 881.38 447.04 0)
 			(hide yes)
 			(show_name no)
@@ -6947,7 +7053,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 490.22 543.56 0)
 			(hide yes)
 			(show_name no)
@@ -7021,7 +7127,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "68d0f38a-e8f0-4d03-886b-84bc598585f5")
-		(property "Reference" "R126"
+		(property "Reference" "R1110"
 			(at 99.06 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7041,7 +7147,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 99.06 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -7093,7 +7199,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/136c38e7-8dc3-459e-908b-78aeb4166bec"
-					(reference "R126")
+					(reference "R1110")
 					(unit 1)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")
@@ -7419,7 +7525,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 99.06 350.52 0)
 			(hide yes)
 			(show_name no)
@@ -7513,7 +7619,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 99.06 447.04 0)
 			(hide yes)
 			(show_name no)
@@ -7607,7 +7713,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 1076.96 302.26 0)
 			(hide yes)
 			(show_name no)
@@ -7889,7 +7995,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 294.64 543.56 0)
 			(hide yes)
 			(show_name no)
@@ -7983,7 +8089,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 99.06 543.56 0)
 			(hide yes)
 			(show_name no)
@@ -8265,7 +8371,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 881.38 543.56 0)
 			(hide yes)
 			(show_name no)
@@ -8330,7 +8436,7 @@
 	)
 	(symbol
 		(lib_id "Cluster_Rev05:R_191d48c597db60")
-		(at 685.8 350.52 0)
+		(at 685.8 350.52 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8339,7 +8445,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a3cc17dd-75bd-4187-b076-49e645ab8d5f")
-		(property "Reference" "R159"
+		(property "Reference" "R1201"
 			(at 685.8 344.17 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8359,7 +8465,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Rockchip_H1R0:R0201"
 			(at 685.8 350.52 0)
 			(hide yes)
 			(show_name no)
@@ -8391,17 +8497,7 @@
 				)
 			)
 		)
-		(property "Source" "RK3588 core-board IPC/BOM R84"
-			(at 685.8 350.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
+		
 		(pin "1"
 			(uuid "ee9c8f6e-c9cc-4e33-bf72-c5a11bea40ad")
 		)
@@ -8411,7 +8507,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/136c38e7-8dc3-459e-908b-78aeb4166bec"
-					(reference "R159")
+					(reference "R1201")
 					(unit 1)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")
@@ -8642,7 +8738,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 490.22 447.04 0)
 			(hide yes)
 			(show_name no)
@@ -8925,7 +9021,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 1076.96 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -8990,7 +9086,7 @@
 	)
 	(symbol
 		(lib_id "Cluster_Rev05:R_191d48c597db60")
-		(at 881.38 350.52 0)
+		(at 881.38 350.52 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8999,7 +9095,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b9ba0357-3fc0-4c3a-aabd-2b9e33166e69")
-		(property "Reference" "R160"
+		(property "Reference" "R1202"
 			(at 881.38 344.17 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9019,7 +9115,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Rockchip_H1R0:R0201"
 			(at 881.38 350.52 0)
 			(hide yes)
 			(show_name no)
@@ -9051,17 +9147,7 @@
 				)
 			)
 		)
-		(property "Source" "RK3588 core-board IPC/BOM R85"
-			(at 881.38 350.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
+		
 		(pin "1"
 			(uuid "d8ccafc2-eda1-46e7-81ea-820228a3c633")
 		)
@@ -9071,7 +9157,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/136c38e7-8dc3-459e-908b-78aeb4166bec"
-					(reference "R160")
+					(reference "R1202")
 					(unit 1)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")
@@ -9397,7 +9483,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 294.64 447.04 0)
 			(hide yes)
 			(show_name no)
@@ -9586,7 +9672,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 490.22 254 0)
 			(hide yes)
 			(show_name no)
@@ -9746,7 +9832,7 @@
 	)
 	(symbol
 		(lib_id "Cluster_Rev05:R_191d48c597db60")
-		(at 99.06 398.78 0)
+		(at 99.06 398.78 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9755,7 +9841,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e886d0a6-801a-405b-860d-90a16019ee6c")
-		(property "Reference" "R162"
+		(property "Reference" "R1200"
 			(at 99.06 392.43 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9775,7 +9861,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Rockchip_H1R0:R0201"
 			(at 99.06 398.78 0)
 			(hide yes)
 			(show_name no)
@@ -9807,17 +9893,7 @@
 				)
 			)
 		)
-		(property "Source" "RK3588 core-board IPC/BOM R88"
-			(at 99.06 398.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
+		
 		(pin "1"
 			(uuid "fc95968d-6d00-4081-9e5b-7cbe8b1df8c2")
 		)
@@ -9827,7 +9903,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/136c38e7-8dc3-459e-908b-78aeb4166bec"
-					(reference "R162")
+					(reference "R1200")
 					(unit 1)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")
@@ -9869,7 +9945,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 685.8 398.78 0)
 			(hide yes)
 			(show_name no)
@@ -9963,7 +10039,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 294.64 495.3 0)
 			(hide yes)
 			(show_name no)
@@ -10151,7 +10227,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 490.22 350.52 0)
 			(hide yes)
 			(show_name no)
@@ -10245,7 +10321,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 881.38 398.78 0)
 			(hide yes)
 			(show_name no)
@@ -10339,7 +10415,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 881.38 495.3 0)
 			(hide yes)
 			(show_name no)
@@ -10433,7 +10509,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 881.38 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -10495,5 +10571,339 @@
 				)
 			)
 		)
+	)
+
+(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 294.64 591.82 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ffc9f681-7102-4151-86ea-2e30742b3566")
+		(property "Reference" "R1204"
+			(at 294.64 585.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "0R"
+			(at 294.64 588.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 294.64 591.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 294.64 591.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 294.64 591.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		
+		(pin "1"
+			(uuid "da001861-7b17-4e87-9f91-d9a53eb9625a")
+		)
+		(pin "2"
+			(uuid "a6fbb97d-9a81-48da-ab29-0858e8b3ae3a")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/136c38e7-8dc3-459e-908b-78aeb4166bec"
+					(reference "R1204")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(in_bom yes)
+						(in_pos_files yes)
+					)
+				)
+			)
+		)
+	)
+(wire
+		(pts
+			(xy 288.29 591.82) (xy 283.21 591.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62a4ce2d-ae37-4fe5-9f01-011fe43905df")
+	)
+(wire
+		(pts
+			(xy 300.99 591.82) (xy 306.07 591.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e71d6cfa-f354-49f3-947f-33bf2397fee4")
+	)
+(global_label "VDDQ_DDR_CK_S0"
+		(shape passive)
+		(at 283.21 591.82 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "958e481d-2f45-4858-a1e6-a6204977df35")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 283.21 590.00 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+(global_label "VDDQ_DDR_S0"
+		(shape passive)
+		(at 306.07 591.82 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "b43fbed7-a17d-4ee5-8218-61461f3e4d0a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 306.07 590.00 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+(symbol
+		(lib_id "Cluster_Rev05:R_191d48c597db60")
+		(at 490.22 591.82 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "73cb9d62-df4c-4eb0-85b6-1397b063edce")
+		(property "Reference" "R1205"
+			(at 490.22 585.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.98 0.98)
+				)
+			)
+		)
+		(property "Value" "0R"
+			(at 490.22 588.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.88 0.88)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 490.22 591.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 490.22 591.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 490.22 591.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		
+		(pin "1"
+			(uuid "39a6ab57-b151-497a-ba0a-920679719fc6")
+		)
+		(pin "2"
+			(uuid "68c759f1-67db-40e1-a3a6-97c3fe6021be")
+		)
+		(instances
+			(project "FlexPassport"
+				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/136c38e7-8dc3-459e-908b-78aeb4166bec"
+					(reference "R1205")
+					(unit 1)
+					(variant
+						(name "CLEAN_REVIEW_ONLY")
+						(in_bom yes)
+						(in_pos_files yes)
+					)
+				)
+			)
+		)
+	)
+(wire
+		(pts
+			(xy 483.87 591.82) (xy 478.79 591.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0950f2ee-55d8-4683-87c2-c15956d19b40")
+	)
+(wire
+		(pts
+			(xy 496.57 591.82) (xy 501.65 591.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5d90029-b532-4f82-960e-f945be3e7682")
+	)
+(global_label "VDDQ_DDR_CKE_S3"
+		(shape passive)
+		(at 478.79 591.82 180)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify right)
+		)
+		(uuid "342642d8-2350-4372-97df-19e3b6f0612c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 478.79 590.00 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+(global_label "VDD2_DDR_S3"
+		(shape passive)
+		(at 501.65 591.82 0)
+		(effects
+			(font
+				(size 0.78 0.78)
+			)
+			(justify left)
+		)
+		(uuid "d3fbb072-9da0-433e-bf1d-404651bc8de9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 501.65 590.00 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+
+(symbol (lib_id "power:PWR_FLAG") (at 278.13 591.82 0) (unit 1)
+	(exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (uuid "f1c50df7-3a57-457b-a4e7-c49f45702365")
+	(property "Reference" "#FLG9001" (at 280.67 589.28 0) (effects (font (size 1 1))))
+	(property "Value" "PWR_FLAG" (at 280.67 594.36 0) (effects (font (size 0.88 0.88))))
+	(property "Footprint" "" (at 278.13 591.82 0) (effects (font (size 1 1)) (hide yes)))
+	(property "Datasheet" "" (at 278.13 591.82 0) (effects (font (size 1 1)) (hide yes)))
+		(pin "1" (uuid "7dec9cc7-3c4a-4b75-82a7-6a26890cb63f"))
+	(instances (project "FlexPassport" (path "/e4ed5510-287c-4930-9e70-87d573880ea2/136c38e7-8dc3-459e-908b-78aeb4166bec" (reference "#FLG9001") (unit 1)))) )
+(symbol (lib_id "power:PWR_FLAG") (at 473.71 591.82 0) (unit 1)
+	(exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (uuid "c3c946cc-7e9e-43d6-a8f6-3848526e7d37")
+	(property "Reference" "#FLG9002" (at 476.25 589.28 0) (effects (font (size 1 1))))
+	(property "Value" "PWR_FLAG" (at 476.25 594.36 0) (effects (font (size 0.88 0.88))))
+	(property "Footprint" "" (at 473.71 591.82 0) (effects (font (size 1 1)) (hide yes)))
+	(property "Datasheet" "" (at 473.71 591.82 0) (effects (font (size 1 1)) (hide yes)))
+		(pin "1" (uuid "c05d6489-fcab-42df-bb6a-6da165fcaab0"))
+	(instances (project "FlexPassport" (path "/e4ed5510-287c-4930-9e70-87d573880ea2/136c38e7-8dc3-459e-908b-78aeb4166bec" (reference "#FLG9002") (unit 1)))) )
+(wire
+		(pts
+			(xy 278.13 591.82) (xy 283.21 591.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "841afb50-795c-4199-8760-e75da38ad842")
+	)
+(wire
+		(pts
+			(xy 473.71 591.82) (xy 478.79 591.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "211f3a66-4d51-4e7f-8ada-1867e8a2714b")
 	)
 )

@@ -20097,6 +20097,122 @@
 			)
 			(embedded_fonts no)
 		)
+	
+		(symbol "power:PWR_FLAG"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#FLG"
+			(at 0 1.905 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 0 3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "flag power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_0"
+			(pin power_out line
+				(at 0 0 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_1"
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 	)
 	(text "03_RK3588_Core devices 1"
 		(exclude_from_sim no)
@@ -30897,7 +31013,7 @@
 			)
 		)
 	)
-	(global_label "RK_VDDQ_DDR"
+	(global_label "VDDQ_DDR_S0"
 		(shape passive)
 		(at 388.62 57.15 180)
 		(effects
@@ -32024,7 +32140,7 @@
 			)
 		)
 	)
-	(global_label "RK_VDDQ_DDR"
+	(global_label "VDDQ_DDR_CK_S0"
 		(shape passive)
 		(at 388.62 54.61 180)
 		(effects
@@ -33158,7 +33274,7 @@
 			)
 		)
 	)
-	(global_label "RK_VDDQ_DDR"
+	(global_label "VDDQ_DDR_S0"
 		(shape passive)
 		(at 95.25 147.32 180)
 		(effects
@@ -34757,7 +34873,7 @@
 			)
 		)
 	)
-	(global_label "RK_VDDQ_DDR"
+	(global_label "VDDQ_DDR_S0"
 		(shape passive)
 		(at 95.25 152.4 180)
 		(effects
@@ -37832,7 +37948,7 @@
 			)
 		)
 	)
-	(global_label "RK_VDDQ_DDR"
+	(global_label "VDDQ_DDR_S0"
 		(shape passive)
 		(at 388.62 67.31 180)
 		(effects
@@ -38119,7 +38235,7 @@
 			)
 		)
 	)
-	(global_label "RK_VDDQ_DDR"
+	(global_label "VDDQ_DDR_S0"
 		(shape passive)
 		(at 388.62 64.77 180)
 		(effects
@@ -40352,7 +40468,7 @@
 			)
 		)
 	)
-	(global_label "RK_VDDQ_DDR"
+	(global_label "VDDQ_DDR_CK_S0"
 		(shape passive)
 		(at 95.25 144.78 180)
 		(effects
@@ -41878,7 +41994,7 @@
 			)
 		)
 	)
-	(global_label "RK_VDD2_DDR_S3"
+	(global_label "VDDQ_DDR_CKE_S3"
 		(shape passive)
 		(at 201.93 92.71 0)
 		(effects
@@ -44226,7 +44342,7 @@
 			)
 		)
 	)
-	(global_label "RK_VDDQ_DDR"
+	(global_label "VDDQ_DDR_S0"
 		(shape passive)
 		(at 95.25 157.48 180)
 		(effects
@@ -45955,7 +46071,7 @@
 			)
 		)
 	)
-	(global_label "RK_VDDQ_DDR"
+	(global_label "VDDQ_DDR_S0"
 		(shape passive)
 		(at 95.25 149.86 180)
 		(effects
@@ -46289,7 +46405,7 @@
 			)
 		)
 	)
-	(global_label "RK_VDDQ_DDR"
+	(global_label "VDDQ_DDR_S0"
 		(shape passive)
 		(at 388.62 62.23 180)
 		(effects
@@ -47087,7 +47203,7 @@
 			)
 		)
 	)
-	(global_label "RK_1V8_PMU_DDR_S3"
+	(global_label "RK_VCC_1V8_S3"
 		(shape passive)
 		(at 681.99 152.4 180)
 		(effects
@@ -47512,7 +47628,7 @@
 			)
 		)
 	)
-	(global_label "RK_VDD2_DDR_S3"
+	(global_label "VDDQ_DDR_CKE_S3"
 		(shape passive)
 		(at 95.25 142.24 180)
 		(effects
@@ -47956,7 +48072,7 @@
 			)
 		)
 	)
-	(global_label "RK_VDDQ_DDR"
+	(global_label "VDDQ_DDR_S0"
 		(shape passive)
 		(at 388.62 59.69 180)
 		(effects
@@ -48401,7 +48517,7 @@
 		)
 	)
 	
-	(global_label "RK_VDDQ_DDR"
+	(global_label "VDDQ_DDR_S0"
 		(shape passive)
 		(at 201.93 144.78 0)
 		(effects
@@ -49231,7 +49347,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "010de362-9b84-4503-8443-eda4b4b5c9d2")
-		(property "Reference" "U28"
+		(property "Reference" "U1000"
 			(at 441.96 574.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52561,7 +52677,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/bf533520-2bf1-446f-a039-e659a25f54ba"
-					(reference "U28")
+					(reference "U1000")
 					(unit 26)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")
@@ -52583,7 +52699,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1694e983-9aeb-44a1-b9c1-5ba9dce2739a")
-		(property "Reference" "U28"
+		(property "Reference" "U1000"
 			(at 735.33 311.15 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -55913,7 +56029,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/bf533520-2bf1-446f-a039-e659a25f54ba"
-					(reference "U28")
+					(reference "U1000")
 					(unit 15)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")
@@ -55935,7 +56051,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1f334e90-0079-4bd7-a3e3-01dc48e28377")
-		(property "Reference" "U28"
+		(property "Reference" "U1000"
 			(at 148.59 574.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -59265,7 +59381,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/bf533520-2bf1-446f-a039-e659a25f54ba"
-					(reference "U28")
+					(reference "U1000")
 					(unit 25)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")
@@ -59287,7 +59403,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "38e66f2e-60ac-4bba-adf6-fc057993d6a8")
-		(property "Reference" "U28"
+		(property "Reference" "U1000"
 			(at 441.96 311.15 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -62617,7 +62733,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/bf533520-2bf1-446f-a039-e659a25f54ba"
-					(reference "U28")
+					(reference "U1000")
 					(unit 14)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")
@@ -62639,7 +62755,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3d2d004c-fa45-4f1e-b29c-afaee10e03cb")
-		(property "Reference" "U28"
+		(property "Reference" "U1000"
 			(at 148.59 749.3 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -65969,7 +66085,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/bf533520-2bf1-446f-a039-e659a25f54ba"
-					(reference "U28")
+					(reference "U1000")
 					(unit 33)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")
@@ -65991,7 +66107,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3e9a0c05-25b3-4a69-9362-fda105fc5982")
-		(property "Reference" "U28"
+		(property "Reference" "U1000"
 			(at 441.96 398.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -69321,7 +69437,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/bf533520-2bf1-446f-a039-e659a25f54ba"
-					(reference "U28")
+					(reference "U1000")
 					(unit 18)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")
@@ -69343,7 +69459,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4131a1d3-240d-4f1b-8f3e-4d1d7a4f9651")
-		(property "Reference" "U28"
+		(property "Reference" "U1000"
 			(at 1028.7 398.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -72673,7 +72789,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/bf533520-2bf1-446f-a039-e659a25f54ba"
-					(reference "U28")
+					(reference "U1000")
 					(unit 20)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")
@@ -72695,7 +72811,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "488ec1f4-7a0f-469c-8e76-bcb44ce08e65")
-		(property "Reference" "U28"
+		(property "Reference" "U1000"
 			(at 148.59 661.67 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -76025,7 +76141,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/bf533520-2bf1-446f-a039-e659a25f54ba"
-					(reference "U28")
+					(reference "U1000")
 					(unit 29)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")
@@ -76047,7 +76163,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4eb51168-1282-4f3f-a7f1-861c1caff23d")
-		(property "Reference" "U28"
+		(property "Reference" "U1000"
 			(at 1028.7 311.15 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -79377,7 +79493,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/bf533520-2bf1-446f-a039-e659a25f54ba"
-					(reference "U28")
+					(reference "U1000")
 					(unit 16)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")
@@ -79399,7 +79515,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "529bc522-99b2-4cdc-b6f6-459787057afe")
-		(property "Reference" "U28"
+		(property "Reference" "U1000"
 			(at 735.33 574.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -82729,7 +82845,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/bf533520-2bf1-446f-a039-e659a25f54ba"
-					(reference "U28")
+					(reference "U1000")
 					(unit 27)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")
@@ -82751,7 +82867,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "54681f5a-68df-4252-9a25-ed163e753ea0")
-		(property "Reference" "U28"
+		(property "Reference" "U1000"
 			(at 1028.7 223.52 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -86081,7 +86197,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/bf533520-2bf1-446f-a039-e659a25f54ba"
-					(reference "U28")
+					(reference "U1000")
 					(unit 12)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")
@@ -86103,7 +86219,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5506dbbf-c96b-4d3a-981d-96c1b13b90cb")
-		(property "Reference" "U28"
+		(property "Reference" "U1000"
 			(at 148.59 486.41 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -89433,7 +89549,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/bf533520-2bf1-446f-a039-e659a25f54ba"
-					(reference "U28")
+					(reference "U1000")
 					(unit 21)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")
@@ -89455,7 +89571,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "594825c2-5df2-446f-9c7d-f462188df6e1")
-		(property "Reference" "U28"
+		(property "Reference" "U1000"
 			(at 1028.7 661.67 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -92785,7 +92901,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/bf533520-2bf1-446f-a039-e659a25f54ba"
-					(reference "U28")
+					(reference "U1000")
 					(unit 32)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")
@@ -92807,7 +92923,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "60763be6-9a83-4d99-b1db-04fb42f6352c")
-		(property "Reference" "U28"
+		(property "Reference" "U1000"
 			(at 735.33 661.67 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -96137,7 +96253,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/bf533520-2bf1-446f-a039-e659a25f54ba"
-					(reference "U28")
+					(reference "U1000")
 					(unit 31)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")
@@ -96159,7 +96275,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6f2ff320-a7df-45eb-9f16-595cec65ee67")
-		(property "Reference" "U28"
+		(property "Reference" "U1000"
 			(at 441.96 486.41 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -99489,7 +99605,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/bf533520-2bf1-446f-a039-e659a25f54ba"
-					(reference "U28")
+					(reference "U1000")
 					(unit 22)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")
@@ -99511,7 +99627,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7148b9e5-d0db-4560-aea3-dabaf15d65e0")
-		(property "Reference" "U28"
+		(property "Reference" "U1000"
 			(at 735.33 486.41 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -102841,7 +102957,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/bf533520-2bf1-446f-a039-e659a25f54ba"
-					(reference "U28")
+					(reference "U1000")
 					(unit 23)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")
@@ -102863,7 +102979,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "792e76a7-e70c-4784-bf36-46847d17f425")
-		(property "Reference" "U28"
+		(property "Reference" "U1000"
 			(at 735.33 223.52 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -106193,7 +106309,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/bf533520-2bf1-446f-a039-e659a25f54ba"
-					(reference "U28")
+					(reference "U1000")
 					(unit 11)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")
@@ -106215,7 +106331,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7c49d9d2-bb51-4a40-9252-0d7d1e452268")
-		(property "Reference" "U28"
+		(property "Reference" "U1000"
 			(at 735.33 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -109545,7 +109661,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/bf533520-2bf1-446f-a039-e659a25f54ba"
-					(reference "U28")
+					(reference "U1000")
 					(unit 3)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")
@@ -109567,7 +109683,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8ac8ca3f-fa0f-4d31-adb0-0a547d95dae5")
-		(property "Reference" "U28"
+		(property "Reference" "U1000"
 			(at 441.96 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -112897,7 +113013,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/bf533520-2bf1-446f-a039-e659a25f54ba"
-					(reference "U28")
+					(reference "U1000")
 					(unit 2)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")
@@ -112919,7 +113035,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "97535048-1097-41a1-ac6d-52451ce6169c")
-		(property "Reference" "U28"
+		(property "Reference" "U1000"
 			(at 148.59 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -116249,7 +116365,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/bf533520-2bf1-446f-a039-e659a25f54ba"
-					(reference "U28")
+					(reference "U1000")
 					(unit 1)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")
@@ -116271,7 +116387,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a6743909-2575-47f8-b85c-eb7ca2c211b4")
-		(property "Reference" "U28"
+		(property "Reference" "U1000"
 			(at 735.33 398.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -119601,7 +119717,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/bf533520-2bf1-446f-a039-e659a25f54ba"
-					(reference "U28")
+					(reference "U1000")
 					(unit 19)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")
@@ -119623,7 +119739,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a9a01810-446a-41fa-8860-eaa7c4df1361")
-		(property "Reference" "U28"
+		(property "Reference" "U1000"
 			(at 441.96 749.3 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -122953,7 +123069,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/bf533520-2bf1-446f-a039-e659a25f54ba"
-					(reference "U28")
+					(reference "U1000")
 					(unit 34)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")
@@ -122975,7 +123091,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b0d3440f-895e-4d48-be86-e4c10a0434d2")
-		(property "Reference" "U28"
+		(property "Reference" "U1000"
 			(at 1028.7 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -126305,7 +126421,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/bf533520-2bf1-446f-a039-e659a25f54ba"
-					(reference "U28")
+					(reference "U1000")
 					(unit 4)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")
@@ -126327,7 +126443,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b9f5cf0a-b0c6-4c12-ba6e-bccd8d2c98df")
-		(property "Reference" "U28"
+		(property "Reference" "U1000"
 			(at 148.59 311.15 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -129657,7 +129773,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/bf533520-2bf1-446f-a039-e659a25f54ba"
-					(reference "U28")
+					(reference "U1000")
 					(unit 13)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")
@@ -129679,7 +129795,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c3b862fe-f615-4f1a-ad41-8c578e62d660")
-		(property "Reference" "U28"
+		(property "Reference" "U1000"
 			(at 1028.7 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -133009,7 +133125,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/bf533520-2bf1-446f-a039-e659a25f54ba"
-					(reference "U28")
+					(reference "U1000")
 					(unit 8)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")
@@ -133031,7 +133147,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c691cdaf-11a5-4c78-b1a7-831f12407d29")
-		(property "Reference" "U28"
+		(property "Reference" "U1000"
 			(at 148.59 398.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -136361,7 +136477,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/bf533520-2bf1-446f-a039-e659a25f54ba"
-					(reference "U28")
+					(reference "U1000")
 					(unit 17)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")
@@ -136383,7 +136499,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c7543179-b96c-4741-8e3c-82003d8a3552")
-		(property "Reference" "U28"
+		(property "Reference" "U1000"
 			(at 441.96 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -139713,7 +139829,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/bf533520-2bf1-446f-a039-e659a25f54ba"
-					(reference "U28")
+					(reference "U1000")
 					(unit 6)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")
@@ -139735,7 +139851,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c97204a9-3006-4e6d-bc26-2b3a4f0d3943")
-		(property "Reference" "U28"
+		(property "Reference" "U1000"
 			(at 1028.7 574.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -143065,7 +143181,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/bf533520-2bf1-446f-a039-e659a25f54ba"
-					(reference "U28")
+					(reference "U1000")
 					(unit 28)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")
@@ -143087,7 +143203,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ca27ce6d-f88e-4319-b464-1835f61ac425")
-		(property "Reference" "U28"
+		(property "Reference" "U1000"
 			(at 1028.7 486.41 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -146417,7 +146533,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/bf533520-2bf1-446f-a039-e659a25f54ba"
-					(reference "U28")
+					(reference "U1000")
 					(unit 24)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")
@@ -146439,7 +146555,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e6dc6103-057d-4321-891b-1dc8441f5546")
-		(property "Reference" "U28"
+		(property "Reference" "U1000"
 			(at 735.33 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -149769,7 +149885,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/bf533520-2bf1-446f-a039-e659a25f54ba"
-					(reference "U28")
+					(reference "U1000")
 					(unit 7)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")
@@ -149791,7 +149907,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ed2cc6da-9a2b-48d9-86f7-286b91784c81")
-		(property "Reference" "U28"
+		(property "Reference" "U1000"
 			(at 148.59 135.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -153121,7 +153237,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/bf533520-2bf1-446f-a039-e659a25f54ba"
-					(reference "U28")
+					(reference "U1000")
 					(unit 5)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")
@@ -153143,7 +153259,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f44cc984-8890-4f60-b5f2-934acf955938")
-		(property "Reference" "U28"
+		(property "Reference" "U1000"
 			(at 148.59 223.52 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -156473,7 +156589,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/bf533520-2bf1-446f-a039-e659a25f54ba"
-					(reference "U28")
+					(reference "U1000")
 					(unit 9)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")
@@ -156495,7 +156611,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f6faba6f-105b-439b-bd82-cfe7bd524b89")
-		(property "Reference" "U28"
+		(property "Reference" "U1000"
 			(at 441.96 223.52 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -159825,7 +159941,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/bf533520-2bf1-446f-a039-e659a25f54ba"
-					(reference "U28")
+					(reference "U1000")
 					(unit 10)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")
@@ -159847,7 +159963,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fedf90c1-ee69-407e-b317-f8c4e6171e35")
-		(property "Reference" "U28"
+		(property "Reference" "U1000"
 			(at 441.96 661.67 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -163177,7 +163293,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/bf533520-2bf1-446f-a039-e659a25f54ba"
-					(reference "U28")
+					(reference "U1000")
 					(unit 30)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")
@@ -163507,4 +163623,13 @@
     (no_connect (at 788.67 255.27) (uuid "b8f94b70-43dd-45df-85c1-a6a2a7000002"))
     (no_connect (at 788.67 260.35) (uuid "b8f94b70-43dd-45df-85c1-a6a2a7000003"))
     (no_connect (at 788.67 262.89) (uuid "b8f94b70-43dd-45df-85c1-a6a2a7000004"))
+
+	(symbol (lib_id "power:PWR_FLAG") (at 681.99 152.40 0) (unit 1)
+	(exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (uuid "096170c2-82e9-49b1-ae78-4090c6349217")
+	(property "Reference" "#FLG9003" (at 684.53 149.86 0) (effects (font (size 1 1))))
+	(property "Value" "PWR_FLAG" (at 684.53 154.94 0) (effects (font (size 0.88 0.88))))
+	(property "Footprint" "" (at 681.99 152.40 0) (effects (font (size 1 1)) (hide yes)))
+	(property "Datasheet" "" (at 681.99 152.40 0) (effects (font (size 1 1)) (hide yes)))
+		(pin "1" (uuid "7dec9cc7-3c4a-4b75-82a7-6a26890cb63f"))
+	(instances (project "FlexPassport" (path "/e4ed5510-287c-4930-9e70-87d573880ea2/bf533520-2bf1-446f-a039-e659a25f54ba" (reference "#FLG9003") (unit 1)))) )
 )

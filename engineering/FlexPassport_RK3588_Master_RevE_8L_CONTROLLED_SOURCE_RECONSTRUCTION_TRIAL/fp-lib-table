@@ -66,4 +66,6 @@
 (lib (name "Rev16_Taoglas") (type "KiCad") (uri "${KIPRJMOD}/Rev16_Taoglas.pretty") (options "") (descr "Taoglas manufacturer-drawing based footprints"))
 (lib (name "Rev17_M2_Sockets") (type "KiCad") (uri "${KIPRJMOD}/Rev17_M2_Sockets.pretty") (options "") (descr "Amphenol M.2 E/M key footprints based on manufacturer drawing"))
 (lib (name "TPS55288QWRPMRQ1") (type "KiCad") (uri "${KIPRJMOD}/TPS55288QWRPMRQ1.pretty") (options "") (descr "TI TPS55288-Q1 26-pin VQFN-HR footprint"))	(lib (name "FlexPassport_MOSFET") (type "KiCad") (uri "${KIPRJMOD}/FlexPassport_MOSFET.pretty") (options "") (descr "FlexPassport power MOSFET footprints"))
+
+(lib (name "Rockchip_H1R0") (type "KiCad") (uri "${KIPRJMOD}/derived/Rockchip_H1R0.pretty") (options "") (descr "Exact pad geometry extracted from Rockchip RK3588 H1R0 V1.0 2021-12-30 reference PCB; geometry unmodified"))
 )

@@ -1,0 +1,621 @@
+{
+  "status": "SUCCESS",
+  "reason": "35 latest-schematic components are distinct UUID identities from the Rockchip standard-reference components; references moved into unused extension namespace to eliminate collisions.",
+  "mappings": [
+    [
+      "C1003",
+      "C5001"
+    ],
+    [
+      "C1010",
+      "C5002"
+    ],
+    [
+      "C1014",
+      "C5003"
+    ],
+    [
+      "C1019",
+      "C5004"
+    ],
+    [
+      "C1046",
+      "C5005"
+    ],
+    [
+      "C1047",
+      "C5006"
+    ],
+    [
+      "C1048",
+      "C5007"
+    ],
+    [
+      "C1049",
+      "C5008"
+    ],
+    [
+      "C1050",
+      "C5009"
+    ],
+    [
+      "C1051",
+      "C5010"
+    ],
+    [
+      "C1052",
+      "C5011"
+    ],
+    [
+      "C1070",
+      "C5012"
+    ],
+    [
+      "C1071",
+      "C5013"
+    ],
+    [
+      "C1082",
+      "C5014"
+    ],
+    [
+      "C1201",
+      "C5015"
+    ],
+    [
+      "C1202",
+      "C5016"
+    ],
+    [
+      "C1301",
+      "C5017"
+    ],
+    [
+      "C1302",
+      "C5018"
+    ],
+    [
+      "C1601",
+      "C5019"
+    ],
+    [
+      "C1602",
+      "C5020"
+    ],
+    [
+      "C1603",
+      "C5021"
+    ],
+    [
+      "C1605",
+      "C5022"
+    ],
+    [
+      "C1608",
+      "C5023"
+    ],
+    [
+      "C1609",
+      "C5024"
+    ],
+    [
+      "C1801",
+      "C5025"
+    ],
+    [
+      "C1802",
+      "C5026"
+    ],
+    [
+      "R1301",
+      "R5007"
+    ],
+    [
+      "R1302",
+      "R5008"
+    ],
+    [
+      "R1303",
+      "R5009"
+    ],
+    [
+      "R1304",
+      "R5010"
+    ],
+    [
+      "R1314",
+      "R5011"
+    ],
+    [
+      "R1315",
+      "R5012"
+    ],
+    [
+      "R1316",
+      "R5013"
+    ],
+    [
+      "R1317",
+      "R5014"
+    ],
+    [
+      "R1318",
+      "R5015"
+    ]
+  ],
+  "symbol_instances_updated": 35,
+  "schematic_files_modified": [
+    "019_04_RK_Reference_Power_passives_1.kicad_sch",
+    "073_13_RK_DSI_passives_1.kicad_sch",
+    "077_15_RK_CSI_DPHY_passives_1.kicad_sch",
+    "091_RK_GPIO_Debug_passives_1.kicad_sch",
+    "132_Slim_Pi_Interfaces.kicad_sch",
+    "133_Slim_Boot_WLAN_Closure.kicad_sch",
+    "134_Slim_Native_Gigabit_Ethernet.kicad_sch",
+    "136_Slim_RS485_CANFD.kicad_sch",
+    "142_Slim_Reduced_Service_Clock.kicad_sch",
+    "143_Slim_SATA0_External_SSD.kicad_sch",
+    "145_Slim_USB3_TypeA_Fixed_Host.kicad_sch"
+  ],
+  "backup_directory": "E:\\PCB_DESIGN\\FlexPassport_GitHub_RevD_PUBLISH\\engineering\\FlexPassport_RK3588_Master_RevE_8L_CONTROLLED_SOURCE_RECONSTRUCTION_TRIAL\\_evidence\\SCHEMATIC_IDENTITY_COLLISION_RENUMBER_BACKUP_20261211",
+  "pre_file_sha256": {
+    "019_04_RK_Reference_Power_passives_1.kicad_sch": "d8c33f9ef5a9de6f76f38b3bc2c784dc061d4380e1eba06920007bb216310896",
+    "134_Slim_Native_Gigabit_Ethernet.kicad_sch": "2ca11fa9ea7b68aff95645494a42feba0ea24f78c8e80a584a7bdb25b5937e28",
+    "091_RK_GPIO_Debug_passives_1.kicad_sch": "9caf51c2f014ada79406a1230462c50cd0b3d5f2ba45ab5f46056e27a872da4c",
+    "073_13_RK_DSI_passives_1.kicad_sch": "8006ddca09bc8489cf14a84d29a76181a47c5214c3ad6b6e8c58ff94cc3d996c",
+    "077_15_RK_CSI_DPHY_passives_1.kicad_sch": "124f2436b99d7909c60103437c895ad92edaa4394be40fc450f0ef37848a1d4e",
+    "132_Slim_Pi_Interfaces.kicad_sch": "0dbec6e2ea942686abd269f0ed7f745bf543a4701359e813d96e9503f9dfc7a8",
+    "142_Slim_Reduced_Service_Clock.kicad_sch": "70edb056e7f2dd7fdb522be682d0e3f6e12d38022a7817986f38b425e5155e3b",
+    "143_Slim_SATA0_External_SSD.kicad_sch": "3ff4478a46b34e1676f9cbcd29046e918fc05a652a5858fcc7987fa8df61d34e",
+    "145_Slim_USB3_TypeA_Fixed_Host.kicad_sch": "5a1f927ffa806fe8ce7d7b109389cdf834a29e4f7a3ca1fce72ac38e695c3de6",
+    "133_Slim_Boot_WLAN_Closure.kicad_sch": "661fb7526490059ad011f6c2aa55e0a99c00127756e49430b4c4a1e8c1204796",
+    "136_Slim_RS485_CANFD.kicad_sch": "cf37b3297665dd2312321c449e48fdad24f009cd63e08acad42fdc9aa5302bb4"
+  },
+  "post_file_sha256": {
+    "019_04_RK_Reference_Power_passives_1.kicad_sch": "d10f1e868ac1285d9bd3f792899ac12ef735de1e1c360a4bbba450cce273372d",
+    "134_Slim_Native_Gigabit_Ethernet.kicad_sch": "5173cee45ce255f2980edec4a8e9a9a2623ee3d67cb435b3e55565b07e2cea95",
+    "091_RK_GPIO_Debug_passives_1.kicad_sch": "796d6bd32bd971ce4eabc40a9ffe09adeb4575a80456dcc51fc65d92f1f39fba",
+    "073_13_RK_DSI_passives_1.kicad_sch": "5b1d43041a2961a85ee743a1d6cded040a028a664361897d384daac53d85c4c2",
+    "077_15_RK_CSI_DPHY_passives_1.kicad_sch": "f14f2ca634ca9435841397be1a30931f0db9701c821543dbcd4462acd02fdd99",
+    "132_Slim_Pi_Interfaces.kicad_sch": "e518d34f46cf15ff5e0929f98837e03fc90d72d7e3e1c7a32b7b8cf5b51de996",
+    "142_Slim_Reduced_Service_Clock.kicad_sch": "0f491b8be9a3803e8b00406615ccf9ed5fe33392e5b6e5754d795b20b0811365",
+    "143_Slim_SATA0_External_SSD.kicad_sch": "937a9f6371ca7c6f6eb0291eb981f1c1c281d46c8cd2fa30b2e4473d15fd18f4",
+    "145_Slim_USB3_TypeA_Fixed_Host.kicad_sch": "44e6ddd90646c0887a8f79d0534713a179ad9f511f9508760301732e467c0738",
+    "133_Slim_Boot_WLAN_Closure.kicad_sch": "788bf3846bb7e05ab9116a396f2127b7ece2ffb0be1a1d0b0d5b7e9587bfaa41",
+    "136_Slim_RS485_CANFD.kicad_sch": "a5d8116387b5f43e8020f95d198b4de7918cbcf12cdfef417fb46e22f5d68bdd"
+  },
+  "pre_component_count": 1133,
+  "post_component_count": 1133,
+  "duplicate_references": [],
+  "all_mapped_uuids_preserved": true,
+  "all_values_and_footprints_preserved": true,
+  "all_pin_connectivity_preserved_allowing_only_auto_net_label_updates": true,
+  "all_non_target_components_unchanged": true,
+  "erc_return_code": 0,
+  "erc_report": "E:\\PCB_DESIGN\\FlexPassport_GitHub_RevD_PUBLISH\\engineering\\FlexPassport_RK3588_Master_RevE_8L_CONTROLLED_SOURCE_RECONSTRUCTION_TRIAL\\_evidence\\CROSSREF_POST_IDENTITY_COLLISION_RENUMBER_ERC_20261211.json",
+  "live_pcb_sha256_before": "7ae8ecc628f995db7e7e11fdc045936b881f02ed0ba3a7950fcfef77622f925d",
+  "live_pcb_sha256_after": "7ae8ecc628f995db7e7e11fdc045936b881f02ed0ba3a7950fcfef77622f925d",
+  "live_pcb_modified": false,
+  "mapping_details": [
+    {
+      "old_ref": "C1003",
+      "new_ref": "C5001",
+      "uuid": "d9da0815-cdac-4a22-88ec-667609b554ec",
+      "file": "019_04_RK_Reference_Power_passives_1.kicad_sch",
+      "value": "22uF 10V",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "sheetpath": {
+        "names": "/019 04_RK_Reference_Power passives 1/",
+        "tstamps": "/faa89caf-d835-454c-8b3c-acd6fc28fd32/"
+      }
+    },
+    {
+      "old_ref": "C1010",
+      "new_ref": "C5002",
+      "uuid": "4e511795-2112-41d3-a507-87644d562383",
+      "file": "134_Slim_Native_Gigabit_Ethernet.kicad_sch",
+      "value": "100nF CT option HOLD",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "sheetpath": {
+        "names": "/134 Native_Gigabit_Ethernet/",
+        "tstamps": "/8cf4483c-4cea-4a6b-afc4-d781af49bd88/"
+      }
+    },
+    {
+      "old_ref": "C1014",
+      "new_ref": "C5003",
+      "uuid": "2a4fae59-30e4-45e8-95c7-922cbedba909",
+      "file": "134_Slim_Native_Gigabit_Ethernet.kicad_sch",
+      "value": "100nF CT option HOLD",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "sheetpath": {
+        "names": "/134 Native_Gigabit_Ethernet/",
+        "tstamps": "/8cf4483c-4cea-4a6b-afc4-d781af49bd88/"
+      }
+    },
+    {
+      "old_ref": "C1019",
+      "new_ref": "C5004",
+      "uuid": "c9aa020b-6c0a-447b-8ced-6636fbcd9398",
+      "file": "134_Slim_Native_Gigabit_Ethernet.kicad_sch",
+      "value": "1nF 2kV safety-rated HOLD",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "sheetpath": {
+        "names": "/134 Native_Gigabit_Ethernet/",
+        "tstamps": "/8cf4483c-4cea-4a6b-afc4-d781af49bd88/"
+      }
+    },
+    {
+      "old_ref": "C1046",
+      "new_ref": "C5005",
+      "uuid": "3dc03273-7d13-4b2f-9e87-70bab16a2c3e",
+      "file": "091_RK_GPIO_Debug_passives_1.kicad_sch",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "sheetpath": {
+        "names": "/091 RK_GPIO_Debug passives 1/",
+        "tstamps": "/a641f680-6421-4491-85c5-60cf1cf53490/"
+      }
+    },
+    {
+      "old_ref": "C1047",
+      "new_ref": "C5006",
+      "uuid": "793e40ae-0cd5-4911-a165-6ec23fe295af",
+      "file": "091_RK_GPIO_Debug_passives_1.kicad_sch",
+      "value": "4.7uF",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "sheetpath": {
+        "names": "/091 RK_GPIO_Debug passives 1/",
+        "tstamps": "/a641f680-6421-4491-85c5-60cf1cf53490/"
+      }
+    },
+    {
+      "old_ref": "C1048",
+      "new_ref": "C5007",
+      "uuid": "2a133ddd-dc5d-423d-989b-c90b7cccc35e",
+      "file": "091_RK_GPIO_Debug_passives_1.kicad_sch",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "sheetpath": {
+        "names": "/091 RK_GPIO_Debug passives 1/",
+        "tstamps": "/a641f680-6421-4491-85c5-60cf1cf53490/"
+      }
+    },
+    {
+      "old_ref": "C1049",
+      "new_ref": "C5008",
+      "uuid": "803b57e2-5fdd-4ef8-bfdd-5fe785aede37",
+      "file": "091_RK_GPIO_Debug_passives_1.kicad_sch",
+      "value": "4.7uF",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "sheetpath": {
+        "names": "/091 RK_GPIO_Debug passives 1/",
+        "tstamps": "/a641f680-6421-4491-85c5-60cf1cf53490/"
+      }
+    },
+    {
+      "old_ref": "C1050",
+      "new_ref": "C5009",
+      "uuid": "3c9f1fed-84a5-432c-b371-38a158fe60b9",
+      "file": "091_RK_GPIO_Debug_passives_1.kicad_sch",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "sheetpath": {
+        "names": "/091 RK_GPIO_Debug passives 1/",
+        "tstamps": "/a641f680-6421-4491-85c5-60cf1cf53490/"
+      }
+    },
+    {
+      "old_ref": "C1051",
+      "new_ref": "C5010",
+      "uuid": "6ef280d6-8316-41e9-810d-c53cf8d7c097",
+      "file": "091_RK_GPIO_Debug_passives_1.kicad_sch",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "sheetpath": {
+        "names": "/091 RK_GPIO_Debug passives 1/",
+        "tstamps": "/a641f680-6421-4491-85c5-60cf1cf53490/"
+      }
+    },
+    {
+      "old_ref": "C1052",
+      "new_ref": "C5011",
+      "uuid": "9c62861e-1ee4-4273-8986-97808b9f20c9",
+      "file": "091_RK_GPIO_Debug_passives_1.kicad_sch",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "sheetpath": {
+        "names": "/091 RK_GPIO_Debug passives 1/",
+        "tstamps": "/a641f680-6421-4491-85c5-60cf1cf53490/"
+      }
+    },
+    {
+      "old_ref": "C1070",
+      "new_ref": "C5012",
+      "uuid": "ddbf6490-d649-47bc-bcec-078b38a5d8b6",
+      "file": "073_13_RK_DSI_passives_1.kicad_sch",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "sheetpath": {
+        "names": "/073 13_RK_DSI passives 1/",
+        "tstamps": "/819a764d-1c06-4390-b1d7-c16872b7c152/"
+      }
+    },
+    {
+      "old_ref": "C1071",
+      "new_ref": "C5013",
+      "uuid": "147b8873-742b-41e2-8b72-76b9eebd6a7e",
+      "file": "073_13_RK_DSI_passives_1.kicad_sch",
+      "value": "4.7uF",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "sheetpath": {
+        "names": "/073 13_RK_DSI passives 1/",
+        "tstamps": "/819a764d-1c06-4390-b1d7-c16872b7c152/"
+      }
+    },
+    {
+      "old_ref": "C1082",
+      "new_ref": "C5014",
+      "uuid": "e031b42b-b3d0-4ccf-b3e9-7bf234c37b16",
+      "file": "077_15_RK_CSI_DPHY_passives_1.kicad_sch",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "sheetpath": {
+        "names": "/077 15_RK_CSI_DPHY passives 1/",
+        "tstamps": "/64fe9893-50f7-4045-929f-56675f9b58ff/"
+      }
+    },
+    {
+      "old_ref": "C1201",
+      "new_ref": "C5015",
+      "uuid": "f3cdfbf6-ef5a-4894-a4f1-f7e2c9bd5426",
+      "file": "132_Slim_Pi_Interfaces.kicad_sch",
+      "value": "10uF 6.3V X5R",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "sheetpath": {
+        "names": "/132 Slim Pi-style interfaces/",
+        "tstamps": "/46f2d9f5-5883-4ce0-8348-fae57f4e2945/"
+      }
+    },
+    {
+      "old_ref": "C1202",
+      "new_ref": "C5016",
+      "uuid": "ec01d97e-5461-4e8d-8aac-cfb537c1ec2d",
+      "file": "132_Slim_Pi_Interfaces.kicad_sch",
+      "value": "100nF 16V",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "sheetpath": {
+        "names": "/132 Slim Pi-style interfaces/",
+        "tstamps": "/46f2d9f5-5883-4ce0-8348-fae57f4e2945/"
+      }
+    },
+    {
+      "old_ref": "C1301",
+      "new_ref": "C5017",
+      "uuid": "390330ac-61ab-4495-9724-60d12f036c85",
+      "file": "134_Slim_Native_Gigabit_Ethernet.kicad_sch",
+      "value": "1uF",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "sheetpath": {
+        "names": "/134 Native_Gigabit_Ethernet/",
+        "tstamps": "/8cf4483c-4cea-4a6b-afc4-d781af49bd88/"
+      }
+    },
+    {
+      "old_ref": "C1302",
+      "new_ref": "C5018",
+      "uuid": "fbc4ec35-438b-4b2f-8d5a-141772474047",
+      "file": "134_Slim_Native_Gigabit_Ethernet.kicad_sch",
+      "value": "4.7uF",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "sheetpath": {
+        "names": "/134 Native_Gigabit_Ethernet/",
+        "tstamps": "/8cf4483c-4cea-4a6b-afc4-d781af49bd88/"
+      }
+    },
+    {
+      "old_ref": "C1601",
+      "new_ref": "C5019",
+      "uuid": "1e071470-2154-46f7-a851-c5cb35538a53",
+      "file": "142_Slim_Reduced_Service_Clock.kicad_sch",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "sheetpath": {
+        "names": "/142 Reduced_Service_Clock/",
+        "tstamps": "/0170c2ca-f279-4c6c-8bc0-04249775561e/"
+      }
+    },
+    {
+      "old_ref": "C1602",
+      "new_ref": "C5020",
+      "uuid": "f84990c2-7925-48ae-8363-26e0c434df72",
+      "file": "143_Slim_SATA0_External_SSD.kicad_sch",
+      "value": "10nF 10V X5R",
+      "footprint": "Capacitor_SMD:C_0201_0603Metric",
+      "sheetpath": {
+        "names": "/143 SATA0_External_SSD/",
+        "tstamps": "/c194e5f7-eaef-41de-a7ce-90104b3cbaab/"
+      }
+    },
+    {
+      "old_ref": "C1603",
+      "new_ref": "C5021",
+      "uuid": "09481f2e-f842-4ff2-b56c-6433a5b68b49",
+      "file": "143_Slim_SATA0_External_SSD.kicad_sch",
+      "value": "10nF 10V X5R",
+      "footprint": "Capacitor_SMD:C_0201_0603Metric",
+      "sheetpath": {
+        "names": "/143 SATA0_External_SSD/",
+        "tstamps": "/c194e5f7-eaef-41de-a7ce-90104b3cbaab/"
+      }
+    },
+    {
+      "old_ref": "C1605",
+      "new_ref": "C5022",
+      "uuid": "17869a56-4a05-41c5-9777-6691ed3c644f",
+      "file": "143_Slim_SATA0_External_SSD.kicad_sch",
+      "value": "10nF 10V X5R",
+      "footprint": "Capacitor_SMD:C_0201_0603Metric",
+      "sheetpath": {
+        "names": "/143 SATA0_External_SSD/",
+        "tstamps": "/c194e5f7-eaef-41de-a7ce-90104b3cbaab/"
+      }
+    },
+    {
+      "old_ref": "C1608",
+      "new_ref": "C5023",
+      "uuid": "542356d1-c18d-48c5-8f8d-a3f997606ad7",
+      "file": "143_Slim_SATA0_External_SSD.kicad_sch",
+      "value": "1uF 10V",
+      "footprint": "Slim_Rev12_Artwork:C_0603_1608Metric__C1608",
+      "sheetpath": {
+        "names": "/143 SATA0_External_SSD/",
+        "tstamps": "/c194e5f7-eaef-41de-a7ce-90104b3cbaab/"
+      }
+    },
+    {
+      "old_ref": "C1609",
+      "new_ref": "C5024",
+      "uuid": "6323f30d-876d-49a2-90de-c2b1b3f4f7dd",
+      "file": "143_Slim_SATA0_External_SSD.kicad_sch",
+      "value": "10uF 10V",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "sheetpath": {
+        "names": "/143 SATA0_External_SSD/",
+        "tstamps": "/c194e5f7-eaef-41de-a7ce-90104b3cbaab/"
+      }
+    },
+    {
+      "old_ref": "C1801",
+      "new_ref": "C5025",
+      "uuid": "ba32b536-3d67-4232-9e87-24839f1397f4",
+      "file": "145_Slim_USB3_TypeA_Fixed_Host.kicad_sch",
+      "value": "100nF 16V TX AC coupling HOLD",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "sheetpath": {
+        "names": "/145 USB3_TypeA_Fixed_Host/",
+        "tstamps": "/8811e52c-d08b-490f-8530-1f85753e70b0/"
+      }
+    },
+    {
+      "old_ref": "C1802",
+      "new_ref": "C5026",
+      "uuid": "da60cad4-1a44-4645-8afc-3381190868ea",
+      "file": "145_Slim_USB3_TypeA_Fixed_Host.kicad_sch",
+      "value": "100nF 16V TX AC coupling HOLD",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "sheetpath": {
+        "names": "/145 USB3_TypeA_Fixed_Host/",
+        "tstamps": "/8811e52c-d08b-490f-8530-1f85753e70b0/"
+      }
+    },
+    {
+      "old_ref": "R1301",
+      "new_ref": "R5007",
+      "uuid": "cac2a153-f352-4bff-850d-89613c8489d3",
+      "file": "133_Slim_Boot_WLAN_Closure.kicad_sch",
+      "value": "100R power-key qualification HOLD",
+      "footprint": "Rev40_Artwork_Variants:R_0402_1005Metric_Artwork_01",
+      "sheetpath": {
+        "names": "/133 Boot_WLAN_Closure/",
+        "tstamps": "/7001ca68-4557-418e-b371-610d6846194e/"
+      }
+    },
+    {
+      "old_ref": "R1302",
+      "new_ref": "R5008",
+      "uuid": "3735f1e3-23a4-4c30-8a2f-9764d75d4d10",
+      "file": "133_Slim_Boot_WLAN_Closure.kicad_sch",
+      "value": "100R reset qualification HOLD",
+      "footprint": "Rev40_Artwork_Variants:R_0402_1005Metric_Artwork_01",
+      "sheetpath": {
+        "names": "/133 Boot_WLAN_Closure/",
+        "tstamps": "/7001ca68-4557-418e-b371-610d6846194e/"
+      }
+    },
+    {
+      "old_ref": "R1303",
+      "new_ref": "R5009",
+      "uuid": "b9f0f5e1-feb8-466f-981e-3a12a51f2ab0",
+      "file": "134_Slim_Native_Gigabit_Ethernet.kicad_sch",
+      "value": "10k reset release HOLD",
+      "footprint": "Rev40_Artwork_Variants:R_0402_1005Metric_Artwork_01",
+      "sheetpath": {
+        "names": "/134 Native_Gigabit_Ethernet/",
+        "tstamps": "/8cf4483c-4cea-4a6b-afc4-d781af49bd88/"
+      }
+    },
+    {
+      "old_ref": "R1304",
+      "new_ref": "R5010",
+      "uuid": "b763405f-1ead-4b56-9eb2-9dd8666e9f12",
+      "file": "134_Slim_Native_Gigabit_Ethernet.kicad_sch",
+      "value": "4.7k",
+      "footprint": "Rev40_Artwork_Variants:R_0402_1005Metric_Artwork_01",
+      "sheetpath": {
+        "names": "/134 Native_Gigabit_Ethernet/",
+        "tstamps": "/8cf4483c-4cea-4a6b-afc4-d781af49bd88/"
+      }
+    },
+    {
+      "old_ref": "R1314",
+      "new_ref": "R5011",
+      "uuid": "d4a53f1b-4a8c-4848-bb74-0c49fb2f6057",
+      "file": "136_Slim_RS485_CANFD.kicad_sch",
+      "value": "0R qualification HOLD",
+      "footprint": "Rev40_Artwork_Variants:R_0402_1005Metric_Artwork_01",
+      "sheetpath": {
+        "names": "/136 RS485_CANFD/",
+        "tstamps": "/0b319d75-bb51-4ad5-af40-3b88689afdcb/"
+      }
+    },
+    {
+      "old_ref": "R1315",
+      "new_ref": "R5012",
+      "uuid": "a97f804d-3ee0-4cfc-ad05-e3489992bc45",
+      "file": "136_Slim_RS485_CANFD.kicad_sch",
+      "value": "0R qualification HOLD",
+      "footprint": "Rev40_Artwork_Variants:R_0402_1005Metric_Artwork_01",
+      "sheetpath": {
+        "names": "/136 RS485_CANFD/",
+        "tstamps": "/0b319d75-bb51-4ad5-af40-3b88689afdcb/"
+      }
+    },
+    {
+      "old_ref": "R1316",
+      "new_ref": "R5013",
+      "uuid": "a9df3d4e-5242-4f64-9ac4-d49be1956688",
+      "file": "136_Slim_RS485_CANFD.kicad_sch",
+      "value": "10k standby default",
+      "footprint": "Rev40_Artwork_Variants:R_0402_1005Metric_Artwork_01",
+      "sheetpath": {
+        "names": "/136 RS485_CANFD/",
+        "tstamps": "/0b319d75-bb51-4ad5-af40-3b88689afdcb/"
+      }
+    },
+    {
+      "old_ref": "R1317",
+      "new_ref": "R5014",
+      "uuid": "c1fba8d6-bf56-4fa0-92d9-b05f2d033060",
+      "file": "136_Slim_RS485_CANFD.kicad_sch",
+      "value": "0R normal mode option",
+      "footprint": "Rev40_Artwork_Variants:R_0402_1005Metric_Artwork_01",
+      "sheetpath": {
+        "names": "/136 RS485_CANFD/",
+        "tstamps": "/0b319d75-bb51-4ad5-af40-3b88689afdcb/"
+      }
+    },
+    {
+      "old_ref": "R1318",
+      "new_ref": "R5015",
+      "uuid": "b517729e-3332-4e51-9729-27b3c9e817ea",
+      "file": "136_Slim_RS485_CANFD.kicad_sch",
+      "value": "10k recessive default",
+      "footprint": "Rev40_Artwork_Variants:R_0402_1005Metric_Artwork_01",
+      "sheetpath": {
+        "names": "/136 RS485_CANFD/",
+        "tstamps": "/0b319d75-bb51-4ad5-af40-3b88689afdcb/"
+      }
+    }
+  ]
+}

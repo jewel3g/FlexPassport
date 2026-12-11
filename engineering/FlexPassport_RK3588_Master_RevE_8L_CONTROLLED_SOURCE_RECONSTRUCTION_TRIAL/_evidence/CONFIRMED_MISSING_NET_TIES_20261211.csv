@@ -1,0 +1,10 @@
+reference,value,footprint,on_board,in_bom,dnp,pcb_present,status
+NT1,Kelvin tie RK_VDD_CPU_LIT_S0,NetTie:NetTie-2_SMD_Pad0.5mm,yes,no,no,no,CONFIRMED ABSENT ? placement/routing pending
+NT2,Kelvin tie RK_VDD_GPU_S0,NetTie:NetTie-2_SMD_Pad0.5mm,yes,no,no,no,CONFIRMED ABSENT ? placement/routing pending
+NT3,Kelvin tie RK_VDD_LOGIC_S0,NetTie:NetTie-2_SMD_Pad0.5mm,yes,no,no,no,CONFIRMED ABSENT ? placement/routing pending
+NT4,Kelvin tie RK_VDD_VDENC_S0,NetTie:NetTie-2_SMD_Pad0.5mm,yes,no,no,no,CONFIRMED ABSENT ? placement/routing pending
+NT5,Kelvin tie RK_DD_CPU_BIG1_S0,NetTie:NetTie-2_SMD_Pad0.5mm,yes,no,no,no,CONFIRMED ABSENT ? placement/routing pending
+NT6,Kelvin tie RK_VDD_DDR_S0,NetTie:NetTie-2_SMD_Pad0.5mm,yes,no,no,no,CONFIRMED ABSENT ? placement/routing pending
+NT7,Kelvin tie RK_VDD_NPU_S0,NetTie:NetTie-2_SMD_Pad0.5mm,yes,no,no,no,CONFIRMED ABSENT ? placement/routing pending
+NT8,Kelvin tie RK_DD_CPU_BIG0_S0,NetTie:NetTie-2_SMD_Pad0.5mm,yes,no,no,no,CONFIRMED ABSENT ? placement/routing pending
+NT5401,AGND-PGND single-point tie,NetTie:NetTie-2_SMD_Pad0.5mm,yes,yes,not specified,no,CONFIRMED ABSENT ? placement/routing pending

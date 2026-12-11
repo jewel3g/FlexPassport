@@ -2529,7 +2529,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 52.07 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -3093,7 +3093,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 173.99 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -3563,7 +3563,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 113.03 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -3751,7 +3751,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Slim_Rev12_Artwork:R_0402_1005Metric__R4"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 881.38 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -4033,7 +4033,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 490.22 219.71 0)
 			(hide yes)
 			(show_name no)

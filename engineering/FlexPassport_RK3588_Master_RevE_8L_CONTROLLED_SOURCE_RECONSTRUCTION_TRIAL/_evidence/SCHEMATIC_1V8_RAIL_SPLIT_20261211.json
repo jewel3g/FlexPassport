@@ -1,0 +1,26 @@
+{
+  "status": "SUCCESS",
+  "fix": "Separated U1000.V26 EMMCIO_1V8 and U2200.25 VOUT10 from LPDDR PMUIO 1.8V rail; added PWR_FLAG on the new PMIC-fed rail.",
+  "new_net": "RK_VCC_1V8_S3",
+  "new_net_endpoints": [
+    [
+      "U1000",
+      "V26"
+    ],
+    [
+      "U2200",
+      "25"
+    ]
+  ],
+  "old_net_endpoint_count": 50,
+  "component_count": 1133,
+  "erc_return_code": 0,
+  "backup_directory": "E:\\PCB_DESIGN\\FlexPassport_GitHub_RevD_PUBLISH\\engineering\\FlexPassport_RK3588_Master_RevE_8L_CONTROLLED_SOURCE_RECONSTRUCTION_TRIAL\\_evidence\\SCHEMATIC_1V8_RAIL_SPLIT_BACKUP_RETRY1_20261211",
+  "pwr_flag_reference": "#FLG9003",
+  "pcb_modified": false,
+  "pcb_sha256": "7ae8ecc628f995db7e7e11fdc045936b881f02ed0ba3a7950fcfef77622f925d",
+  "schematic_sha256_after": {
+    "020_03_RK3588_Core_devices_1.kicad_sch": "ba315c2b4a7478921ab07a701ca8e6751adb7e0d8826db177839f7429544a570",
+    "018_04_RK_Reference_Power_devices_1.kicad_sch": "9b97f1e824f027fd40de37dde0f7d689c822f7e1e38965d0bc3b42b183eb5af6"
+  }
+}

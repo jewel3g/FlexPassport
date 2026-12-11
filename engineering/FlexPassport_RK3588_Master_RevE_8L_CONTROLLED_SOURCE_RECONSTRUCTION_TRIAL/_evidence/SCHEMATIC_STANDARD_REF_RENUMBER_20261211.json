@@ -1,0 +1,521 @@
+{
+  "status": "SUCCESS",
+  "mappings": [
+    [
+      "C393",
+      "C1007"
+    ],
+    [
+      "C395",
+      "C1057"
+    ],
+    [
+      "C155",
+      "C1065"
+    ],
+    [
+      "C353",
+      "C1111"
+    ],
+    [
+      "C954",
+      "C1611"
+    ],
+    [
+      "C388",
+      "C1810"
+    ],
+    [
+      "C359",
+      "C2259"
+    ],
+    [
+      "C380",
+      "C2262"
+    ],
+    [
+      "C379",
+      "C2269"
+    ],
+    [
+      "C381",
+      "C2271"
+    ],
+    [
+      "R126",
+      "R1110"
+    ],
+    [
+      "R125",
+      "R1116"
+    ],
+    [
+      "R57",
+      "R2212"
+    ],
+    [
+      "R58",
+      "R2302"
+    ],
+    [
+      "R53",
+      "R2303"
+    ],
+    [
+      "U28",
+      "U1000"
+    ],
+    [
+      "U27",
+      "U2200"
+    ],
+    [
+      "U29",
+      "U3800"
+    ],
+    [
+      "U30",
+      "U3801"
+    ]
+  ],
+  "symbol_instances_updated": 66,
+  "schematic_files_modified": [
+    "013_05_RK_Reference_Passives_passives_2.kicad_sch",
+    "015_05_RK_Reference_Passives_passives_4.kicad_sch",
+    "016_05_RK_Reference_Passives_passives_5.kicad_sch",
+    "017_05_RK_Reference_Passives_passives_6.kicad_sch",
+    "018_04_RK_Reference_Power_devices_1.kicad_sch",
+    "020_03_RK3588_Core_devices_1.kicad_sch",
+    "021_06_RK_LPDDR4X_devices_1.kicad_sch",
+    "102_19_RK_PHY_Power_passives_1.kicad_sch"
+  ],
+  "backup_directory": "E:\\PCB_DESIGN\\FlexPassport_GitHub_RevD_PUBLISH\\engineering\\FlexPassport_RK3588_Master_RevE_8L_CONTROLLED_SOURCE_RECONSTRUCTION_TRIAL\\_evidence\\SCHEMATIC_STANDARD_REF_RENUMBER_BACKUP_20261211_RETRY1",
+  "pre_file_sha256": {
+    "015_05_RK_Reference_Passives_passives_4.kicad_sch": "b7d1e704e06f3124d22e8f33234ae1fc9d24ec3cabf3d771ea781f144c617ded",
+    "013_05_RK_Reference_Passives_passives_2.kicad_sch": "71b262fdf73d4366da1e59d6b587f3e992db486ddaf796cd7960d67903cd406b",
+    "102_19_RK_PHY_Power_passives_1.kicad_sch": "1e592ad1e8607ca3f7e19c9b69e277c9143749101b3194da2d59707e63e669c1",
+    "017_05_RK_Reference_Passives_passives_6.kicad_sch": "0a536dd6547034ea6cad03721debb481aa8bcf519587083628888ab255aabca6",
+    "016_05_RK_Reference_Passives_passives_5.kicad_sch": "3865d55a337311a1c029a76499f4f74eeeeb1fdb5d76a8945bc30adf1dc29c89",
+    "020_03_RK3588_Core_devices_1.kicad_sch": "387230c17737dde53fa05503cddc655ccd1740cbd0d68fce6f81300920b5f01b",
+    "018_04_RK_Reference_Power_devices_1.kicad_sch": "bde90782b1e866ffa7d000c014ad6d0141d4c25cc172a811c0e24b81422387fd",
+    "021_06_RK_LPDDR4X_devices_1.kicad_sch": "32494ee6eebb93eaab8a243477562f6554cc5aef57b88961c5f62a4d830820c1"
+  },
+  "post_file_sha256": {
+    "015_05_RK_Reference_Passives_passives_4.kicad_sch": "a0546cf68892c3a1d60b77329804cb0d132d8cb9f0ed5df223d1e406291a3758",
+    "013_05_RK_Reference_Passives_passives_2.kicad_sch": "5aaf433c1b86abeca289f38f3e111d08e3b7999206e2e67d60ea1010bab417d9",
+    "102_19_RK_PHY_Power_passives_1.kicad_sch": "c94764f6f7a1af9c2d4f7c3af45ac5bde4210f90d90a5f031fb12530a7e8fc96",
+    "017_05_RK_Reference_Passives_passives_6.kicad_sch": "85e92fdece04b4066d2b8442c972e11050ce290f8147afcf90033b2a4405aafb",
+    "016_05_RK_Reference_Passives_passives_5.kicad_sch": "02dc58d56a6fa98f4cb104bf58a00e6dcfde4099a4601ab43f3e3edbf1dad1b5",
+    "020_03_RK3588_Core_devices_1.kicad_sch": "73ac5eb1150d16782e3d7c2700da96c1d861251cdedf47b69a99195b1a63d1db",
+    "018_04_RK_Reference_Power_devices_1.kicad_sch": "af23bd7a1d070900463c7f7af946974b52a85b66e7b25521189ec14d18c3742a",
+    "021_06_RK_LPDDR4X_devices_1.kicad_sch": "e7f06d1ac9e789dea1312f1cf978c08ca920eb39e7d707af29d6c03cbffabb09"
+  },
+  "pre_component_count": 1133,
+  "post_component_count": 1133,
+  "duplicate_references": [],
+  "all_mapped_tstamps_preserved": true,
+  "all_values_and_footprints_preserved": true,
+  "all_pin_connectivity_preserved_allowing_only_auto_net_label_updates": true,
+  "all_non_target_components_unchanged": true,
+  "erc_return_code": 0,
+  "erc_report": "E:\\PCB_DESIGN\\FlexPassport_GitHub_RevD_PUBLISH\\engineering\\FlexPassport_RK3588_Master_RevE_8L_CONTROLLED_SOURCE_RECONSTRUCTION_TRIAL\\_evidence\\CROSSREF_POST_STANDARD_REF_RENUMBER_ERC_20261211.json",
+  "live_pcb_modified": false,
+  "mapping_details": [
+    {
+      "old_ref": "C393",
+      "new_ref": "C1007",
+      "uuid": "adb7dbe2-48fc-432a-88f8-e67cd6a97eaa",
+      "file": "015_05_RK_Reference_Passives_passives_4.kicad_sch"
+    },
+    {
+      "old_ref": "C395",
+      "new_ref": "C1057",
+      "uuid": "f9563f39-dcf4-4888-807b-658bb643b877",
+      "file": "015_05_RK_Reference_Passives_passives_4.kicad_sch"
+    },
+    {
+      "old_ref": "C155",
+      "new_ref": "C1065",
+      "uuid": "713e9326-fe9c-4f71-ab58-f62616a78987",
+      "file": "013_05_RK_Reference_Passives_passives_2.kicad_sch"
+    },
+    {
+      "old_ref": "C353",
+      "new_ref": "C1111",
+      "uuid": "78a27c8b-b26b-4aa3-8f44-7e1f8cfe9ec0",
+      "file": "015_05_RK_Reference_Passives_passives_4.kicad_sch"
+    },
+    {
+      "old_ref": "C954",
+      "new_ref": "C1611",
+      "uuid": "504d02b0-b58d-4b6c-a39f-b1ec7643c473",
+      "file": "102_19_RK_PHY_Power_passives_1.kicad_sch"
+    },
+    {
+      "old_ref": "C388",
+      "new_ref": "C1810",
+      "uuid": "859a34e9-e764-4a47-a9c8-74dd20713d8e",
+      "file": "015_05_RK_Reference_Passives_passives_4.kicad_sch"
+    },
+    {
+      "old_ref": "C359",
+      "new_ref": "C2259",
+      "uuid": "15ee769d-4c21-4571-afae-620865906eaa",
+      "file": "015_05_RK_Reference_Passives_passives_4.kicad_sch"
+    },
+    {
+      "old_ref": "C380",
+      "new_ref": "C2262",
+      "uuid": "b3489af9-0381-4e0d-b8c4-3715d9c6389d",
+      "file": "015_05_RK_Reference_Passives_passives_4.kicad_sch"
+    },
+    {
+      "old_ref": "C379",
+      "new_ref": "C2269",
+      "uuid": "4cb0a918-5611-44f2-b977-c8367b98e0f7",
+      "file": "015_05_RK_Reference_Passives_passives_4.kicad_sch"
+    },
+    {
+      "old_ref": "C381",
+      "new_ref": "C2271",
+      "uuid": "43ef5254-044f-47bb-9743-5e6553f238ad",
+      "file": "015_05_RK_Reference_Passives_passives_4.kicad_sch"
+    },
+    {
+      "old_ref": "R126",
+      "new_ref": "R1110",
+      "uuid": "68d0f38a-e8f0-4d03-886b-84bc598585f5",
+      "file": "017_05_RK_Reference_Passives_passives_6.kicad_sch"
+    },
+    {
+      "old_ref": "R125",
+      "new_ref": "R1116",
+      "uuid": "314e7cc9-aa0f-4336-bce4-deb582d759a5",
+      "file": "017_05_RK_Reference_Passives_passives_6.kicad_sch"
+    },
+    {
+      "old_ref": "R57",
+      "new_ref": "R2212",
+      "uuid": "f5db8d33-5433-483e-b29e-ff76514ea7dc",
+      "file": "016_05_RK_Reference_Passives_passives_5.kicad_sch"
+    },
+    {
+      "old_ref": "R58",
+      "new_ref": "R2302",
+      "uuid": "35c94435-c64b-4fa9-be74-a33ba68f2772",
+      "file": "016_05_RK_Reference_Passives_passives_5.kicad_sch"
+    },
+    {
+      "old_ref": "R53",
+      "new_ref": "R2303",
+      "uuid": "bd8ea78c-89e8-42e1-9716-84e0298c8967",
+      "file": "016_05_RK_Reference_Passives_passives_5.kicad_sch"
+    },
+    {
+      "old_ref": "U28",
+      "new_ref": "U1000",
+      "uuid": "c7543179-b96c-4741-8e3c-82003d8a3552",
+      "file": "020_03_RK3588_Core_devices_1.kicad_sch"
+    },
+    {
+      "old_ref": "U28",
+      "new_ref": "U1000",
+      "uuid": "f6faba6f-105b-439b-bd82-cfe7bd524b89",
+      "file": "020_03_RK3588_Core_devices_1.kicad_sch"
+    },
+    {
+      "old_ref": "U28",
+      "new_ref": "U1000",
+      "uuid": "ed2cc6da-9a2b-48d9-86f7-286b91784c81",
+      "file": "020_03_RK3588_Core_devices_1.kicad_sch"
+    },
+    {
+      "old_ref": "U28",
+      "new_ref": "U1000",
+      "uuid": "97535048-1097-41a1-ac6d-52451ce6169c",
+      "file": "020_03_RK3588_Core_devices_1.kicad_sch"
+    },
+    {
+      "old_ref": "U28",
+      "new_ref": "U1000",
+      "uuid": "f44cc984-8890-4f60-b5f2-934acf955938",
+      "file": "020_03_RK3588_Core_devices_1.kicad_sch"
+    },
+    {
+      "old_ref": "U28",
+      "new_ref": "U1000",
+      "uuid": "8ac8ca3f-fa0f-4d31-adb0-0a547d95dae5",
+      "file": "020_03_RK3588_Core_devices_1.kicad_sch"
+    },
+    {
+      "old_ref": "U28",
+      "new_ref": "U1000",
+      "uuid": "488ec1f4-7a0f-469c-8e76-bcb44ce08e65",
+      "file": "020_03_RK3588_Core_devices_1.kicad_sch"
+    },
+    {
+      "old_ref": "U28",
+      "new_ref": "U1000",
+      "uuid": "3d2d004c-fa45-4f1e-b29c-afaee10e03cb",
+      "file": "020_03_RK3588_Core_devices_1.kicad_sch"
+    },
+    {
+      "old_ref": "U28",
+      "new_ref": "U1000",
+      "uuid": "a9a01810-446a-41fa-8860-eaa7c4df1361",
+      "file": "020_03_RK3588_Core_devices_1.kicad_sch"
+    },
+    {
+      "old_ref": "U28",
+      "new_ref": "U1000",
+      "uuid": "1f334e90-0079-4bd7-a3e3-01dc48e28377",
+      "file": "020_03_RK3588_Core_devices_1.kicad_sch"
+    },
+    {
+      "old_ref": "U28",
+      "new_ref": "U1000",
+      "uuid": "fedf90c1-ee69-407e-b317-f8c4e6171e35",
+      "file": "020_03_RK3588_Core_devices_1.kicad_sch"
+    },
+    {
+      "old_ref": "U28",
+      "new_ref": "U1000",
+      "uuid": "38e66f2e-60ac-4bba-adf6-fc057993d6a8",
+      "file": "020_03_RK3588_Core_devices_1.kicad_sch"
+    },
+    {
+      "old_ref": "U28",
+      "new_ref": "U1000",
+      "uuid": "5506dbbf-c96b-4d3a-981d-96c1b13b90cb",
+      "file": "020_03_RK3588_Core_devices_1.kicad_sch"
+    },
+    {
+      "old_ref": "U28",
+      "new_ref": "U1000",
+      "uuid": "c691cdaf-11a5-4c78-b1a7-831f12407d29",
+      "file": "020_03_RK3588_Core_devices_1.kicad_sch"
+    },
+    {
+      "old_ref": "U28",
+      "new_ref": "U1000",
+      "uuid": "6f2ff320-a7df-45eb-9f16-595cec65ee67",
+      "file": "020_03_RK3588_Core_devices_1.kicad_sch"
+    },
+    {
+      "old_ref": "U28",
+      "new_ref": "U1000",
+      "uuid": "3e9a0c05-25b3-4a69-9362-fda105fc5982",
+      "file": "020_03_RK3588_Core_devices_1.kicad_sch"
+    },
+    {
+      "old_ref": "U28",
+      "new_ref": "U1000",
+      "uuid": "b9f5cf0a-b0c6-4c12-ba6e-bccd8d2c98df",
+      "file": "020_03_RK3588_Core_devices_1.kicad_sch"
+    },
+    {
+      "old_ref": "U28",
+      "new_ref": "U1000",
+      "uuid": "e6dc6103-057d-4321-891b-1dc8441f5546",
+      "file": "020_03_RK3588_Core_devices_1.kicad_sch"
+    },
+    {
+      "old_ref": "U28",
+      "new_ref": "U1000",
+      "uuid": "792e76a7-e70c-4784-bf36-46847d17f425",
+      "file": "020_03_RK3588_Core_devices_1.kicad_sch"
+    },
+    {
+      "old_ref": "U28",
+      "new_ref": "U1000",
+      "uuid": "7c49d9d2-bb51-4a40-9252-0d7d1e452268",
+      "file": "020_03_RK3588_Core_devices_1.kicad_sch"
+    },
+    {
+      "old_ref": "U28",
+      "new_ref": "U1000",
+      "uuid": "ca27ce6d-f88e-4319-b464-1835f61ac425",
+      "file": "020_03_RK3588_Core_devices_1.kicad_sch"
+    },
+    {
+      "old_ref": "U28",
+      "new_ref": "U1000",
+      "uuid": "c97204a9-3006-4e6d-bc26-2b3a4f0d3943",
+      "file": "020_03_RK3588_Core_devices_1.kicad_sch"
+    },
+    {
+      "old_ref": "U28",
+      "new_ref": "U1000",
+      "uuid": "594825c2-5df2-446f-9c7d-f462188df6e1",
+      "file": "020_03_RK3588_Core_devices_1.kicad_sch"
+    },
+    {
+      "old_ref": "U28",
+      "new_ref": "U1000",
+      "uuid": "a6743909-2575-47f8-b85c-eb7ca2c211b4",
+      "file": "020_03_RK3588_Core_devices_1.kicad_sch"
+    },
+    {
+      "old_ref": "U28",
+      "new_ref": "U1000",
+      "uuid": "1694e983-9aeb-44a1-b9c1-5ba9dce2739a",
+      "file": "020_03_RK3588_Core_devices_1.kicad_sch"
+    },
+    {
+      "old_ref": "U28",
+      "new_ref": "U1000",
+      "uuid": "c3b862fe-f615-4f1a-ad41-8c578e62d660",
+      "file": "020_03_RK3588_Core_devices_1.kicad_sch"
+    },
+    {
+      "old_ref": "U28",
+      "new_ref": "U1000",
+      "uuid": "b0d3440f-895e-4d48-be86-e4c10a0434d2",
+      "file": "020_03_RK3588_Core_devices_1.kicad_sch"
+    },
+    {
+      "old_ref": "U28",
+      "new_ref": "U1000",
+      "uuid": "7148b9e5-d0db-4560-aea3-dabaf15d65e0",
+      "file": "020_03_RK3588_Core_devices_1.kicad_sch"
+    },
+    {
+      "old_ref": "U28",
+      "new_ref": "U1000",
+      "uuid": "529bc522-99b2-4cdc-b6f6-459787057afe",
+      "file": "020_03_RK3588_Core_devices_1.kicad_sch"
+    },
+    {
+      "old_ref": "U28",
+      "new_ref": "U1000",
+      "uuid": "60763be6-9a83-4d99-b1db-04fb42f6352c",
+      "file": "020_03_RK3588_Core_devices_1.kicad_sch"
+    },
+    {
+      "old_ref": "U28",
+      "new_ref": "U1000",
+      "uuid": "54681f5a-68df-4252-9a25-ed163e753ea0",
+      "file": "020_03_RK3588_Core_devices_1.kicad_sch"
+    },
+    {
+      "old_ref": "U28",
+      "new_ref": "U1000",
+      "uuid": "4eb51168-1282-4f3f-a7f1-861c1caff23d",
+      "file": "020_03_RK3588_Core_devices_1.kicad_sch"
+    },
+    {
+      "old_ref": "U28",
+      "new_ref": "U1000",
+      "uuid": "4131a1d3-240d-4f1b-8f3e-4d1d7a4f9651",
+      "file": "020_03_RK3588_Core_devices_1.kicad_sch"
+    },
+    {
+      "old_ref": "U28",
+      "new_ref": "U1000",
+      "uuid": "010de362-9b84-4503-8443-eda4b4b5c9d2",
+      "file": "020_03_RK3588_Core_devices_1.kicad_sch"
+    },
+    {
+      "old_ref": "U27",
+      "new_ref": "U2200",
+      "uuid": "fc65512a-1a72-4058-a368-5f541869d42d",
+      "file": "018_04_RK_Reference_Power_devices_1.kicad_sch"
+    },
+    {
+      "old_ref": "U27",
+      "new_ref": "U2200",
+      "uuid": "d53a386c-ccfa-447f-8b38-18cb2e4155f8",
+      "file": "018_04_RK_Reference_Power_devices_1.kicad_sch"
+    },
+    {
+      "old_ref": "U27",
+      "new_ref": "U2200",
+      "uuid": "2e2bd6fc-7c45-4106-b2bc-2f6017446ff6",
+      "file": "018_04_RK_Reference_Power_devices_1.kicad_sch"
+    },
+    {
+      "old_ref": "U29",
+      "new_ref": "U3800",
+      "uuid": "2aa381a1-3b28-4f7d-a39f-b26f84e2a237",
+      "file": "021_06_RK_LPDDR4X_devices_1.kicad_sch"
+    },
+    {
+      "old_ref": "U29",
+      "new_ref": "U3800",
+      "uuid": "5f2f1564-3850-4ef5-bddd-62454e16a49b",
+      "file": "021_06_RK_LPDDR4X_devices_1.kicad_sch"
+    },
+    {
+      "old_ref": "U29",
+      "new_ref": "U3800",
+      "uuid": "920803ec-2320-4906-9c9c-cb578727f22b",
+      "file": "021_06_RK_LPDDR4X_devices_1.kicad_sch"
+    },
+    {
+      "old_ref": "U29",
+      "new_ref": "U3800",
+      "uuid": "6107ab8b-3c04-47e7-ae2f-7d71090b9a2b",
+      "file": "021_06_RK_LPDDR4X_devices_1.kicad_sch"
+    },
+    {
+      "old_ref": "U29",
+      "new_ref": "U3800",
+      "uuid": "ef58952a-7fd4-4b5f-bb6e-02b7dd25a843",
+      "file": "021_06_RK_LPDDR4X_devices_1.kicad_sch"
+    },
+    {
+      "old_ref": "U29",
+      "new_ref": "U3800",
+      "uuid": "cf7093d0-6402-43f1-b09b-6db5f3e95b5e",
+      "file": "021_06_RK_LPDDR4X_devices_1.kicad_sch"
+    },
+    {
+      "old_ref": "U29",
+      "new_ref": "U3800",
+      "uuid": "24e382ae-3383-4bfb-af3c-57adee2f345b",
+      "file": "021_06_RK_LPDDR4X_devices_1.kicad_sch"
+    },
+    {
+      "old_ref": "U30",
+      "new_ref": "U3801",
+      "uuid": "eefcb55f-95d8-4c20-8ae6-22737c394c3e",
+      "file": "021_06_RK_LPDDR4X_devices_1.kicad_sch"
+    },
+    {
+      "old_ref": "U30",
+      "new_ref": "U3801",
+      "uuid": "576ba855-ee6f-4ecb-8669-24fbf3cb88b2",
+      "file": "021_06_RK_LPDDR4X_devices_1.kicad_sch"
+    },
+    {
+      "old_ref": "U30",
+      "new_ref": "U3801",
+      "uuid": "5f0b7774-6ad1-4dfa-a79d-d21b1b0944fe",
+      "file": "021_06_RK_LPDDR4X_devices_1.kicad_sch"
+    },
+    {
+      "old_ref": "U30",
+      "new_ref": "U3801",
+      "uuid": "470644eb-7fdc-4769-831b-379b8e502f24",
+      "file": "021_06_RK_LPDDR4X_devices_1.kicad_sch"
+    },
+    {
+      "old_ref": "U30",
+      "new_ref": "U3801",
+      "uuid": "43e8aae5-639c-484f-a4fd-272f19892b22",
+      "file": "021_06_RK_LPDDR4X_devices_1.kicad_sch"
+    },
+    {
+      "old_ref": "U30",
+      "new_ref": "U3801",
+      "uuid": "2953d697-8349-46c7-9cff-29dbb86cbd91",
+      "file": "021_06_RK_LPDDR4X_devices_1.kicad_sch"
+    },
+    {
+      "old_ref": "U30",
+      "new_ref": "U3801",
+      "uuid": "12ac54e2-9e88-47e7-a852-bf98badbf789",
+      "file": "021_06_RK_LPDDR4X_devices_1.kicad_sch"
+    }
+  ]
+}

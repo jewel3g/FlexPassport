@@ -1313,7 +1313,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "147b8873-742b-41e2-8b72-76b9eebd6a7e")
-		(property "Reference" "C1071"
+		(property "Reference" "C5013"
 			(at 294.64 151.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1385,7 +1385,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/819a764d-1c06-4390-b1d7-c16872b7c152"
-					(reference "C1071")
+					(reference "C5013")
 					(unit 1)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")
@@ -2173,7 +2173,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ddbf6490-d649-47bc-bcec-078b38a5d8b6")
-		(property "Reference" "C1070"
+		(property "Reference" "C5012"
 			(at 99.06 151.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2245,7 +2245,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/819a764d-1c06-4390-b1d7-c16872b7c152"
-					(reference "C1070")
+					(reference "C5012")
 					(unit 1)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")

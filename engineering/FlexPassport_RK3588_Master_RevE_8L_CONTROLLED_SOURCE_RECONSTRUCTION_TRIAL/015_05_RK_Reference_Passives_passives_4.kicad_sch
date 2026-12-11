@@ -2997,7 +2997,7 @@
 			)
 		)
 	)
-	(global_label "RK_VDDQ_DDR"
+	(global_label "VDDQ_DDR_S0"
 		(shape passive)
 		(at 501.65 254 0)
 		(effects
@@ -3415,7 +3415,7 @@
 			)
 		)
 	)
-	(global_label "RK_VDDQ_DDR"
+	(global_label "VDDQ_DDR_S0"
 		(shape passive)
 		(at 697.23 254 0)
 		(effects
@@ -6136,7 +6136,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 294.64 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -6512,7 +6512,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 881.38 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -6774,7 +6774,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "15ee769d-4c21-4571-afae-620865906eaa")
-		(property "Reference" "C359"
+		(property "Reference" "C2259"
 			(at 294.64 295.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6846,7 +6846,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/54582f74-fb0e-4f38-9362-dc90a7f26fa3"
-					(reference "C359")
+					(reference "C2259")
 					(unit 1)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")
@@ -7358,7 +7358,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 294.64 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -7452,7 +7452,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 685.8 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -7546,7 +7546,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 1076.96 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -7828,7 +7828,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 1076.96 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -8016,7 +8016,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 99.06 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -8298,7 +8298,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 881.38 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -8466,7 +8466,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "43ef5254-044f-47bb-9743-5e6553f238ad")
-		(property "Reference" "C381"
+		(property "Reference" "C2271"
 			(at 1076.96 440.69 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8538,7 +8538,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/54582f74-fb0e-4f38-9362-dc90a7f26fa3"
-					(reference "C381")
+					(reference "C2271")
 					(unit 1)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")
@@ -8654,7 +8654,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4cb0a918-5611-44f2-b977-c8367b98e0f7")
-		(property "Reference" "C379"
+		(property "Reference" "C2269"
 			(at 685.8 440.69 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8726,7 +8726,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/54582f74-fb0e-4f38-9362-dc90a7f26fa3"
-					(reference "C379")
+					(reference "C2269")
 					(unit 1)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")
@@ -8768,7 +8768,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 685.8 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -8862,7 +8862,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 490.22 688.34 0)
 			(hide yes)
 			(show_name no)
@@ -9050,7 +9050,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 294.64 688.34 0)
 			(hide yes)
 			(show_name no)
@@ -9238,7 +9238,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 490.22 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -9332,7 +9332,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 685.8 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -9520,7 +9520,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 1076.96 640.08 0)
 			(hide yes)
 			(show_name no)
@@ -9614,7 +9614,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 1076.96 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -9896,7 +9896,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 99.06 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -9970,7 +9970,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "78a27c8b-b26b-4aa3-8f44-7e1f8cfe9ec0")
-		(property "Reference" "C353"
+		(property "Reference" "C1111"
 			(at 294.64 247.65 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9990,7 +9990,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 294.64 254 0)
 			(hide yes)
 			(show_name no)
@@ -10042,7 +10042,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/54582f74-fb0e-4f38-9362-dc90a7f26fa3"
-					(reference "C353")
+					(reference "C1111")
 					(unit 1)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")
@@ -10178,7 +10178,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 490.22 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -10346,7 +10346,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "859a34e9-e764-4a47-a9c8-74dd20713d8e")
-		(property "Reference" "C388"
+		(property "Reference" "C1810"
 			(at 99.06 537.21 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10366,7 +10366,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 99.06 543.56 0)
 			(hide yes)
 			(show_name no)
@@ -10418,7 +10418,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/54582f74-fb0e-4f38-9362-dc90a7f26fa3"
-					(reference "C388")
+					(reference "C1810")
 					(unit 1)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")
@@ -10460,7 +10460,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 685.8 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -10649,7 +10649,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 881.38 640.08 0)
 			(hide yes)
 			(show_name no)
@@ -10931,7 +10931,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 294.64 736.6 0)
 			(hide yes)
 			(show_name no)
@@ -11025,7 +11025,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 490.22 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -11119,7 +11119,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 685.8 254 0)
 			(hide yes)
 			(show_name no)
@@ -11287,7 +11287,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "adb7dbe2-48fc-432a-88f8-e67cd6a97eaa")
-		(property "Reference" "C393"
+		(property "Reference" "C1007"
 			(at 1076.96 537.21 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11359,7 +11359,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/54582f74-fb0e-4f38-9362-dc90a7f26fa3"
-					(reference "C393")
+					(reference "C1007")
 					(unit 1)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")
@@ -11495,7 +11495,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 99.06 254 0)
 			(hide yes)
 			(show_name no)
@@ -11663,7 +11663,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b3489af9-0381-4e0d-b8c4-3715d9c6389d")
-		(property "Reference" "C380"
+		(property "Reference" "C2262"
 			(at 881.38 440.69 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11735,7 +11735,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/54582f74-fb0e-4f38-9362-dc90a7f26fa3"
-					(reference "C380")
+					(reference "C2262")
 					(unit 1)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")
@@ -11777,7 +11777,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 99.06 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -11871,7 +11871,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 1076.96 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -11965,7 +11965,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 881.38 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -12341,7 +12341,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 490.22 254 0)
 			(hide yes)
 			(show_name no)
@@ -12623,7 +12623,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 294.64 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -12717,7 +12717,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 99.06 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -12811,7 +12811,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 490.22 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -13093,7 +13093,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 294.64 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -13375,7 +13375,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 881.38 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -14127,7 +14127,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 1076.96 495.3 0)
 			(hide yes)
 			(show_name no)
@@ -14201,7 +14201,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f9563f39-dcf4-4888-807b-658bb643b877")
-		(property "Reference" "C395"
+		(property "Reference" "C1057"
 			(at 294.64 585.47 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14273,7 +14273,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/54582f74-fb0e-4f38-9362-dc90a7f26fa3"
-					(reference "C395")
+					(reference "C1057")
 					(unit 1)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")
@@ -14315,7 +14315,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 99.06 688.34 0)
 			(hide yes)
 			(show_name no)

@@ -6145,7 +6145,7 @@
 		)
 	)
 	
-	(global_label "RK_VDD2_DDR_S3"
+	(global_label "VDD2_DDR_S3"
 		(shape passive)
 		(at 681.99 595.63 180)
 		(effects
@@ -7535,7 +7535,7 @@
 			)
 		)
 	)
-	(global_label "RK_VDDQ_DDR"
+	(global_label "VDDQ_DDR_S0"
 		(shape passive)
 		(at 681.99 605.79 180)
 		(effects
@@ -8111,7 +8111,7 @@
 			)
 		)
 	)
-	(global_label "RK_1V8_PMU_DDR_S3"
+	(global_label "RK_VCC_1V8_S3"
 		(shape passive)
 		(at 788.67 582.93 0)
 		(effects
@@ -10344,7 +10344,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2e2bd6fc-7c45-4106-b2bc-2f6017446ff6")
-		(property "Reference" "U27"
+		(property "Reference" "U2200"
 			(at 1028.7 574.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10617,7 +10617,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/4a27743c-9567-4c92-bd69-bddb515e0cb2"
-					(reference "U27")
+					(reference "U2200")
 					(unit 2)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")
@@ -12733,7 +12733,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d53a386c-ccfa-447f-8b38-18cb2e4155f8")
-		(property "Reference" "U27"
+		(property "Reference" "U2200"
 			(at 735.33 574.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13006,7 +13006,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/4a27743c-9567-4c92-bd69-bddb515e0cb2"
-					(reference "U27")
+					(reference "U2200")
 					(unit 1)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")
@@ -13122,7 +13122,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fc65512a-1a72-4058-a368-5f541869d42d")
-		(property "Reference" "U27"
+		(property "Reference" "U2200"
 			(at 148.59 678.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13395,7 +13395,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/4a27743c-9567-4c92-bd69-bddb515e0cb2"
-					(reference "U27")
+					(reference "U2200")
 					(unit 3)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")

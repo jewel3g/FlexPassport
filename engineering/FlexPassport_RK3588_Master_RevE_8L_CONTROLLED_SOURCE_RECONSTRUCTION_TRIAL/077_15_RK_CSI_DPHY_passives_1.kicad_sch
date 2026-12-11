@@ -1998,7 +1998,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e031b42b-b3d0-4ccf-b3e9-7bf234c37b16")
-		(property "Reference" "C1082"
+		(property "Reference" "C5014"
 			(at 99.06 344.17 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2070,7 +2070,7 @@
 		(instances
 			(project "FlexPassport"
 				(path "/e4ed5510-287c-4930-9e70-87d573880ea2/64fe9893-50f7-4045-929f-56675f9b58ff"
-					(reference "C1082")
+					(reference "C5014")
 					(unit 1)
 					(variant
 						(name "CLEAN_REVIEW_ONLY")

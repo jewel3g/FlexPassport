@@ -38203,7 +38203,7 @@
 			(at 0.32512 -7.47522 180)
 			(size 0.299974 0.299974)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "N23213062")
+			(net "RK_NETR48_2")
 			(clearance 0)
 			(uuid "3be53558-7139-438a-b6fe-998a53ff943a")
 		)
@@ -38363,7 +38363,7 @@
 			(at -6.174994 -6.82498 180)
 			(size 0.299974 0.299974)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "N19366700")
+			(net "RK_NETR47_2")
 			(clearance 0)
 			(uuid "343f297a-2196-4fc0-8f90-7b5af88143d6")
 		)
@@ -38611,7 +38611,7 @@
 			(at -6.824726 -6.174994 180)
 			(size 0.299974 0.299974)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "N24141374")
+			(net "RK_NETR46_2")
 			(clearance 0)
 			(uuid "c1abc978-0d1c-47a6-9b7e-d78911ce45a9")
 		)
@@ -41427,7 +41427,7 @@
 			(at -6.174994 0.975106 180)
 			(size 0.299974 0.299974)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "N65887084")
+			(net "RK_NETR45_2")
 			(clearance 0)
 			(uuid "81cc8acb-a934-49a4-a222-a40dccbbc13a")
 		)
@@ -80789,7 +80789,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint ""
+	(footprint "Rockchip_H1R0:R0201"
 		(layer "B.Cu")
 		(uuid "2f95273a-ef43-42dd-9274-4c9980792f42")
 		(at 33.842 62.365 180)
@@ -80917,7 +80917,7 @@
 				(offset 0 0.003048)
 			)
 			(layers "B.Cu" "B.Mask" "B.Paste")
-			(net "N65887084")
+			(net "RK_NETR45_2")
 			(options
 				(clearance outline)
 				(anchor circle)
@@ -88380,7 +88380,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint ""
+	(footprint "Rockchip_H1R0:R0201"
 		(layer "B.Cu")
 		(uuid "435cdbe4-1ea4-4df4-a89f-fbc5016a2882")
 		(at 34.35 69.5481 90)
@@ -88508,7 +88508,7 @@
 				(offset 0 0.003048)
 			)
 			(layers "B.Cu" "B.Mask" "B.Paste")
-			(net "N19366700")
+			(net "RK_NETR47_2")
 			(options
 				(clearance outline)
 				(anchor circle)
@@ -105257,7 +105257,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint ""
+	(footprint "Rockchip_H1R0:R0201"
 		(layer "B.Cu")
 		(uuid "6f0dd0b2-e70f-4c26-89af-5fb7fa14c32b")
 		(at 27.873 70.239 90)
@@ -105385,7 +105385,7 @@
 				(offset 0 0.003048)
 			)
 			(layers "B.Cu" "B.Mask" "B.Paste")
-			(net "N23213062")
+			(net "RK_NETR48_2")
 			(options
 				(clearance outline)
 				(anchor circle)
@@ -107222,7 +107222,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint ""
+	(footprint "Rockchip_H1R0:R0201"
 		(layer "B.Cu")
 		(uuid "72b10226-b76a-43e4-b521-758d24a8f846")
 		(at 35.112 69.5481 90)
@@ -107350,7 +107350,7 @@
 				(offset 0 0.003048)
 			)
 			(layers "B.Cu" "B.Mask" "B.Paste")
-			(net "N24141374")
+			(net "RK_NETR46_2")
 			(options
 				(clearance outline)
 				(anchor circle)
