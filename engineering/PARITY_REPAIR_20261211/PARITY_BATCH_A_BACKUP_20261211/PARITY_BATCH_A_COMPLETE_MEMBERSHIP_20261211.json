@@ -1,0 +1,656 @@
+{
+  "board_footprints": 1094,
+  "board_pads": 5248,
+  "schematic_nets": 1157,
+  "connected_issue_pads": 37,
+  "connected_unique_nets": 17,
+  "connected_net_membership": [
+    {
+      "net": "RK_0_LP4/4X_CS0_A",
+      "pcb_pad_count": 2,
+      "schematic_node_count": 2,
+      "pcb_only": [],
+      "schematic_only": [],
+      "match": true
+    },
+    {
+      "net": "RK_0_LP4/4X_CS0_B",
+      "pcb_pad_count": 2,
+      "schematic_node_count": 2,
+      "pcb_only": [],
+      "schematic_only": [],
+      "match": true
+    },
+    {
+      "net": "RK_0_LP4/4X_CS1_A",
+      "pcb_pad_count": 2,
+      "schematic_node_count": 2,
+      "pcb_only": [],
+      "schematic_only": [],
+      "match": true
+    },
+    {
+      "net": "RK_0_LP4/4X_CS1_B",
+      "pcb_pad_count": 2,
+      "schematic_node_count": 2,
+      "pcb_only": [],
+      "schematic_only": [],
+      "match": true
+    },
+    {
+      "net": "RK_1_LP4/4X_CS0_C",
+      "pcb_pad_count": 2,
+      "schematic_node_count": 2,
+      "pcb_only": [],
+      "schematic_only": [],
+      "match": true
+    },
+    {
+      "net": "RK_1_LP4/4X_CS0_D",
+      "pcb_pad_count": 2,
+      "schematic_node_count": 2,
+      "pcb_only": [],
+      "schematic_only": [],
+      "match": true
+    },
+    {
+      "net": "RK_1_LP4/4X_CS1_C",
+      "pcb_pad_count": 2,
+      "schematic_node_count": 2,
+      "pcb_only": [],
+      "schematic_only": [],
+      "match": true
+    },
+    {
+      "net": "RK_1_LP4/4X_CS1_D",
+      "pcb_pad_count": 2,
+      "schematic_node_count": 2,
+      "pcb_only": [],
+      "schematic_only": [],
+      "match": true
+    },
+    {
+      "net": "RK_BIG/NPU_EN",
+      "pcb_pad_count": 5,
+      "schematic_node_count": 5,
+      "pcb_only": [],
+      "schematic_only": [],
+      "match": true
+    },
+    {
+      "net": "RK__LP4/4X_CKE0_A",
+      "pcb_pad_count": 2,
+      "schematic_node_count": 2,
+      "pcb_only": [],
+      "schematic_only": [],
+      "match": true
+    },
+    {
+      "net": "RK__LP4/4X_CKE0_B",
+      "pcb_pad_count": 2,
+      "schematic_node_count": 2,
+      "pcb_only": [],
+      "schematic_only": [],
+      "match": true
+    },
+    {
+      "net": "RK__LP4/4X_CKE0_C",
+      "pcb_pad_count": 2,
+      "schematic_node_count": 2,
+      "pcb_only": [],
+      "schematic_only": [],
+      "match": true
+    },
+    {
+      "net": "RK__LP4/4X_CKE0_D",
+      "pcb_pad_count": 2,
+      "schematic_node_count": 2,
+      "pcb_only": [],
+      "schematic_only": [],
+      "match": true
+    },
+    {
+      "net": "RK__LP4/4X_CKE1_A",
+      "pcb_pad_count": 2,
+      "schematic_node_count": 2,
+      "pcb_only": [],
+      "schematic_only": [],
+      "match": true
+    },
+    {
+      "net": "RK__LP4/4X_CKE1_B",
+      "pcb_pad_count": 2,
+      "schematic_node_count": 2,
+      "pcb_only": [],
+      "schematic_only": [],
+      "match": true
+    },
+    {
+      "net": "RK__LP4/4X_CKE1_C",
+      "pcb_pad_count": 2,
+      "schematic_node_count": 2,
+      "pcb_only": [],
+      "schematic_only": [],
+      "match": true
+    },
+    {
+      "net": "RK__LP4/4X_CKE1_D",
+      "pcb_pad_count": 2,
+      "schematic_node_count": 2,
+      "pcb_only": [],
+      "schematic_only": [],
+      "match": true
+    }
+  ],
+  "connected_all_match": true,
+  "unconnected_issue_pads": 72,
+  "unconnected_unique_board_nets": 72,
+  "unconnected_pads_found": 72,
+  "unconnected_pads_with_tracks": 0,
+  "unconnected_pad_details": [
+    {
+      "ref": "U28",
+      "pad": "AE30",
+      "net": "unconnected-(U28I-CLK32K_OUT1/GPIO2_C5_D-PadAE30)",
+      "pad_net_code": 383,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "AG1",
+      "net": "unconnected-(U28AD-HDMI_TX0_SBDN/EDP_TX0_AUXN-PadAG1)",
+      "pad_net_code": 395,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "AG2",
+      "net": "unconnected-(U28AD-HDMI_TX0_SBDP/EDP_TX0_AUXP-PadAG2)",
+      "pad_net_code": 396,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "AK18",
+      "net": "unconnected-(U28O-MIPI_DPHY1_RX_D0P/MIPI_CPHY1_RX_TRIO0_B-PadAK18)",
+      "pad_net_code": 437,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "AK19",
+      "net": "unconnected-(U28O-MIPI_DPHY1_RX_D1P/MIPI_CPHY1_RX_TRIO1_A-PadAK19)",
+      "pad_net_code": 438,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "AK20",
+      "net": "unconnected-(U28O-MIPI_DPHY1_RX_CLKP/MIPI_CPHY1_RX_TRIO1_C-PadAK20)",
+      "pad_net_code": 439,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "AK21",
+      "net": "unconnected-(U28O-MIPI_DPHY1_RX_D2P/MIPI_CPHY1_RX_TRIO2_B-PadAK21)",
+      "pad_net_code": 440,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "AK22",
+      "net": "unconnected-(U28O-MIPI_DPHY1_RX_D3P/NO_USE-PadAK22)",
+      "pad_net_code": 441,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "AL10",
+      "net": "unconnected-(U28N-TYPEC1_SBU1/DP1_AUXP-PadAL10)",
+      "pad_net_code": 453,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "AL18",
+      "net": "unconnected-(U28O-MIPI_DPHY1_RX_D0N/MIPI_CPHY1_RX_TRIO0_A-PadAL18)",
+      "pad_net_code": 457,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "AL19",
+      "net": "unconnected-(U28O-MIPI_DPHY1_RX_D1N/MIPI_CPHY1_RX_TRIO0_C-PadAL19)",
+      "pad_net_code": 458,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "AL20",
+      "net": "unconnected-(U28O-MIPI_DPHY1_RX_CLKN/MIPI_CPHY1_RX_TRIO1_B-PadAL20)",
+      "pad_net_code": 459,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "AL21",
+      "net": "unconnected-(U28O-MIPI_DPHY1_RX_D2N/MIPI_CPHY1_RX_TRIO2_A-PadAL21)",
+      "pad_net_code": 460,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "AL22",
+      "net": "unconnected-(U28O-MIPI_DPHY1_RX_D3N/MIPI_CPHY1_RX_TRIO2_C-PadAL22)",
+      "pad_net_code": 461,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "AM3",
+      "net": "unconnected-(U28AC-HDMI_TX1_D3P/EDP_TX1_D3P-PadAM3)",
+      "pad_net_code": 472,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "AM5",
+      "net": "unconnected-(U28AC-HDMI_TX1_D1P/EDP_TX1_D1P-PadAM5)",
+      "pad_net_code": 473,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "AM10",
+      "net": "unconnected-(U28N-TYPEC1_SBU2/DP1_AUXN-PadAM10)",
+      "pad_net_code": 475,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "AN2",
+      "net": "unconnected-(U28AC-HDMI_TX1_SBDP/EDP_TX1_AUXP-PadAN2)",
+      "pad_net_code": 484,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "AN3",
+      "net": "unconnected-(U28AC-HDMI_TX1_D3N/EDP_TX1_D3N-PadAN3)",
+      "pad_net_code": 485,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "AN4",
+      "net": "unconnected-(U28AC-HDMI_TX1_D0P/EDP_TX1_D0P-PadAN4)",
+      "pad_net_code": 486,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "AN5",
+      "net": "unconnected-(U28AC-HDMI_TX1_D1N/EDP_TX1_D1N-PadAN5)",
+      "pad_net_code": 487,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "AN6",
+      "net": "unconnected-(U28AC-HDMI_TX1_D2P/EDP_TX1_D2P-PadAN6)",
+      "pad_net_code": 488,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "AN10",
+      "net": "unconnected-(U28N-TYPEC1_SSRX2P/DP1_TX2P-PadAN10)",
+      "pad_net_code": 490,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "AN11",
+      "net": "unconnected-(U28N-TYPEC1_SSTX2N/DP1_TX3N-PadAN11)",
+      "pad_net_code": 491,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "AN18",
+      "net": "unconnected-(U28O-MIPI_DPHY1_TX_D0P/MIPI_CPHY1_TX_TRIO0_B-PadAN18)",
+      "pad_net_code": 496,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "AN19",
+      "net": "unconnected-(U28O-MIPI_DPHY1_TX_D1P/MIPI_CPHY1_TX_TRIO1_A-PadAN19)",
+      "pad_net_code": 497,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "AN20",
+      "net": "unconnected-(U28O-MIPI_DPHY1_TX_CLKP/MIPI_CPHY1_TX_TRIO1_C-PadAN20)",
+      "pad_net_code": 498,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "AN21",
+      "net": "unconnected-(U28O-MIPI_DPHY1_TX_D2P/MIPI_CPHY1_TX_TRIO2_B-PadAN21)",
+      "pad_net_code": 499,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "AN22",
+      "net": "unconnected-(U28O-MIPI_DPHY1_TX_D3P/NO_USE-PadAN22)",
+      "pad_net_code": 500,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "AN29",
+      "net": "unconnected-(U28R-MIPI_DPHY0_RX_D0P/MIPI_CPHY0_RX_TRIO0_B-PadAN29)",
+      "pad_net_code": 506,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "AN30",
+      "net": "unconnected-(U28R-MIPI_DPHY0_RX_D1P/MIPI_CPHY0_RX_TRIO1_A-PadAN30)",
+      "pad_net_code": 507,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "AN32",
+      "net": "unconnected-(U28R-MIPI_DPHY0_RX_CLKP/MIPI_CPHY0_RX_TRIO1_C-PadAN32)",
+      "pad_net_code": 508,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "AN33",
+      "net": "unconnected-(U28Q-MIPI_DPHY0_RX_D2P/MIPI_CPHY0_RX_TRIO2_B-PadAN33)",
+      "pad_net_code": 509,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "AN34",
+      "net": "unconnected-(U28Q-MIPI_DPHY0_RX_D3P/NO_USE-PadAN34)",
+      "pad_net_code": 510,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "AP2",
+      "net": "unconnected-(U28AC-HDMI_TX1_SBDN/EDP_TX1_AUXN-PadAP2)",
+      "pad_net_code": 511,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "AP4",
+      "net": "unconnected-(U28AC-HDMI_TX1_D0N/EDP_TX1_D0N-PadAP4)",
+      "pad_net_code": 512,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "AP6",
+      "net": "unconnected-(U28AC-HDMI_TX1_D2N/EDP_TX1_D2N-PadAP6)",
+      "pad_net_code": 513,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "AP10",
+      "net": "unconnected-(U28N-TYPEC1_SSRX2N/DP1_TX2N-PadAP10)",
+      "pad_net_code": 516,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "AP11",
+      "net": "unconnected-(U28N-TYPEC1_SSTX2P/DP1_TX3P-PadAP11)",
+      "pad_net_code": 517,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "AP18",
+      "net": "unconnected-(U28O-MIPI_DPHY1_TX_D0N/MIPI_CPHY1_TX_TRIO0_A-PadAP18)",
+      "pad_net_code": 523,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "AP19",
+      "net": "unconnected-(U28O-MIPI_DPHY1_TX_D1N/MIPI_CPHY1_TX_TRIO0_C-PadAP19)",
+      "pad_net_code": 524,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "AP20",
+      "net": "unconnected-(U28O-MIPI_DPHY1_TX_CLKN/MIPI_CPHY1_TX_TRIO1_B-PadAP20)",
+      "pad_net_code": 525,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "AP21",
+      "net": "unconnected-(U28O-MIPI_DPHY1_TX_D2N/MIPI_CPHY1_TX_TRIO2_A-PadAP21)",
+      "pad_net_code": 526,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "AP22",
+      "net": "unconnected-(U28O-MIPI_DPHY1_TX_D3N/MIPI_CPHY1_TX_TRIO2_C-PadAP22)",
+      "pad_net_code": 527,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "AP29",
+      "net": "unconnected-(U28R-MIPI_DPHY0_RX_D0N/MIPI_CPHY0_RX_TRIO0_A-PadAP29)",
+      "pad_net_code": 533,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "AP30",
+      "net": "unconnected-(U28R-MIPI_DPHY0_RX_D1N/MIPI_CPHY0_RX_TRIO0_C-PadAP30)",
+      "pad_net_code": 534,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "AP31",
+      "net": "unconnected-(U28R-MIPI_DPHY0_RX_CLKN/MIPI_CPHY0_RX_TRIO1_B-PadAP31)",
+      "pad_net_code": 535,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "AP32",
+      "net": "unconnected-(U28Q-MIPI_DPHY0_RX_D2N/MIPI_CPHY0_RX_TRIO2_A-PadAP32)",
+      "pad_net_code": 536,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "AP33",
+      "net": "unconnected-(U28R-MIPI_DPHY0_RX_D3N/MIPI_CPHY0_RX_TRIO2_C-PadAP33)",
+      "pad_net_code": 537,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "B25",
+      "net": "unconnected-(U28I-HDMI_TX1_SCL_M2/SPI2_MISO_M0/GPIO1_A4_D-PadB25)",
+      "pad_net_code": 539,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "C24",
+      "net": "unconnected-(U28I-HDMI_TX1_HPD_M0/SPI2_CLK_M0/GPIO1_A6_D-PadC24)",
+      "pad_net_code": 549,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "D29",
+      "net": "unconnected-(U28L-PDM0_CLK0_M0/I2C4_SDA_M4/PWM15_IR_M2/GPIO1_C6_D-PadD29)",
+      "pad_net_code": 568,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "H29",
+      "net": "unconnected-(U28M-PCIE20_2_TXN/SATA30_2_TXN/USB30_2_SSTXN-PadH29)",
+      "pad_net_code": 619,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "H30",
+      "net": "unconnected-(U28M-PCIE20_2_TXP/SATA30_2_TXP/USB30_2_SSTXP-PadH30)",
+      "pad_net_code": 620,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "J30",
+      "net": "unconnected-(U28M-PCIE20_2_RXN/SATA30_2_RXN/USB30_2_SSRXN-PadJ30)",
+      "pad_net_code": 625,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "J31",
+      "net": "unconnected-(U28M-PCIE20_2_RXP/SATA30_2_RXP/USB30_2_SSRXP-PadJ31)",
+      "pad_net_code": 626,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "K29",
+      "net": "unconnected-(U28H-CLK32K_IN/CLK32K_OUT0/GPIO0_B2__U-PadK29)",
+      "pad_net_code": 632,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "L30",
+      "net": "unconnected-(U28H-SPI2_CS1_M2/I2C1_SCL_M1/UART0_RX_M1/GPIO0_B0_Z-PadL30)",
+      "pad_net_code": 644,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "M33",
+      "net": "unconnected-(U28N-PCIE20_0_TXN/SATA30_0_TXN-PadM33)",
+      "pad_net_code": 654,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "M34",
+      "net": "unconnected-(U28N-PCIE20_0_TXP/SATA30_0_TXP-PadM34)",
+      "pad_net_code": 655,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "N33",
+      "net": "unconnected-(U28N-PCIE20_0_RXP/SATA30_0_RXP-PadN33)",
+      "pad_net_code": 663,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "N34",
+      "net": "unconnected-(U28N-PCIE20_0_RXN/SATA30_0_RXN-PadN34)",
+      "pad_net_code": 664,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "P33",
+      "net": "unconnected-(U28H-REFCLK_OUT/GPIO0_A0_D-PadP33)",
+      "pad_net_code": 673,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U28",
+      "pad": "U33",
+      "net": "unconnected-(U28J-LITCPU_AVS/SPI3_CLK_M2/GPIO0_D3_U-PadU33)",
+      "pad_net_code": 695,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U51",
+      "pad": "1",
+      "net": "unconnected-(U51A-PB_LQD/GPO2-Pad1)",
+      "pad_net_code": 896,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U51",
+      "pad": "16",
+      "net": "unconnected-(U51A-GPIO1/PB_SYNC/I2C3_SDA-Pad16)",
+      "pad_net_code": 904,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U51",
+      "pad": "18",
+      "net": "unconnected-(U51A-GPIO3/PA_PWM-Pad18)",
+      "pad_net_code": 905,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U51",
+      "pad": "21",
+      "net": "unconnected-(U51A-GPIO6/PA_SYNC-Pad21)",
+      "pad_net_code": 907,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U51",
+      "pad": "22",
+      "net": "unconnected-(U51A-GPIO7/I2C2_SCL-Pad22)",
+      "pad_net_code": 908,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U51",
+      "pad": "23",
+      "net": "unconnected-(U51A-GPIO8/I2C2_SDA-Pad23)",
+      "pad_net_code": 909,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U51",
+      "pad": "25",
+      "net": "unconnected-(U51A-GPIO10/HPD-Pad25)",
+      "pad_net_code": 910,
+      "tracks_on_net": 0
+    },
+    {
+      "ref": "U51",
+      "pad": "31",
+      "net": "unconnected-(U51A-PA_LQD/GPO1-Pad31)",
+      "pad_net_code": 911,
+      "tracks_on_net": 0
+    }
+  ]
+}
