@@ -1,0 +1,86 @@
+{
+  "board": "E:\\PCB_DESIGN\\FlexPassport_Rev1_DDR_Compatibility_Working_20261212\\FlexPassport_RK3588_6L_From_Schematic.kicad_pcb",
+  "board_sha256": "24ff906a5b9a6664acb7036d03bb5242c03babdff6cde571804589b2276d4100",
+  "netlist": "E:\\PCB_DESIGN\\Rev1_DDR_Compatibility_Audit_20261212\\validated_flexpassport_netlist.xml",
+  "U28_pad_count": 1088,
+  "summary": {
+    "GROUND_PAD_NOT_CONNECTED": 424,
+    "ROUTED_FROM_PAD": 129,
+    "UNROUTED": 202,
+    "INTENTIONAL_NC": 168,
+    "POWER_PAD_NOT_CONNECTED": 165
+  },
+  "by_interface": {
+    "DDR": {
+      "ROUTED_FROM_PAD": 129,
+      "POWER_PAD_NOT_CONNECTED": 44,
+      "INTENTIONAL_NC": 23,
+      "UNROUTED": 12,
+      "GROUND_PAD_NOT_CONNECTED": 2
+    },
+    "Ethernet": {
+      "UNROUTED": 30,
+      "INTENTIONAL_NC": 10
+    },
+    "GPIO/PWM": {
+      "INTENTIONAL_NC": 2,
+      "UNROUTED": 15
+    },
+    "GROUND": {
+      "GROUND_PAD_NOT_CONNECTED": 420
+    },
+    "HDMI/DP": {
+      "UNROUTED": 39,
+      "POWER_PAD_NOT_CONNECTED": 11,
+      "INTENTIONAL_NC": 46
+    },
+    "I2C": {
+      "UNROUTED": 12,
+      "INTENTIONAL_NC": 2
+    },
+    "MIPI": {
+      "POWER_PAD_NOT_CONNECTED": 10,
+      "UNROUTED": 14,
+      "INTENTIONAL_NC": 19
+    },
+    "NC/RESERVED": {
+      "INTENTIONAL_NC": 19
+    },
+    "OTHER": {
+      "UNROUTED": 16
+    },
+    "PCIe/SATA": {
+      "UNROUTED": 16,
+      "INTENTIONAL_NC": 29,
+      "GROUND_PAD_NOT_CONNECTED": 2,
+      "POWER_PAD_NOT_CONNECTED": 5
+    },
+    "POWER": {
+      "POWER_PAD_NOT_CONNECTED": 89,
+      "INTENTIONAL_NC": 2
+    },
+    "SPI": {
+      "UNROUTED": 14,
+      "INTENTIONAL_NC": 1
+    },
+    "UART": {
+      "UNROUTED": 1
+    },
+    "USB/Type-C": {
+      "UNROUTED": 28,
+      "POWER_PAD_NOT_CONNECTED": 6,
+      "INTENTIONAL_NC": 11
+    },
+    "eMMC/SD": {
+      "INTENTIONAL_NC": 4,
+      "UNROUTED": 5
+    }
+  },
+  "schematic_mapping_checks": {},
+  "existing_geometry": {
+    "segments": 5135,
+    "arcs": 65,
+    "vias": 170
+  },
+  "note": "Pad escape is determined by same-net copper touching the physical pad land. A net having tracks elsewhere does not count as U28 escaped. This is a geometric audit, not a full copper connected-component proof; intentional NC comes from schematic pintype/net naming."
+}

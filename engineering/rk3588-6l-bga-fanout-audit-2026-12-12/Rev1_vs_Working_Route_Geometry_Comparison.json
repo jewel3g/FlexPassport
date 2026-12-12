@@ -1,0 +1,171 @@
+{
+  "segment": {
+    "source": 5130,
+    "working": 5135,
+    "exact_common": 5130,
+    "source_only": 0,
+    "working_only": 5,
+    "source_only_examples": [],
+    "working_only_examples": [
+      [
+        "segment",
+        "RK_DR_CH1_DQS1N_D",
+        [
+          27.407086,
+          43.214445
+        ],
+        [
+          27.407274,
+          43.214255
+        ],
+        0.104902,
+        "In3.Cu"
+      ],
+      [
+        "segment",
+        "RK_DR_CH1_DQS1N_D",
+        [
+          26.93238,
+          42.305483
+        ],
+        [
+          26.93267,
+          42.305197
+        ],
+        0.104902,
+        "In3.Cu"
+      ],
+      [
+        "segment",
+        "RK_DR_CH1_DQS1N_D",
+        [
+          28.147834,
+          43.857355
+        ],
+        [
+          28.147976,
+          43.857215
+        ],
+        0.104902,
+        "In3.Cu"
+      ],
+      [
+        "segment",
+        "RK_DR_CH1_DQS1N_D",
+        [
+          26.272382,
+          41.981621
+        ],
+        [
+          26.272242,
+          41.981763
+        ],
+        0.104902,
+        "In3.Cu"
+      ],
+      [
+        "segment",
+        "RK_DR_CH1_DQS1P_D",
+        [
+          28.001865,
+          43.711294
+        ],
+        [
+          28.001819,
+          43.71134
+        ],
+        0.104902,
+        "In3.Cu"
+      ]
+    ]
+  },
+  "arc": {
+    "source": 70,
+    "working": 65,
+    "exact_common": 65,
+    "source_only": 5,
+    "working_only": 0,
+    "source_only_examples": [
+      [
+        "arc",
+        "RK_DR_CH1_DQS1N_D",
+        [
+          27.407086,
+          43.214445
+        ],
+        [
+          27.407274,
+          43.214255
+        ],
+        0.104902,
+        "In3.Cu"
+      ],
+      [
+        "arc",
+        "RK_DR_CH1_DQS1N_D",
+        [
+          26.93238,
+          42.305483
+        ],
+        [
+          26.93267,
+          42.305197
+        ],
+        0.104902,
+        "In3.Cu"
+      ],
+      [
+        "arc",
+        "RK_DR_CH1_DQS1N_D",
+        [
+          28.147834,
+          43.857355
+        ],
+        [
+          28.147976,
+          43.857215
+        ],
+        0.104902,
+        "In3.Cu"
+      ],
+      [
+        "arc",
+        "RK_DR_CH1_DQS1N_D",
+        [
+          26.272382,
+          41.981621
+        ],
+        [
+          26.272242,
+          41.981763
+        ],
+        0.104902,
+        "In3.Cu"
+      ],
+      [
+        "arc",
+        "RK_DR_CH1_DQS1P_D",
+        [
+          28.001865,
+          43.711294
+        ],
+        [
+          28.001819,
+          43.71134
+        ],
+        0.104902,
+        "In3.Cu"
+      ]
+    ],
+    "working_only_examples": []
+  },
+  "via": {
+    "source": 170,
+    "working": 170,
+    "exact_common": 170,
+    "source_only": 0,
+    "working_only": 0,
+    "source_only_examples": [],
+    "working_only_examples": []
+  }
+}
